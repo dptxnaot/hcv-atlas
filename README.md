@@ -44,6 +44,8 @@ Hạn chế:
 
 ## Ứng dụng HCV Atlas
 
+Bản chạy trực tuyến: <https://hcv-atlas-nhom03.streamlit.app> (Streamlit Community Cloud, Python 3.12).
+
 Ứng dụng Streamlit (`App/app.py`) chỉ **nạp hai mô hình đã lưu** để dự đoán, không huấn luyện lại. Khi nạp, ứng dụng kiểm mã băm của từng tệp mô hình và phiên bản thư viện. App có ba tab:
 
 1. **Dự đoán một hồ sơ:** nhập 12 chỉ số hoặc chọn hồ sơ mẫu A, B, C (dữ liệu giả lập). App hiện nhận định nhị phân, nhóm gần nhất trong 5 nhóm và xác suất từng nhóm, rồi so từng chỉ số với người hiến máu khỏe.

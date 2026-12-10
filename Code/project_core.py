@@ -105,6 +105,8 @@ def check_versions(recorded, found=None):
             continue
         if name in BLOCKING_PACKAGES and (current is None or minor(saved) != minor(current)):
             raise ValueError(f'Library version differs from training: {name} {saved} saved, {current} installed')
+        if name == 'python':
+            continue   # same Python major.minor: a patch release (3.12.10 vs 3.12.16) does not affect pickles, no warning
         messages.append(f'{name} {saved} lúc huấn luyện, {current or "chưa cài"} hiện tại')
     return messages
 

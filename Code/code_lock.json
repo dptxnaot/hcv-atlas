@@ -1,6 +1,6 @@
 {
   "purpose": "Phiên bản code chung đã thống nhất của DA06. Không ai sửa riêng; mọi thay đổi do trưởng nhóm thực hiện sau khi cả nhóm đồng ý, rồi chạy check_project.py --full và khóa lại.",
-  "locked_at_utc": "2026-12-10T10:28:46+00:00",
+  "locked_at_utc": "2026-12-10T14:48:28+00:00",
   "files": {
     ".streamlit/config.toml": "8f88b960c783cf32c727b15524f12b7c169253e8db9f38a7a3349f0afb545390",
     "00_Cai_Dat_Moi_Truong.bat": "8913d7e02c2871e200ad22ccd43b49fcd06556358147b7855557d14a699178e0",
@@ -21,7 +21,7 @@
     "Code/build_presentation_figures.py": "b23bc8861170e8d897ac58b49c59c70fb7909ceb57b9c8779114047c79c998ad",
     "Code/check_project.py": "6eaf7cce702b67b85f0c923957c0603c4734ba18176e217d1c0174fc545ed434",
     "Code/model_comparison.py": "17ea98b1e50b230d7fc3ca20a82db244a7c4b00fde9621de2025f8bfe56a23f4",
-    "Code/project_core.py": "69e94a94f39d91a020ffe092a6bad3ff3462731cf4316bf739746ca1ddd9eedc",
+    "Code/project_core.py": "f1fce8a5482fcc40bcde15b7542c03db6f69dc7d13d066a9bee9f155c3085590",
     "Code/requirements.txt": "49910123219945428e380d298597d93041ee0b7463ac2df5d22025f5ababb62c",
     "Code/study_validation.py": "fa34d8a3c55ec13fc6e99b49bde4b4408b7c921e5707cc1fb63d4b302b05e06e",
     "Code/test_app_workbench.py": "84cd24c9070a37af0758e079b5113609330a09b7ca9118c9805a2c5a875cabd8",
