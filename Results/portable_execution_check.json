@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "run_id": "DA06-v2-1b62c8453b-seed42",
+  "artifact_sha256": {
+    "best_model_binary.pkl": "a3847fbba25d0971cecaf922084e7e5770b49c55d5a956e5be8dfc4ed4e972c4",
+    "best_model_multiclass.pkl": "1927cfbe08040cf75038a6ec697cd7f91df8366f6f79618bd62e2bb71fe06e0c"
+  },
+  "checks": [
+    "Full training with default tuning, nested CV and ablations completed on copied folder",
+    "Saved metadata and both model binaries reproduced exactly",
+    "Error analysis and source verification completed on copy",
+    "Both software suites passed on the copied results (22 groups)",
+    "Copied notebook Run All passed from Code working directory"
+  ],
+  "source_sha256": {
+    "1_Chay_Huan_Luyen_Mo_Hinh.bat": "8d7cde324ef3ca79238b2e52815300857576f72cbb96d599390edb5abaccc0ca",
+    "2_Kiem_Thu_Nap_Mo_Hinh.bat": "07cfd7417246697318e2c257267609f789f7ee85ad20b85f6d751b64883e8e75",
+    "3_Khoi_Chay_Web_App.bat": "29ddce8f688bd9974866c4cc570ca5dd3319231f578dc261392f4e9c733fbcc0",
+    ".streamlit/config.toml": "f73166375f7fd2e95367b5090a98e1f1acac6e81ef5c72615b7eb1f34bc1dfd0",
+    "App/app.py": "6d02fdac77d806ec0b661a99faf6f8b464743dff8320a46541443ae06632d1ea",
+    "App/styles.css": "41d3fbc181ee60e749e148f25d40833d8e0dbb39c055f6d3ef9fe467a1b0c869",
+    "App/workbench.py": "fa2ff5328f3be82f2564a57edec03f57501e61ee0beb9acd52924f0bf2d0c7bb",
+    "Code/01_Do_an_Hoc_May_DA06_Hepatitis_C.ipynb": "e2eec5a4c036eeed7612cef2b46ecdc16b1089f82180500e950926bb8bf0c7f8",
+    "Code/analyze_errors.py": "641ab6b26ac9b37016b60379188df9dc9d32ee4eda96ebc5000d4af2aa6c6708",
+    "Code/project_core.py": "bf358f8ea18ba59f2d74aeb6a8b2f2fc09831d898131f88508ec4daff80bc1a9",
+    "Code/requirements.txt": "52516605b2fe629e9d75c01a4c9c34e54ec04dd3f2abc10af81c1a41ab6e00d5",
+    "Code/test_app_workbench.py": "98bc2c8d652bb1956241cb9bf36dd319e9cfbde5c8700a83f5b8fdbd3211618c",
+    "Code/test_load_model.py": "5ff125b14f4cb33315b5f14b6f6457855b803533230b92d2eb4a53fbe7133c25",
+    "Code/train_models.py": "ffb3f503ea402c306477defc0c8fd4d426f8c778e057ad492462884d664b42e8"
+  },
+  "scope": "Separate copied folder on the SAME machine and Python environment. Not another member computer or clean install."
+}

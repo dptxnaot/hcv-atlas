@@ -1,0 +1,238 @@
+{
+  "project_title": "Chẩn đoán và phân tầng Viêm gan C (Hepatitis C)",
+  "dataset_source": "Hannover Medical School, Germany (UCI Repository / fedesoriano)",
+  "dataset_shape": [
+    615,
+    15
+  ],
+  "num_features": 12,
+  "features": [
+    "Age",
+    "Sex",
+    "ALB",
+    "ALP",
+    "ALT",
+    "AST",
+    "BIL",
+    "CHE",
+    "CHOL",
+    "CREA",
+    "GGT",
+    "PROT"
+  ],
+  "best_binary_model": "Random Forest Classifier (Tuned)",
+  "best_hyperparameters": {
+    "rf__max_depth": 5,
+    "rf__min_samples_leaf": 1,
+    "rf__min_samples_split": 2,
+    "rf__n_estimators": 50
+  },
+  "metrics_test": {
+    "accuracy": 0.991869918699187,
+    "recall": 1.0,
+    "recall_95ci_clopper_pearson": [
+      0.7940927857921772,
+      1.0
+    ],
+    "precision": 0.9411764705882353,
+    "f1_score": 0.9696969696969697,
+    "roc_auc": 0.9988317757009346
+  },
+  "metrics_repeated_cv": {
+    "recall_mean": 0.8454945054945056,
+    "recall_std": 0.11619620382300132,
+    "f1_mean": 0.8199313628860467,
+    "f1_std": 0.0857031971983454,
+    "accuracy_mean": 0.9503689960832817,
+    "accuracy_std": 0.023132138258356257
+  },
+  "multiclass_metrics": {
+    "accuracy": 0.943089430894309,
+    "macro_f1": 0.5462000962000962,
+    "weighted_f1": 0.9376742649100372,
+    "per_class": {
+      "Blood Donor": {
+        "precision": 0.981651376146789,
+        "recall": 1.0,
+        "f1-score": 0.9907407407407407,
+        "support": 107.0
+      },
+      "Suspect Donor": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "Hepatitis": {
+        "precision": 0.5,
+        "recall": 0.6,
+        "f1-score": 0.5454545454545454,
+        "support": 5.0
+      },
+      "Fibrosis": {
+        "precision": 0.3333333333333333,
+        "recall": 0.25,
+        "f1-score": 0.2857142857142857,
+        "support": 4.0
+      },
+      "Cirrhosis": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.9090909090909091,
+        "support": 6.0
+      },
+      "accuracy": 0.943089430894309,
+      "macro avg": {
+        "precision": 0.5629969418960246,
+        "recall": 0.5366666666666667,
+        "f1-score": 0.5462000962000962,
+        "support": 123.0
+      },
+      "weighted avg": {
+        "precision": 0.9339026876507297,
+        "recall": 0.943089430894309,
+        "f1-score": 0.9376742649100372,
+        "support": 123.0
+      }
+    }
+  },
+  "clinical_reference_ranges": {
+    "Age": {
+      "min": 18,
+      "max": 80,
+      "unit": "tuổi"
+    },
+    "ALB": {
+      "min": 35.0,
+      "max": 52.0,
+      "unit": "g/L",
+      "desc": "Albumin máu"
+    },
+    "ALP": {
+      "min": 35.0,
+      "max": 105.0,
+      "unit": "U/L",
+      "desc": "Photphataza kiềm"
+    },
+    "ALT": {
+      "min": 7.0,
+      "max": 56.0,
+      "unit": "U/L",
+      "desc": "Men gan SGPT"
+    },
+    "AST": {
+      "min": 10.0,
+      "max": 40.0,
+      "unit": "U/L",
+      "desc": "Men gan SGOT"
+    },
+    "BIL": {
+      "min": 3.4,
+      "max": 17.1,
+      "unit": "µmol/L",
+      "desc": "Bilirubin toàn phần"
+    },
+    "CHE": {
+      "min": 4.0,
+      "max": 12.0,
+      "unit": "kU/L",
+      "desc": "Cholinesterase"
+    },
+    "CHOL": {
+      "min": 3.0,
+      "max": 5.2,
+      "unit": "mmol/L",
+      "desc": "Cholesterol toàn phần"
+    },
+    "CREA": {
+      "min": 53.0,
+      "max": 106.0,
+      "unit": "µmol/L",
+      "desc": "Creatinine máu"
+    },
+    "GGT": {
+      "min": 9.0,
+      "max": 48.0,
+      "unit": "U/L",
+      "desc": "Men gan GGT"
+    },
+    "PROT": {
+      "min": 64.0,
+      "max": 83.0,
+      "unit": "g/L",
+      "desc": "Protein toàn phần"
+    }
+  },
+  "model_comparison_table": [
+    {
+      "Model": "Logistic Regression (Baseline)",
+      "CV Recall": 0.8054945054945055,
+      "CV F1": 0.7397509157509157,
+      "Test Accuracy": 0.959349593495935,
+      "Test Precision": 0.8235294117647058,
+      "Test Recall": 0.875,
+      "Test F1-Score": 0.8484848484848485,
+      "Test ROC-AUC": 0.9783878504672896
+    },
+    {
+      "Model": "Decision Tree (Baseline)",
+      "CV Recall": 0.7428571428571428,
+      "CV F1": 0.7005291005291004,
+      "Test Accuracy": 0.967479674796748,
+      "Test Precision": 0.8333333333333334,
+      "Test Recall": 0.9375,
+      "Test F1-Score": 0.8823529411764706,
+      "Test ROC-AUC": 0.9547313084112149
+    },
+    {
+      "Model": "Gaussian Naive Bayes",
+      "CV Recall": 0.7604395604395604,
+      "CV F1": 0.7089696732633329,
+      "Test Accuracy": 0.959349593495935,
+      "Test Precision": 0.8666666666666667,
+      "Test Recall": 0.8125,
+      "Test F1-Score": 0.8387096774193549,
+      "Test ROC-AUC": 0.9623247663551402
+    },
+    {
+      "Model": "K-Nearest Neighbors (KNN)",
+      "CV Recall": 0.8648351648351648,
+      "CV F1": 0.8429326484498898,
+      "Test Accuracy": 0.975609756097561,
+      "Test Precision": 0.8421052631578947,
+      "Test Recall": 1.0,
+      "Test F1-Score": 0.9142857142857143,
+      "Test ROC-AUC": 0.9970794392523364
+    },
+    {
+      "Model": "Support Vector Machine (SVM)",
+      "CV Recall": 0.8648351648351648,
+      "CV F1": 0.8519560732454285,
+      "Test Accuracy": 0.975609756097561,
+      "Test Precision": 0.8823529411764706,
+      "Test Recall": 0.9375,
+      "Test F1-Score": 0.9090909090909091,
+      "Test ROC-AUC": 0.9935747663551402
+    },
+    {
+      "Model": "Random Forest (Default)",
+      "CV Recall": 0.8197802197802198,
+      "CV F1": 0.8278981937602626,
+      "Test Accuracy": 0.991869918699187,
+      "Test Precision": 0.9411764705882353,
+      "Test Recall": 1.0,
+      "Test F1-Score": 0.9696969696969697,
+      "Test ROC-AUC": 1.0
+    },
+    {
+      "Model": "XGBoost",
+      "CV Recall": 0.8043956043956044,
+      "CV F1": 0.7935172413793103,
+      "Test Accuracy": 0.983739837398374,
+      "Test Precision": 0.9375,
+      "Test Recall": 0.9375,
+      "Test F1-Score": 0.9375,
+      "Test ROC-AUC": 0.9988317757009346
+    }
+  ]
+}

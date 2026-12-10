@@ -1,0 +1,31 @@
+[theme]
+base = "light"
+primaryColor = "#0F766E"
+backgroundColor = "#F4F7F6"
+secondaryBackgroundColor = "#E7EFEC"
+textColor = "#10302C"
+borderColor = "#D5E2DE"
+font = "'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+baseFontSize = 16
+baseRadius = "12px"
+buttonRadius = "10px"
+headingFontWeights = [750, 700, 650]
+metricValueFontWeight = 700
+showWidgetBorder = true
+chartCategoricalColors = ["#15803D", "#B45309", "#C2410C", "#B91C1C", "#881337", "#0F766E", "#64748B"]
+
+[theme.sidebar]
+backgroundColor = "#0B3D3A"
+secondaryBackgroundColor = "#14524D"
+textColor = "#E6F2EF"
+borderColor = "#2A6A63"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+maxUploadSize = 2
+headless = true
+
+[browser]
+gatherUsageStats = false

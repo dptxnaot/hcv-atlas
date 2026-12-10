@@ -1,0 +1,234 @@
+07:54:49 Giao thức SHA-256 6a73f94f8c152cf4 | train {'binary': 492, 'multi': 492} | điểm dừng _diem_dung_99dd2384922a
+07:54:49 binary số cấu hình mỗi họ: {'Gaussian Naive Bayes': 16, 'Logistic Regression': 36, 'K-Nearest Neighbors': 72, 'Decision Tree': 112, 'Support Vector Machine': 212, 'Bagging (Decision Tree)': 8, 'Random Forest': 36, 'AdaBoost': 54, 'Gradient Boosting': 32, 'Soft Voting (LR+SVM+RF)': 2}
+07:54:59 binary fold 1 / 10 Gaussian Naive Bayes f2 0.8824 (9.6s)
+07:55:02 binary fold 1 / 10 Logistic Regression f2 0.8696 (1.8s)
+07:55:04 binary fold 1 / 10 K-Nearest Neighbors f2 0.9375 (1.8s)
+07:55:07 binary fold 1 / 10 Decision Tree f2 0.9091 (1.9s)
+07:55:14 binary fold 1 / 10 Support Vector Machine f2 0.9559 (6.2s)
+07:55:21 binary fold 1 / 10 Bagging (Decision Tree) f2 0.8594 (5.0s)
+07:55:41 binary fold 1 / 10 Random Forest f2 0.8594 (18.6s)
+07:56:47 binary fold 1 / 10 AdaBoost f2 0.8594 (60.6s)
+07:57:16 binary fold 1 / 10 Gradient Boosting f2 0.7937 (28.6s)
+07:57:21 binary fold 1 / 10 Soft Voting (LR+SVM+RF) f2 0.9375 (2.6s)
+07:57:24 binary fold 1 v4 chọn Support Vector Machine | v3 chọn Support Vector Machine
+07:57:27 binary fold 2 / 10 Gaussian Naive Bayes f2 0.8667 (2.1s)
+07:57:29 binary fold 2 / 10 Logistic Regression f2 0.7639 (2.0s)
+07:57:32 binary fold 2 / 10 K-Nearest Neighbors f2 0.7353 (1.8s)
+07:57:34 binary fold 2 / 10 Decision Tree f2 0.7692 (1.9s)
+07:57:42 binary fold 2 / 10 Support Vector Machine f2 0.9028 (6.5s)
+07:57:48 binary fold 2 / 10 Bagging (Decision Tree) f2 0.7353 (5.0s)
+07:58:09 binary fold 2 / 10 Random Forest f2 0.7746 (19.2s)
+07:58:29 binary fold 2 / 10 AdaBoost f2 0.8451 (19.0s)
+07:58:40 binary fold 2 / 10 Gradient Boosting f2 0.6818 (9.0s)
+07:58:44 binary fold 2 / 10 Soft Voting (LR+SVM+RF) f2 0.8696 (2.2s)
+07:58:47 binary fold 2 v4 chọn Support Vector Machine | v3 chọn Support Vector Machine
+07:58:49 binary fold 3 / 10 Gaussian Naive Bayes f2 0.9231 (2.0s)
+07:58:52 binary fold 3 / 10 Logistic Regression f2 0.8209 (1.8s)
+07:58:54 binary fold 3 / 10 K-Nearest Neighbors f2 0.625 (1.7s)
+07:58:56 binary fold 3 / 10 Decision Tree f2 0.8209 (1.9s)
+07:59:04 binary fold 3 / 10 Support Vector Machine f2 0.8955 (6.5s)
+07:59:10 binary fold 3 / 10 Bagging (Decision Tree) f2 0.873 (4.5s)
+07:59:32 binary fold 3 / 10 Random Forest f2 0.9091 (20.0s)
+07:59:55 binary fold 3 / 10 AdaBoost f2 0.9375 (21.2s)
+08:00:08 binary fold 3 / 10 Gradient Boosting f2 0.9231 (10.2s)
+08:00:13 binary fold 3 / 10 Soft Voting (LR+SVM+RF) f2 0.873 (2.8s)
+08:00:15 binary fold 3 v4 chọn Support Vector Machine | v3 chọn Support Vector Machine
+08:00:18 binary fold 4 / 10 Gaussian Naive Bayes f2 0.6923 (2.1s)
+08:00:21 binary fold 4 / 10 Logistic Regression f2 0.6338 (1.9s)
+08:00:23 binary fold 4 / 10 K-Nearest Neighbors f2 0.7463 (1.7s)
+08:00:25 binary fold 4 / 10 Decision Tree f2 0.6452 (1.9s)
+08:00:32 binary fold 4 / 10 Support Vector Machine f2 0.8451 (6.2s)
+08:00:39 binary fold 4 / 10 Bagging (Decision Tree) f2 0.625 (5.0s)
+08:01:08 binary fold 4 / 10 Random Forest f2 0.6818 (26.1s)
+08:01:29 binary fold 4 / 10 AdaBoost f2 0.7463 (19.3s)
+08:01:40 binary fold 4 / 10 Gradient Boosting f2 0.625 (9.0s)
+08:01:45 binary fold 4 / 10 Soft Voting (LR+SVM+RF) f2 0.7143 (2.3s)
+08:01:47 binary fold 4 v4 chọn Support Vector Machine | v3 chọn Support Vector Machine
+08:01:50 binary fold 5 / 10 Gaussian Naive Bayes f2 0.9559 (2.1s)
+08:01:52 binary fold 5 / 10 Logistic Regression f2 0.8696 (1.7s)
+08:01:55 binary fold 5 / 10 K-Nearest Neighbors f2 0.8065 (1.9s)
+08:01:57 binary fold 5 / 10 Decision Tree f2 0.7143 (1.9s)
+08:02:05 binary fold 5 / 10 Support Vector Machine f2 0.9231 (6.7s)
+08:02:11 binary fold 5 / 10 Bagging (Decision Tree) f2 0.9231 (4.6s)
+08:02:32 binary fold 5 / 10 Random Forest f2 0.9375 (18.4s)
+08:02:49 binary fold 5 / 10 AdaBoost f2 0.8209 (16.9s)
+08:02:59 binary fold 5 / 10 Gradient Boosting f2 0.8955 (9.0s)
+08:03:04 binary fold 5 / 10 Soft Voting (LR+SVM+RF) f2 0.9375 (2.6s)
+08:03:07 binary fold 5 v4 chọn Support Vector Machine | v3 chọn Support Vector Machine
+08:03:10 binary fold 6 / 10 Gaussian Naive Bayes f2 0.6923 (1.9s)
+08:03:12 binary fold 6 / 10 Logistic Regression f2 0.6522 (1.6s)
+08:03:15 binary fold 6 / 10 K-Nearest Neighbors f2 0.6349 (2.3s)
+08:03:17 binary fold 6 / 10 Decision Tree f2 0.6818 (1.8s)
+08:03:25 binary fold 6 / 10 Support Vector Machine f2 0.7576 (6.5s)
+08:03:32 binary fold 6 / 10 Bagging (Decision Tree) f2 0.7258 (5.1s)
+08:03:53 binary fold 6 / 10 Random Forest f2 0.8209 (20.2s)
+08:04:15 binary fold 6 / 10 AdaBoost f2 0.7937 (19.4s)
+08:04:25 binary fold 6 / 10 Gradient Boosting f2 0.7812 (8.4s)
+08:04:30 binary fold 6 / 10 Soft Voting (LR+SVM+RF) f2 0.6923 (2.2s)
+08:04:32 binary fold 6 v4 chọn Support Vector Machine | v3 chọn Support Vector Machine
+08:04:35 binary fold 7 / 10 Gaussian Naive Bayes f2 0.9286 (1.9s)
+08:04:37 binary fold 7 / 10 Logistic Regression f2 0.7746 (1.7s)
+08:04:40 binary fold 7 / 10 K-Nearest Neighbors f2 0.9155 (1.6s)
+08:04:42 binary fold 7 / 10 Decision Tree f2 0.7746 (1.7s)
+08:04:49 binary fold 7 / 10 Support Vector Machine f2 0.9722 (6.1s)
+08:04:56 binary fold 7 / 10 Bagging (Decision Tree) f2 0.7857 (5.1s)
+08:05:17 binary fold 7 / 10 Random Forest f2 0.8904 (19.2s)
+08:05:42 binary fold 7 / 10 AdaBoost f2 0.8824 (21.7s)
+08:05:52 binary fold 7 / 10 Gradient Boosting f2 0.9286 (9.3s)
+08:05:57 binary fold 7 / 10 Soft Voting (LR+SVM+RF) f2 0.8571 (2.7s)
+08:06:00 binary fold 7 v4 chọn Support Vector Machine | v3 chọn Random Forest
+08:06:02 binary fold 8 / 10 Gaussian Naive Bayes f2 0.9231 (1.9s)
+08:06:05 binary fold 8 / 10 Logistic Regression f2 0.8594 (2.1s)
+08:06:08 binary fold 8 / 10 K-Nearest Neighbors f2 0.9375 (1.9s)
+08:06:10 binary fold 8 / 10 Decision Tree f2 0.9091 (1.7s)
+08:06:17 binary fold 8 / 10 Support Vector Machine f2 0.9231 (6.5s)
+08:06:24 binary fold 8 / 10 Bagging (Decision Tree) f2 0.8333 (4.9s)
+08:06:44 binary fold 8 / 10 Random Forest f2 0.9091 (17.8s)
+08:07:01 binary fold 8 / 10 AdaBoost f2 0.9375 (16.6s)
+08:07:10 binary fold 8 / 10 Gradient Boosting f2 0.8955 (8.2s)
+08:07:15 binary fold 8 / 10 Soft Voting (LR+SVM+RF) f2 0.873 (2.1s)
+08:07:19 binary fold 8 v4 chọn Support Vector Machine | v3 chọn Support Vector Machine
+08:07:24 binary fold 9 / 10 Gaussian Naive Bayes f2 0.7246 (3.7s)
+08:07:29 binary fold 9 / 10 Logistic Regression f2 0.8696 (3.3s)
+08:07:33 binary fold 9 / 10 K-Nearest Neighbors f2 0.7353 (2.5s)
+08:07:37 binary fold 9 / 10 Decision Tree f2 0.7237 (3.3s)
+08:07:48 binary fold 9 / 10 Support Vector Machine f2 0.9091 (9.1s)
+08:08:00 binary fold 9 / 10 Bagging (Decision Tree) f2 0.7937 (7.7s)
+08:08:32 binary fold 9 / 10 Random Forest f2 0.8594 (28.8s)
+08:08:57 binary fold 9 / 10 AdaBoost f2 0.8462 (23.4s)
+08:09:05 binary fold 9 / 10 Gradient Boosting f2 0.8065 (6.7s)
+08:09:09 binary fold 9 / 10 Soft Voting (LR+SVM+RF) f2 0.8065 (1.7s)
+08:09:11 binary fold 9 v4 chọn Support Vector Machine | v3 chọn Support Vector Machine
+08:09:13 binary fold 10 / 10 Gaussian Naive Bayes f2 0.942 (1.5s)
+08:09:15 binary fold 10 / 10 Logistic Regression f2 0.8696 (1.4s)
+08:09:17 binary fold 10 / 10 K-Nearest Neighbors f2 0.9231 (1.5s)
+08:09:19 binary fold 10 / 10 Decision Tree f2 0.8088 (1.5s)
+08:09:25 binary fold 10 / 10 Support Vector Machine f2 0.9559 (5.2s)
+08:09:31 binary fold 10 / 10 Bagging (Decision Tree) f2 0.8955 (4.1s)
+08:09:48 binary fold 10 / 10 Random Forest f2 0.942 (15.4s)
+08:10:08 binary fold 10 / 10 AdaBoost f2 1.0 (18.0s)
+08:10:17 binary fold 10 / 10 Gradient Boosting f2 0.9559 (8.0s)
+08:10:21 binary fold 10 / 10 Soft Voting (LR+SVM+RF) f2 0.9848 (2.8s)
+08:10:24 binary fold 10 v4 chọn Support Vector Machine | v3 chọn Support Vector Machine
+08:10:24 binary ỨNG VIÊN THẮNG (nested): Support Vector Machine
+08:10:33 flat binary Gaussian Naive Bayes 0.8667 ± 0.0746 clf__var_smoothing=max(0.1)
+08:10:42 flat binary Logistic Regression 0.8286 ± 0.0851 
+08:10:53 flat binary K-Nearest Neighbors 0.8306 ± 0.064 
+08:11:12 flat binary Decision Tree 0.8006 ± 0.0769 clf__min_samples_leaf=max(8)
+08:12:16 flat binary Support Vector Machine 0.9144 ± 0.0524 
+08:12:34 flat binary Bagging (Decision Tree) 0.803 ± 0.1083 
+08:14:05 flat binary Random Forest 0.8642 ± 0.0819 clf__min_samples_leaf=max(5)
+08:16:17 flat binary AdaBoost 0.8432 ± 0.0997 clf__estimator__max_depth=min(1); clf__learning_rate=max(1.0); clf__n_estimators=max(400)
+08:17:03 flat binary Gradient Boosting 0.8477 ± 0.0956 
+08:17:11 flat binary Soft Voting (LR+SVM+RF) 0.8576 ± 0.0836 
+08:17:21 binary fold 1 / 10 Support Vector Machine + De Ritis f2 0.942 (10.3s)
+08:17:39 binary fold 1 / 10 Random Forest + De Ritis f2 1.0 (17.5s)
+08:17:57 binary fold 1 / 10 AdaBoost + De Ritis f2 0.9231 (17.7s)
+08:18:26 binary fold 2 / 10 Support Vector Machine + De Ritis f2 0.8451 (29.0s)
+08:19:22 binary fold 2 / 10 Random Forest + De Ritis f2 0.8696 (56.9s)
+08:20:26 binary fold 2 / 10 AdaBoost + De Ritis f2 0.8571 (63.2s)
+08:20:58 binary fold 3 / 10 Support Vector Machine + De Ritis f2 0.873 (32.3s)
+08:21:50 binary fold 3 / 10 Random Forest + De Ritis f2 0.9375 (52.2s)
+08:22:52 binary fold 3 / 10 AdaBoost + De Ritis f2 0.8955 (61.6s)
+08:23:24 binary fold 4 / 10 Support Vector Machine + De Ritis f2 0.7639 (32.3s)
+08:24:21 binary fold 4 / 10 Random Forest + De Ritis f2 0.7692 (56.8s)
+08:25:09 binary fold 4 / 10 AdaBoost + De Ritis f2 0.7576 (48.0s)
+08:25:25 binary fold 5 / 10 Support Vector Machine + De Ritis f2 0.9231 (16.5s)
+08:26:24 binary fold 5 / 10 Random Forest + De Ritis f2 0.9231 (58.5s)
+08:26:45 binary fold 5 / 10 AdaBoost + De Ritis f2 0.8333 (21.2s)
+08:26:53 binary fold 6 / 10 Support Vector Machine + De Ritis f2 0.7576 (8.1s)
+08:27:10 binary fold 6 / 10 Random Forest + De Ritis f2 0.7692 (16.5s)
+08:27:29 binary fold 6 / 10 AdaBoost + De Ritis f2 0.7258 (18.8s)
+08:27:37 binary fold 7 / 10 Support Vector Machine + De Ritis f2 0.9722 (8.2s)
+08:27:54 binary fold 7 / 10 Random Forest + De Ritis f2 0.9589 (17.3s)
+08:28:11 binary fold 7 / 10 AdaBoost + De Ritis f2 0.8824 (16.9s)
+08:28:19 binary fold 8 / 10 Support Vector Machine + De Ritis f2 0.9231 (7.8s)
+08:28:35 binary fold 8 / 10 Random Forest + De Ritis f2 0.8065 (15.8s)
+08:28:51 binary fold 8 / 10 AdaBoost + De Ritis f2 0.9231 (16.5s)
+08:29:02 binary fold 9 / 10 Support Vector Machine + De Ritis f2 0.9091 (10.4s)
+08:29:18 binary fold 9 / 10 Random Forest + De Ritis f2 0.8594 (16.7s)
+08:29:35 binary fold 9 / 10 AdaBoost + De Ritis f2 0.7812 (16.9s)
+08:29:43 binary fold 10 / 10 Support Vector Machine + De Ritis f2 0.9848 (8.1s)
+08:29:59 binary fold 10 / 10 Random Forest + De Ritis f2 0.9559 (16.1s)
+08:30:16 binary fold 10 / 10 AdaBoost + De Ritis f2 0.9701 (16.4s)
+08:30:16 binary XONG. Thắng: Support Vector Machine | tham số: {'clf__C': 0.1, 'clf__class_weight': 'balanced', 'clf__gamma': 0.03, 'clf__kernel': 'rbf', 'prep__kind': 'yj', 'prep__ratio': False} | ngưỡng: None
+08:30:16 multi số cấu hình mỗi họ: {'Gaussian Naive Bayes': 16, 'Logistic Regression': 36, 'K-Nearest Neighbors': 72, 'Decision Tree': 112, 'Support Vector Machine': 212, 'Bagging (Decision Tree)': 8, 'Random Forest': 36, 'AdaBoost': 54, 'Gradient Boosting': 32, 'Soft Voting (LR+SVM+RF)': 2}
+08:30:17 multi fold 1 / 10 Gaussian Naive Bayes macro_f1 0.6564 (1.4s)
+08:30:19 multi fold 1 / 10 Logistic Regression macro_f1 0.6506 (1.7s)
+08:30:21 multi fold 1 / 10 K-Nearest Neighbors macro_f1 0.6323 (1.7s)
+08:30:22 multi fold 1 / 10 Decision Tree macro_f1 0.3693 (1.5s)
+08:30:27 multi fold 1 / 10 Support Vector Machine macro_f1 0.7516 (4.8s)
+08:30:31 multi fold 1 / 10 Bagging (Decision Tree) macro_f1 0.6487 (4.3s)
+08:30:49 multi fold 1 / 10 Random Forest macro_f1 0.5751 (17.8s)
+joblib.externals.loky.process_executor._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\Public\DA06_venv\Lib\site-packages\joblib\externals\loky\process_executor.py", line 490, in _process_worker
+    r = call_item()
+        ^^^^^^^^^^^
+  File "C:\Users\Public\DA06_venv\Lib\site-packages\joblib\externals\loky\process_executor.py", line 291, in __call__
+    return self.fn(*self.args, **self.kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Public\DA06_venv\Lib\site-packages\joblib\parallel.py", line 607, in __call__
+    return [func(*args, **kwargs) for func, args, kwargs in self.items]
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Public\DA06_venv\Lib\site-packages\sklearn\utils\parallel.py", line 184, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Public\DA06_venv\Lib\site-packages\sklearn\model_selection\_validation.py", line 855, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+  File "C:\Users\Public\DA06_venv\Lib\site-packages\sklearn\base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Public\DA06_venv\Lib\site-packages\imblearn\pipeline.py", line 522, in fit
+    self._final_estimator.fit(Xt, yt, **last_step_params["fit"])
+  File "C:\Users\Public\DA06_venv\Lib\site-packages\sklearn\base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Public\DA06_venv\Lib\site-packages\sklearn\ensemble\_weight_boosting.py", line 167, in fit
+    sample_weight, estimator_weight, estimator_error = self._boost(
+                                                       ^^^^^^^^^^^^
+  File "C:\Users\Public\DA06_venv\Lib\site-packages\sklearn\ensemble\_weight_boosting.py", line 550, in _boost
+    raise ValueError(
+ValueError: BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit.
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\HUIT\Năm 3 Kỳ 1\ML _ Học Máy\Đồ án CK\3_Doi_chieu\Thu_nghiem_mo_hinh_0812\thu_nghiem_v4.py", line 486, in <module>
+    main()
+  File "D:\HUIT\Năm 3 Kỳ 1\ML _ Học Máy\Đồ án CK\3_Doi_chieu\Thu_nghiem_mo_hinh_0812\thu_nghiem_v4.py", line 432, in main
+    rec = nested(task, X_t, y_t, outer, fams, ckpt=ckpt)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\HUIT\Năm 3 Kỳ 1\ML _ Học Máy\Đồ án CK\3_Doi_chieu\Thu_nghiem_mo_hinh_0812\thu_nghiem_v4.py", line 263, in nested
+    gs = GridSearchCV(pipe, grid, scoring=scorer, cv=inner, n_jobs=-1, error_score='raise').fit(Xtr, ytr)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Public\DA06_venv\Lib\site-packages\sklearn\base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Public\DA06_venv\Lib\site-packages\sklearn\model_selection\_search.py", line 1134, in fit
+    self._run_search(evaluate_candidates, callback_ctx=root_callback_ctx)
+  File "C:\Users\Public\DA06_venv\Lib\site-packages\sklearn\model_selection\_search.py", line 1721, in _run_search
+    evaluate_candidates(ParameterGrid(self.param_grid), callback_ctx=search_ctx)
+  File "C:\Users\Public\DA06_venv\Lib\site-packages\sklearn\model_selection\_search.py", line 1083, in evaluate_candidates
+    out = parallel(
+          ^^^^^^^^^
+  File "C:\Users\Public\DA06_venv\Lib\site-packages\sklearn\utils\parallel.py", line 91, in __call__
+    return super().__call__(iterable_with_config_and_warning_filters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Public\DA06_venv\Lib\site-packages\joblib\parallel.py", line 2098, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "C:\Users\Public\DA06_venv\Lib\site-packages\joblib\parallel.py", line 1704, in _get_outputs
+    yield from self._retrieve()
+  File "C:\Users\Public\DA06_venv\Lib\site-packages\joblib\parallel.py", line 1806, in _retrieve
+    self._raise_error_fast()
+  File "C:\Users\Public\DA06_venv\Lib\site-packages\joblib\parallel.py", line 1885, in _raise_error_fast
+    error_job.get_result(self.timeout)
+  File "C:\Users\Public\DA06_venv\Lib\site-packages\joblib\parallel.py", line 780, in get_result
+    return self._return_or_raise()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Public\DA06_venv\Lib\site-packages\joblib\parallel.py", line 795, in _return_or_raise
+    raise self._result
+ValueError: BaseClassifier in AdaBoostClassifier ensemble is worse than random, ensemble can not be fit.

@@ -1,0 +1,305 @@
+{
+  "started_at_utc": "2026-11-13T17:44:23.579485+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "python_executable": "D:\\HUIT\\Năm 3 Kỳ 1\\ML _ Học Máy\\Đồ án CK\\tmp\\handoff_20261112\\verification_env\\Scripts\\python.exe",
+  "technical_folder": "D:\\HUIT\\Năm 3 Kỳ 1\\ML _ Học Máy\\Đồ án CK\\02_Tai_nguyen_chung\\Ky_thuat",
+  "full_acceptance_requested": true,
+  "checks": [
+    {
+      "name": "Python and pinned dependencies",
+      "owner": "Toàn",
+      "details": {
+        "numpy": {
+          "expected": "2.5.3",
+          "installed": "2.5.3"
+        },
+        "pandas": {
+          "expected": "3.0.6",
+          "installed": "3.0.6"
+        },
+        "scipy": {
+          "expected": "1.18.1",
+          "installed": "1.18.1"
+        },
+        "scikit-learn": {
+          "expected": "1.9.1",
+          "installed": "1.9.1"
+        },
+        "imbalanced-learn": {
+          "expected": "0.14.2",
+          "installed": "0.14.2"
+        },
+        "matplotlib": {
+          "expected": "3.11.2",
+          "installed": "3.11.2"
+        },
+        "seaborn": {
+          "expected": "0.13.2",
+          "installed": "0.13.2"
+        },
+        "joblib": {
+          "expected": "1.6.0",
+          "installed": "1.6.0"
+        },
+        "streamlit": {
+          "expected": "1.65.0",
+          "installed": "1.65.0"
+        },
+        "ipykernel": {
+          "expected": "7.3.0",
+          "installed": "7.3.0"
+        },
+        "nbclient": {
+          "expected": "0.11.0",
+          "installed": "0.11.0"
+        },
+        "nbformat": {
+          "expected": "5.11.1",
+          "installed": "5.11.1"
+        },
+        "threadpoolctl": {
+          "expected": "3.7.0",
+          "installed": "3.7.0"
+        }
+      },
+      "status": "PASS",
+      "elapsed_seconds": 0.03095759999996517
+    },
+    {
+      "name": "All Python sources parse",
+      "owner": "Cả nhóm",
+      "details": [
+        "Code/algorithm_walkthrough.py",
+        "Code/analyze_errors.py",
+        "Code/build_presentation_figures.py",
+        "Code/check_project.py",
+        "Code/project_core.py",
+        "Code/study_validation.py",
+        "Code/test_app_workbench.py",
+        "Code/test_load_model.py",
+        "Code/test_upgrade_contracts.py",
+        "Code/train_models.py",
+        "App/app.py",
+        "App/workbench.py"
+      ],
+      "status": "PASS",
+      "elapsed_seconds": 0.033209500000339176
+    },
+    {
+      "name": "Dataset, models, declared splits and prediction tables",
+      "owner": "Hưng, Châu, Quang",
+      "details": {
+        "observations": 615,
+        "features": [
+          "Age",
+          "Sex",
+          "ALB",
+          "ALP",
+          "ALT",
+          "AST",
+          "BIL",
+          "CHE",
+          "CHOL",
+          "CREA",
+          "GGT",
+          "PROT"
+        ],
+        "run_id": "DA06-v2-1b62c8453b-seed42",
+        "models": {
+          "best_model_binary.pkl": "a3847fbba25d0971cecaf922084e7e5770b49c55d5a956e5be8dfc4ed4e972c4",
+          "best_model_multiclass.pkl": "1927cfbe08040cf75038a6ec697cd7f91df8366f6f79618bd62e2bb71fe06e0c"
+        },
+        "saved_prediction_tables": "verified against the loaded models"
+      },
+      "status": "PASS",
+      "elapsed_seconds": 2.610944500000187
+    },
+    {
+      "name": "test_upgrade_contracts.py",
+      "owner": "Chủ sở hữu module",
+      "details": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "test_boolean_is_not_a_measurement_or_sex_code (__main__.UpgradeContracts.test_boolean_is_not_a_measurement_or_sex_code) ... ok\ntest_complex_values_are_not_silently_truncated (__main__.UpgradeContracts.test_complex_values_are_not_silently_truncated) ... ok\ntest_dataset_checksum_mismatch_stops_analysis (__main__.UpgradeContracts.test_dataset_checksum_mismatch_stops_analysis) ... ok\ntest_debug_training_removes_old_nested_outputs_only (__main__.UpgradeContracts.test_debug_training_removes_old_nested_outputs_only) ... ok\ntest_duplicate_and_fractional_split_indices_rejected (__main__.UpgradeContracts.test_duplicate_and_fractional_split_indices_rejected) ... ok\ntest_fractional_prediction_indices_cannot_be_truncated (__main__.UpgradeContracts.test_fractional_prediction_indices_cannot_be_truncated) ... ok\ntest_huge_finite_value_rejected_before_inference (__main__.UpgradeContracts.test_huge_finite_value_rejected_before_inference) ... ok\ntest_large_outside_observed_value_is_still_allowed (__main__.UpgradeContracts.test_large_outside_observed_value_is_still_allowed) ... ok\ntest_nul_in_csv_is_rejected_without_truncating_cell (__main__.UpgradeContracts.test_nul_in_csv_is_rejected_without_truncating_cell) ... ok\ntest_nullable_lab_values_remain_missing (__main__.UpgradeContracts.test_nullable_lab_values_remain_missing) ... ok\ntest_prediction_rows_cannot_be_substituted_or_duplicated (__main__.UpgradeContracts.test_prediction_rows_cannot_be_substituted_or_duplicated) ... ok\ntest_probability_nan_is_rejected (__main__.UpgradeContracts.test_probability_nan_is_rejected) ... ok\ntest_saved_probabilities_are_verified (__main__.UpgradeContracts.test_saved_probabilities_are_verified) ... ok\ntest_split_must_match_declared_seed (__main__.UpgradeContracts.test_split_must_match_declared_seed) ... ok\ntest_training_failure_does_not_publish_partial_outputs (__main__.UpgradeContracts.test_training_failure_does_not_publish_partial_outputs) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 1.794s\n\nOK\n",
+        "test_count": 15
+      },
+      "status": "PASS",
+      "elapsed_seconds": 4.589642799999638
+    },
+    {
+      "name": "test_load_model.py",
+      "owner": "Chủ sở hữu module",
+      "details": {
+        "returncode": 0,
+        "stdout": "PASS Presets, finite probabilities, sum=1, shuffled column order and missing lab values\nPASS Missing/extra columns, invalid Sex, negative/infinite labs, missing Age rejected\nPASS Missing artifact directory rejected\nPASS Modified model rejected by checksum before deserialization\nPASS Historical comparison preserved after repeated training metadata updates\nPASS Train/test disjoint, all indices accounted for, serialized model metrics match metadata\nPASS Streamlit initial render, submit and all preset switches\nPASS Streamlit missing-lab submission\nPASS Streamlit real binary/multiclass disagreement warning displayed\nPASS Streamlit missing-model error stops inference without crash\nAll checks passed; saved Results/test_results.json\n",
+        "stderr": "2026-11-14 00:44:35.658 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-11-14 00:44:40.033 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n",
+        "test_count": 10
+      },
+      "status": "PASS",
+      "elapsed_seconds": 9.993854399999691
+    },
+    {
+      "name": "test_app_workbench.py",
+      "owner": "Chủ sở hữu module",
+      "details": {
+        "returncode": 0,
+        "stdout": "PASS Standalone CSV helper imports; UTF-8 BOM and reordered columns preserve feature values\nPASS Batch labels and every probability match single-record inference\nPASS Strict JSON preserves missing values, source inputs, out-of-range flags and model provenance\nPASS Malformed, duplicate, wrong-type, invalid, oversized and 501-row CSV rejected; 500 rows accepted\nPASS All missing labs use the fitted pipelines and retain missingness flags\nPASS Missing, partial, unexpected or invalid model checksums rejected\nPASS Five tabs render; result and JSON download persist after CV/data exploration changes\nPASS Six algorithm explanations and interactive scatter controls render without refitting models\nPASS Warm model cache detects changed bytes even when file size and modification time are preserved\nPASS Saved result is explicitly separate from unsubmitted inputs; missing lab disabled and sent as null\nPASS UI CSV upload, batch inference and downloadable output match core inference\nPASS Changed or invalid upload never displays stale batch download\nPASS Result from a different artifact fingerprint is invalidated\nPASS UI and regression tests leave saved models byte-for-byte unchanged\nALL 14 UPGRADE CHECKS PASS\n",
+        "stderr": "2026-11-14 00:44:46.085 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-11-14 00:44:48.899 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-11-14 00:44:51.088 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-11-14 00:44:53.189 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n",
+        "test_count": 14
+      },
+      "status": "PASS",
+      "elapsed_seconds": 12.722863900000448
+    },
+    {
+      "name": "analyze_errors.py",
+      "owner": "Chủ sở hữu module",
+      "details": {
+        "returncode": 0,
+        "stdout": "PASS unchanged model hashes; binary errors 3; multi errors 6; train-only permutation folds disjoint from test\n             mean       std\nfeature                    \nAST      0.145299  0.063233\nALP      0.097303  0.052197\nGGT      0.048895  0.038994\nCREA     0.025568  0.057891\nALT      0.023980  0.053927\nBIL      0.023523  0.029057\nCHOL     0.020042  0.035242\nPROT     0.018781  0.022748\nALB      0.015434  0.040891\nCHE      0.014741  0.040607\nSex      0.011004  0.027736\nAge      0.010864  0.031114\n",
+        "stderr": ""
+      },
+      "status": "PASS",
+      "elapsed_seconds": 7.287107699999979
+    },
+    {
+      "name": "algorithm_walkthrough.py",
+      "owner": "Chủ sở hữu module",
+      "details": {
+        "returncode": 0,
+        "stdout": "PASS six numerical algorithm walkthroughs; output: C:\\Users\\USER\\AppData\\Local\\Temp\\DA06_acceptance_sibrenzh\\Ky_thuat\\Results\\algorithm_walkthrough.json\nNo deployed model retraining or test evaluation; original data/models/metadata/split unchanged.\nlogistic_regression label= 1 probability= [0.0016602514866432827, 0.9983397485133567]\ngaussian_naive_bayes label= 1 probability= [2.5302871222247873e-38, 1.0]\nknn label= 1 probability= [0.2, 0.8]\ndecision_tree label= 1 probability= [0.0, 1.0]\nsvm label= 1 probability= [0.05121847296747251, 0.9487815270325274]\nrandom_forest label= 3 probability= [0.27, 0.06, 0.12, 0.29, 0.26]\nSVM margin: 1.0056343688284193\nDecision tree root: {'threshold': 53.04999923706055, 'left_class_counts': [422, 23], 'right_class_counts': [4, 43], 'left_gini': 0.09802802676429734, 'right_gini': 0.1557265731100046, 'weighted_child_gini': 0.10353987976886693, 'gain': 0.12876232130192422, 'feature': 'AST', 'gini_before_split': 0.23230220107079114}\nCompleted in 0.241 seconds.\n",
+        "stderr": ""
+      },
+      "status": "PASS",
+      "elapsed_seconds": 2.911579399999937
+    },
+    {
+      "name": "build_presentation_figures.py",
+      "owner": "Chủ sở hữu module",
+      "details": {
+        "returncode": 0,
+        "stdout": "PASS: verified source inputs; generated 3 figures and Results\\presentation_figures.json\n",
+        "stderr": ""
+      },
+      "status": "PASS",
+      "elapsed_seconds": 2.4262462000006053
+    },
+    {
+      "name": "Notebook Restart and Run All",
+      "owner": "Cả nhóm",
+      "details": {
+        "cells": 24,
+        "code_cells": 12,
+        "errors": 0,
+        "RUN_TRAINING": false,
+        "cwd": "C:\\Users\\USER\\AppData\\Local\\Temp\\DA06_acceptance_sibrenzh\\Ky_thuat",
+        "kernel_python": "D:\\HUIT\\Năm 3 Kỳ 1\\ML _ Học Máy\\Đồ án CK\\tmp\\handoff_20261112\\verification_env\\Scripts\\python.exe"
+      },
+      "status": "PASS",
+      "elapsed_seconds": 5.259498399999757
+    }
+  ],
+  "model_retraining": false,
+  "second_machine_test": false,
+  "browser_note": "AppTest runs Streamlit logic; it does not replace a real-browser or projector review.",
+  "packages": {
+    "numpy": {
+      "expected": "2.5.3",
+      "installed": "2.5.3"
+    },
+    "pandas": {
+      "expected": "3.0.6",
+      "installed": "3.0.6"
+    },
+    "scipy": {
+      "expected": "1.18.1",
+      "installed": "1.18.1"
+    },
+    "scikit-learn": {
+      "expected": "1.9.1",
+      "installed": "1.9.1"
+    },
+    "imbalanced-learn": {
+      "expected": "0.14.2",
+      "installed": "0.14.2"
+    },
+    "matplotlib": {
+      "expected": "3.11.2",
+      "installed": "3.11.2"
+    },
+    "seaborn": {
+      "expected": "0.13.2",
+      "installed": "0.13.2"
+    },
+    "joblib": {
+      "expected": "1.6.0",
+      "installed": "1.6.0"
+    },
+    "streamlit": {
+      "expected": "1.65.0",
+      "installed": "1.65.0"
+    },
+    "ipykernel": {
+      "expected": "7.3.0",
+      "installed": "7.3.0"
+    },
+    "nbclient": {
+      "expected": "0.11.0",
+      "installed": "0.11.0"
+    },
+    "nbformat": {
+      "expected": "5.11.1",
+      "installed": "5.11.1"
+    },
+    "threadpoolctl": {
+      "expected": "3.7.0",
+      "installed": "3.7.0"
+    }
+  },
+  "run_id": "DA06-v2-1b62c8453b-seed42",
+  "isolated_copy_used": true,
+  "software_checks_passed": 39,
+  "temporary_copy_removed": true,
+  "protected_sha256_before": {
+    "Data/HepatitisCdata.csv": "1b62c8453b7098b695c549b19cfe070458ce6b909f0e990b6cfce7ab3c44c273",
+    "Models/best_model_binary.pkl": "a3847fbba25d0971cecaf922084e7e5770b49c55d5a956e5be8dfc4ed4e972c4",
+    "Models/best_model_multiclass.pkl": "1927cfbe08040cf75038a6ec697cd7f91df8366f6f79618bd62e2bb71fe06e0c",
+    "Models/model_metadata.json": "078fd70c32628f4d4fc6f2706f0785de5a7f1023e59fa388d659ab4c2332b888"
+  },
+  "protected_sha256_after": {
+    "Data/HepatitisCdata.csv": "1b62c8453b7098b695c549b19cfe070458ce6b909f0e990b6cfce7ab3c44c273",
+    "Models/best_model_binary.pkl": "a3847fbba25d0971cecaf922084e7e5770b49c55d5a956e5be8dfc4ed4e972c4",
+    "Models/best_model_multiclass.pkl": "1927cfbe08040cf75038a6ec697cd7f91df8366f6f79618bd62e2bb71fe06e0c",
+    "Models/model_metadata.json": "078fd70c32628f4d4fc6f2706f0785de5a7f1023e59fa388d659ab4c2332b888"
+  },
+  "source_sha256": {
+    "Code/algorithm_walkthrough.py": "172f08bdf3111dcc571f85f43c3e85ec31868a211f762c0b8fe8107adcfd1ff0",
+    "Code/analyze_errors.py": "af87f7cb5febe1e353028f644a9ea9911649ecd3220307431d194faa95525089",
+    "Code/build_presentation_figures.py": "3b4cf4dbd265b79d4b404b7a74a4e70867c0ca5d12b5a2f494a22ce303c653b7",
+    "Code/check_project.py": "ce66b5de416265be0efd6c21e9c26bf50967ce28e447e443c430a5d22f7c58f4",
+    "Code/project_core.py": "57a2ec0bf73d1adf34ced2df1df80059e6055605f9005cd47fef0d250a3da9aa",
+    "Code/study_validation.py": "fa34d8a3c55ec13fc6e99b49bde4b4408b7c921e5707cc1fb63d4b302b05e06e",
+    "Code/test_app_workbench.py": "5682b9509703280ef184bdf8c0ecc1d91b2e61ec7a56770744da155d5b440c2a",
+    "Code/test_load_model.py": "5ff125b14f4cb33315b5f14b6f6457855b803533230b92d2eb4a53fbe7133c25",
+    "Code/test_upgrade_contracts.py": "43a5a678d5ae593bb62b0f3e14cb7e088c3cf7f5cc54b288ea86f569c26d6070",
+    "Code/train_models.py": "06028f4991ca292ed634232c71cb90d7ca59cb98aef5ac90b0d184ef0f7af1a6",
+    "App/app.py": "6229c98d752cb872dc42f986c46ecc433d8db6d2da2f100151c82ba95ba63850",
+    "App/workbench.py": "17fcfacb717ac1bb38445722525b97792c6d45bcf39a3d672f93f9aa00c31c96"
+  },
+  "source_sha256_after": {
+    "Code/algorithm_walkthrough.py": "172f08bdf3111dcc571f85f43c3e85ec31868a211f762c0b8fe8107adcfd1ff0",
+    "Code/analyze_errors.py": "af87f7cb5febe1e353028f644a9ea9911649ecd3220307431d194faa95525089",
+    "Code/build_presentation_figures.py": "3b4cf4dbd265b79d4b404b7a74a4e70867c0ca5d12b5a2f494a22ce303c653b7",
+    "Code/check_project.py": "ce66b5de416265be0efd6c21e9c26bf50967ce28e447e443c430a5d22f7c58f4",
+    "Code/project_core.py": "57a2ec0bf73d1adf34ced2df1df80059e6055605f9005cd47fef0d250a3da9aa",
+    "Code/study_validation.py": "fa34d8a3c55ec13fc6e99b49bde4b4408b7c921e5707cc1fb63d4b302b05e06e",
+    "Code/test_app_workbench.py": "5682b9509703280ef184bdf8c0ecc1d91b2e61ec7a56770744da155d5b440c2a",
+    "Code/test_load_model.py": "5ff125b14f4cb33315b5f14b6f6457855b803533230b92d2eb4a53fbe7133c25",
+    "Code/test_upgrade_contracts.py": "43a5a678d5ae593bb62b0f3e14cb7e088c3cf7f5cc54b288ea86f569c26d6070",
+    "Code/train_models.py": "06028f4991ca292ed634232c71cb90d7ca59cb98aef5ac90b0d184ef0f7af1a6",
+    "App/app.py": "6229c98d752cb872dc42f986c46ecc433d8db6d2da2f100151c82ba95ba63850",
+    "App/workbench.py": "17fcfacb717ac1bb38445722525b97792c6d45bcf39a3d672f93f9aa00c31c96"
+  },
+  "status": "PASS",
+  "elapsed_seconds": 47.97056840000005,
+  "finished_at_utc": "2026-11-13T17:45:11.551348+00:00"
+}

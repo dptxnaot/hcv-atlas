@@ -1,0 +1,251 @@
+{
+  "started_at_utc": "2026-12-08T19:32:51.024812+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\Public\\DA06_venv_test0912\\Scripts\\python.exe",
+  "technical_folder": "<thư mục tạm>\\Bản sao mới 0912\\Ky_thuat",
+  "full_acceptance_requested": false,
+  "checks": [
+    {
+      "name": "Python and pinned dependencies",
+      "owner": "Toàn",
+      "details": {
+        "numpy": {
+          "expected": "2.5.3",
+          "installed": "2.5.3"
+        },
+        "pandas": {
+          "expected": "3.0.6",
+          "installed": "3.0.6"
+        },
+        "scipy": {
+          "expected": "1.18.1",
+          "installed": "1.18.1"
+        },
+        "scikit-learn": {
+          "expected": "1.9.1",
+          "installed": "1.9.1"
+        },
+        "imbalanced-learn": {
+          "expected": "0.14.2",
+          "installed": "0.14.2"
+        },
+        "matplotlib": {
+          "expected": "3.11.2",
+          "installed": "3.11.2"
+        },
+        "seaborn": {
+          "expected": "0.13.2",
+          "installed": "0.13.2"
+        },
+        "joblib": {
+          "expected": "1.6.0",
+          "installed": "1.6.0"
+        },
+        "streamlit": {
+          "expected": "1.65.0",
+          "installed": "1.65.0"
+        },
+        "altair": {
+          "expected": "6.3.0",
+          "installed": "6.3.0"
+        },
+        "ipykernel": {
+          "expected": "7.3.0",
+          "installed": "7.3.0"
+        },
+        "nbclient": {
+          "expected": "0.11.0",
+          "installed": "0.11.0"
+        },
+        "nbformat": {
+          "expected": "5.11.1",
+          "installed": "5.11.1"
+        },
+        "threadpoolctl": {
+          "expected": "3.7.0",
+          "installed": "3.7.0"
+        }
+      },
+      "status": "PASS",
+      "elapsed_seconds": 0.40862689999630675
+    },
+    {
+      "name": "All Python sources parse",
+      "owner": "Cả nhóm",
+      "details": [
+        "Code/algorithm_walkthrough.py",
+        "Code/analyze_errors.py",
+        "Code/benchmark_deploy_check.py",
+        "Code/benchmark_prep.py",
+        "Code/benchmark_v3_reference.py",
+        "Code/benchmark_v4.py",
+        "Code/build_presentation_figures.py",
+        "Code/check_project.py",
+        "Code/model_comparison.py",
+        "Code/project_core.py",
+        "Code/study_validation.py",
+        "Code/test_app_workbench.py",
+        "Code/test_load_model.py",
+        "Code/test_upgrade_contracts.py",
+        "Code/train_models.py",
+        "App/app.py",
+        "App/workbench.py"
+      ],
+      "status": "PASS",
+      "elapsed_seconds": 0.08197209995705634
+    },
+    {
+      "name": "Code matches the locked team version (code_lock.json)",
+      "owner": "Toàn",
+      "details": {
+        "locked_files": 26
+      },
+      "status": "PASS",
+      "elapsed_seconds": 0.10670520004350692
+    },
+    {
+      "name": "Dataset, models, declared splits and prediction tables",
+      "owner": "Hưng, Châu, Quang",
+      "details": {
+        "observations": 615,
+        "features": [
+          "Age",
+          "Sex",
+          "ALB",
+          "ALP",
+          "ALT",
+          "AST",
+          "BIL",
+          "CHE",
+          "CHOL",
+          "CREA",
+          "GGT",
+          "PROT"
+        ],
+        "run_id": "DA06-v4-1b62c8453b-0c487dc3d105",
+        "models": {
+          "best_model_binary.pkl": "45b46e9c6d0ad6cb81f09d6559fb8175217f3fe57b87ee21d4ff4a18cf7b5ed0",
+          "best_model_multiclass.pkl": "1f77b8acf29e6424870ff929a31bedc30a56d72fb3e4bb8dc660554a595782f5"
+        },
+        "saved_prediction_tables": "verified against the loaded models"
+      },
+      "status": "PASS",
+      "elapsed_seconds": 17.37087749998318
+    }
+  ],
+  "model_retraining": false,
+  "second_machine_test": false,
+  "browser_note": "AppTest runs Streamlit logic; it does not replace a real-browser or projector review.",
+  "packages": {
+    "numpy": {
+      "expected": "2.5.3",
+      "installed": "2.5.3"
+    },
+    "pandas": {
+      "expected": "3.0.6",
+      "installed": "3.0.6"
+    },
+    "scipy": {
+      "expected": "1.18.1",
+      "installed": "1.18.1"
+    },
+    "scikit-learn": {
+      "expected": "1.9.1",
+      "installed": "1.9.1"
+    },
+    "imbalanced-learn": {
+      "expected": "0.14.2",
+      "installed": "0.14.2"
+    },
+    "matplotlib": {
+      "expected": "3.11.2",
+      "installed": "3.11.2"
+    },
+    "seaborn": {
+      "expected": "0.13.2",
+      "installed": "0.13.2"
+    },
+    "joblib": {
+      "expected": "1.6.0",
+      "installed": "1.6.0"
+    },
+    "streamlit": {
+      "expected": "1.65.0",
+      "installed": "1.65.0"
+    },
+    "altair": {
+      "expected": "6.3.0",
+      "installed": "6.3.0"
+    },
+    "ipykernel": {
+      "expected": "7.3.0",
+      "installed": "7.3.0"
+    },
+    "nbclient": {
+      "expected": "0.11.0",
+      "installed": "0.11.0"
+    },
+    "nbformat": {
+      "expected": "5.11.1",
+      "installed": "5.11.1"
+    },
+    "threadpoolctl": {
+      "expected": "3.7.0",
+      "installed": "3.7.0"
+    }
+  },
+  "run_id": "DA06-v4-1b62c8453b-0c487dc3d105",
+  "protected_sha256_before": {
+    "Data/HepatitisCdata.csv": "1b62c8453b7098b695c549b19cfe070458ce6b909f0e990b6cfce7ab3c44c273",
+    "Models/best_model_binary.pkl": "45b46e9c6d0ad6cb81f09d6559fb8175217f3fe57b87ee21d4ff4a18cf7b5ed0",
+    "Models/best_model_multiclass.pkl": "1f77b8acf29e6424870ff929a31bedc30a56d72fb3e4bb8dc660554a595782f5",
+    "Models/model_metadata.json": "7125a7582a31ce8b3733d7067dc972612dcafe60953d04515b537ce270f73b25"
+  },
+  "protected_sha256_after": {
+    "Data/HepatitisCdata.csv": "1b62c8453b7098b695c549b19cfe070458ce6b909f0e990b6cfce7ab3c44c273",
+    "Models/best_model_binary.pkl": "45b46e9c6d0ad6cb81f09d6559fb8175217f3fe57b87ee21d4ff4a18cf7b5ed0",
+    "Models/best_model_multiclass.pkl": "1f77b8acf29e6424870ff929a31bedc30a56d72fb3e4bb8dc660554a595782f5",
+    "Models/model_metadata.json": "7125a7582a31ce8b3733d7067dc972612dcafe60953d04515b537ce270f73b25"
+  },
+  "source_sha256": {
+    "Code/algorithm_walkthrough.py": "d5048aa8ef78925e6769aadd793020d9f1b490f4b0d468ae83935bf8d690914e",
+    "Code/analyze_errors.py": "e9ed191087142829f7207585b8bdfe1df13816265d57126b52205501608650ab",
+    "Code/benchmark_deploy_check.py": "eb393360153cdd22bb414e27d8867980eab7716ceb464647e47fb962fd56030f",
+    "Code/benchmark_prep.py": "b5e44417b852bfcc0d7e54c3a5831ee3c32c1404169fa717135ede62fe6ae93c",
+    "Code/benchmark_v3_reference.py": "37376e879956b85373c5fabd51e0a52b6d8435ce6ea7c818841907227fb9a73a",
+    "Code/benchmark_v4.py": "7f49b09acb90cd38e95319612322d3b1fdf3238950f44deda10d623e6f5bcc65",
+    "Code/build_presentation_figures.py": "6e733ee69a7a024e6e2036d14f3aeef7a27e2038119c142776e848a5f80cfc2c",
+    "Code/check_project.py": "6eaf7cce702b67b85f0c923957c0603c4734ba18176e217d1c0174fc545ed434",
+    "Code/model_comparison.py": "fb3b4a2e48bd77e9a77827561b55e414ba68dbe89d56b687ffd92194cc10c2fe",
+    "Code/project_core.py": "07d2fadcbc7a5f9fc65982d7fd1c87d80e4c25d91554bd4a581a9f71cbd3af50",
+    "Code/study_validation.py": "fa34d8a3c55ec13fc6e99b49bde4b4408b7c921e5707cc1fb63d4b302b05e06e",
+    "Code/test_app_workbench.py": "84cd24c9070a37af0758e079b5113609330a09b7ca9118c9805a2c5a875cabd8",
+    "Code/test_load_model.py": "44881d6c6bdd79012fbc06524b6c6daaba96543f7b9717ada3af36058bba4bf5",
+    "Code/test_upgrade_contracts.py": "d01c8924a7503d05d21f875077d156589eb384cb43eee1f1b90dd98af2e6d305",
+    "Code/train_models.py": "c0e8b9d401099bf00d21ea346bf88b7f149842a66f7b6b8e52b2b85ec04fa438",
+    "App/app.py": "ad07dece7f00ca36fb6f861d8bba810f12eb33618ea77adc38c20b4debf700bf",
+    "App/workbench.py": "4b2a211c417fbf277fcd7176763d052d26c17237221bc62b32814cfe6077ab12"
+  },
+  "source_sha256_after": {
+    "Code/algorithm_walkthrough.py": "d5048aa8ef78925e6769aadd793020d9f1b490f4b0d468ae83935bf8d690914e",
+    "Code/analyze_errors.py": "e9ed191087142829f7207585b8bdfe1df13816265d57126b52205501608650ab",
+    "Code/benchmark_deploy_check.py": "eb393360153cdd22bb414e27d8867980eab7716ceb464647e47fb962fd56030f",
+    "Code/benchmark_prep.py": "b5e44417b852bfcc0d7e54c3a5831ee3c32c1404169fa717135ede62fe6ae93c",
+    "Code/benchmark_v3_reference.py": "37376e879956b85373c5fabd51e0a52b6d8435ce6ea7c818841907227fb9a73a",
+    "Code/benchmark_v4.py": "7f49b09acb90cd38e95319612322d3b1fdf3238950f44deda10d623e6f5bcc65",
+    "Code/build_presentation_figures.py": "6e733ee69a7a024e6e2036d14f3aeef7a27e2038119c142776e848a5f80cfc2c",
+    "Code/check_project.py": "6eaf7cce702b67b85f0c923957c0603c4734ba18176e217d1c0174fc545ed434",
+    "Code/model_comparison.py": "fb3b4a2e48bd77e9a77827561b55e414ba68dbe89d56b687ffd92194cc10c2fe",
+    "Code/project_core.py": "07d2fadcbc7a5f9fc65982d7fd1c87d80e4c25d91554bd4a581a9f71cbd3af50",
+    "Code/study_validation.py": "fa34d8a3c55ec13fc6e99b49bde4b4408b7c921e5707cc1fb63d4b302b05e06e",
+    "Code/test_app_workbench.py": "84cd24c9070a37af0758e079b5113609330a09b7ca9118c9805a2c5a875cabd8",
+    "Code/test_load_model.py": "44881d6c6bdd79012fbc06524b6c6daaba96543f7b9717ada3af36058bba4bf5",
+    "Code/test_upgrade_contracts.py": "d01c8924a7503d05d21f875077d156589eb384cb43eee1f1b90dd98af2e6d305",
+    "Code/train_models.py": "c0e8b9d401099bf00d21ea346bf88b7f149842a66f7b6b8e52b2b85ec04fa438",
+    "App/app.py": "ad07dece7f00ca36fb6f861d8bba810f12eb33618ea77adc38c20b4debf700bf",
+    "App/workbench.py": "4b2a211c417fbf277fcd7176763d052d26c17237221bc62b32814cfe6077ab12"
+  },
+  "status": "PASS",
+  "elapsed_seconds": 18.311914000019897,
+  "finished_at_utc": "2026-12-08T19:33:09.337220+00:00"
+}

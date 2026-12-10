@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "app_version": "3.0",
+  "run_id": "DA06-v4-1b62c8453b-0c487dc3d105",
+  "checks": [
+    "Standalone CSV helper imports; UTF-8 BOM and reordered columns preserve feature values",
+    "Batch labels and every probability match single-record inference",
+    "Strict JSON preserves missing values, source inputs, out-of-range flags and model provenance",
+    "Malformed, duplicate, wrong-type, invalid, oversized and 1001-row CSV rejected; 1000 rows accepted",
+    "Original UCI/Kaggle layout accepted: ID dropped, Sex m/f mapped, Category kept apart and never used as a feature",
+    "All missing labs use the fitted pipelines and retain missingness flags",
+    "Missing, partial, unexpected or invalid model checksums rejected",
+    "Three main tabs and three model/data sub-tabs render; result and JSON download persist after CV/data exploration changes",
+    "Six algorithm explanations and interactive scatter controls render without refitting models",
+    "Warm model cache detects changed bytes even when file size and modification time are preserved",
+    "Saved result is explicitly separate from unsubmitted inputs; missing lab disabled and sent as null",
+    "UI CSV upload, batch inference and downloadable output match core inference",
+    "UI accepts the original data file, predicts all 615 rows and warns that they overlap training data",
+    "Changed or invalid upload never displays stale batch download",
+    "Result from a different artifact fingerprint is invalidated",
+    "UI and regression tests leave saved models byte-for-byte unchanged"
+  ],
+  "artifact_sha256": {
+    "best_model_binary.pkl": "45b46e9c6d0ad6cb81f09d6559fb8175217f3fe57b87ee21d4ff4a18cf7b5ed0",
+    "best_model_multiclass.pkl": "1f77b8acf29e6424870ff929a31bedc30a56d72fb3e4bb8dc660554a595782f5"
+  },
+  "scope": "Software and same-machine UI tests. No retraining or new claim of clinical/model accuracy."
+}

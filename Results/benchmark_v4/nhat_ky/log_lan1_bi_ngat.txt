@@ -1,0 +1,10 @@
+01:51:03 Giao thức SHA-256 6a73f94f8c152cf4 | train {'binary': 492, 'multi': 492}
+01:51:03 binary số cấu hình mỗi họ: {'Gaussian Naive Bayes': 16, 'Logistic Regression': 36, 'K-Nearest Neighbors': 72, 'Decision Tree': 112, 'Support Vector Machine': 212, 'Bagging (Decision Tree)': 8, 'Random Forest': 36, 'AdaBoost': 54, 'Gradient Boosting': 32, 'Soft Voting (LR+SVM+RF)': 2}
+01:51:32 binary fold 1 / 10 Gaussian Naive Bayes f2 0.8824 (26.2s)
+01:51:45 binary fold 1 / 10 Logistic Regression f2 0.8696 (11.0s)
+01:52:08 binary fold 1 / 10 K-Nearest Neighbors f2 0.9375 (20.8s)
+01:52:15 binary fold 1 / 10 Decision Tree f2 0.9091 (6.1s)
+01:53:23 binary fold 1 / 10 Support Vector Machine f2 0.9559 (65.7s)
+01:53:41 binary fold 1 / 10 Bagging (Decision Tree) f2 0.8594 (13.9s)
+01:54:09 binary fold 1 / 10 Random Forest f2 0.8594 (25.2s)
+01:54:35 binary fold 1 / 10 AdaBoost f2 0.8594 (24.7s)

@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "source_url": "https://archive.ics.uci.edu/static/public/571/hcv+data.zip",
+  "source_file": "hcvdat0.csv",
+  "csv_shape": [
+    615,
+    14
+  ],
+  "local_sha256": "1b62c8453b7098b695c549b19cfe070458ce6b909f0e990b6cfce7ab3c44c273",
+  "official_csv_sha256": "1b62c8453b7098b695c549b19cfe070458ce6b909f0e990b6cfce7ab3c44c273",
+  "comparison": "Parsed rows, columns, values, dtypes and missingness equal with check_exact=True",
+  "teacher_suggested_url": "https://www.kaggle.com/datasets/fedesoriano/hepatitis-c-dataset",
+  "kaggle_file_bytes_verified": false,
+  "uci_bytes_equal": true
+}

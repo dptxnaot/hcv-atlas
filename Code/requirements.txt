@@ -1,0 +1,15 @@
+# Python 3.12.10; environment used for the verified study
+numpy==2.5.3
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib==1.6.0
+streamlit==1.65.0
+altair==6.3.0
+ipykernel==7.3.0
+nbclient==0.11.0
+nbformat==5.11.1
+threadpoolctl==3.7.0

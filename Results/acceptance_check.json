@@ -1,0 +1,351 @@
+{
+  "started_at_utc": "2026-12-10T10:28:47.449455+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\Public\\DA06_venv\\Scripts\\python.exe",
+  "technical_folder": "D:\\HUIT\\Năm 3 Kỳ 1\\ML _ Học Máy\\Đồ án CK\\1_Do_an_chinh\\Ky_thuat",
+  "full_acceptance_requested": true,
+  "checks": [
+    {
+      "name": "Python and pinned dependencies",
+      "owner": "Toàn",
+      "details": {
+        "numpy": {
+          "expected": "2.5.3",
+          "installed": "2.5.3"
+        },
+        "pandas": {
+          "expected": "3.0.6",
+          "installed": "3.0.6"
+        },
+        "scipy": {
+          "expected": "1.18.1",
+          "installed": "1.18.1"
+        },
+        "scikit-learn": {
+          "expected": "1.9.1",
+          "installed": "1.9.1"
+        },
+        "imbalanced-learn": {
+          "expected": "0.14.2",
+          "installed": "0.14.2"
+        },
+        "matplotlib": {
+          "expected": "3.11.2",
+          "installed": "3.11.2"
+        },
+        "seaborn": {
+          "expected": "0.13.2",
+          "installed": "0.13.2"
+        },
+        "joblib": {
+          "expected": "1.6.0",
+          "installed": "1.6.0"
+        },
+        "streamlit": {
+          "expected": "1.65.0",
+          "installed": "1.65.0"
+        },
+        "altair": {
+          "expected": "6.3.0",
+          "installed": "6.3.0"
+        },
+        "ipykernel": {
+          "expected": "7.3.0",
+          "installed": "7.3.0"
+        },
+        "nbclient": {
+          "expected": "0.11.0",
+          "installed": "0.11.0"
+        },
+        "nbformat": {
+          "expected": "5.11.1",
+          "installed": "5.11.1"
+        },
+        "threadpoolctl": {
+          "expected": "3.7.0",
+          "installed": "3.7.0"
+        }
+      },
+      "status": "PASS",
+      "elapsed_seconds": 0.01953470000080415
+    },
+    {
+      "name": "All Python sources parse",
+      "owner": "Cả nhóm",
+      "details": [
+        "Code/algorithm_walkthrough.py",
+        "Code/analyze_errors.py",
+        "Code/baseline_comparison.py",
+        "Code/benchmark_deploy_check.py",
+        "Code/benchmark_prep.py",
+        "Code/benchmark_v3_reference.py",
+        "Code/benchmark_v4.py",
+        "Code/build_presentation_figures.py",
+        "Code/check_project.py",
+        "Code/model_comparison.py",
+        "Code/project_core.py",
+        "Code/study_validation.py",
+        "Code/test_app_workbench.py",
+        "Code/test_load_model.py",
+        "Code/test_upgrade_contracts.py",
+        "Code/train_models.py",
+        "App/app.py",
+        "App/workbench.py"
+      ],
+      "status": "PASS",
+      "elapsed_seconds": 0.05535719999897992
+    },
+    {
+      "name": "Code matches the locked team version (code_lock.json)",
+      "owner": "Toàn",
+      "details": {
+        "locked_files": 27
+      },
+      "status": "PASS",
+      "elapsed_seconds": 0.03177300000243122
+    },
+    {
+      "name": "Dataset, models, declared splits and prediction tables",
+      "owner": "Hưng, Châu, Quang",
+      "details": {
+        "observations": 615,
+        "features": [
+          "Age",
+          "Sex",
+          "ALB",
+          "ALP",
+          "ALT",
+          "AST",
+          "BIL",
+          "CHE",
+          "CHOL",
+          "CREA",
+          "GGT",
+          "PROT"
+        ],
+        "run_id": "DA06-v4-1b62c8453b-0c487dc3d105",
+        "models": {
+          "best_model_binary.pkl": "45b46e9c6d0ad6cb81f09d6559fb8175217f3fe57b87ee21d4ff4a18cf7b5ed0",
+          "best_model_multiclass.pkl": "1f77b8acf29e6424870ff929a31bedc30a56d72fb3e4bb8dc660554a595782f5"
+        },
+        "saved_prediction_tables": "verified against the loaded models"
+      },
+      "status": "PASS",
+      "elapsed_seconds": 2.102737099998194
+    },
+    {
+      "name": "test_upgrade_contracts.py",
+      "owner": "Chủ sở hữu module",
+      "details": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "test_binary_label_equals_calibrated_probability_at_threshold (__main__.UpgradeContracts.test_binary_label_equals_calibrated_probability_at_threshold) ... ok\ntest_boolean_is_not_a_measurement_or_sex_code (__main__.UpgradeContracts.test_boolean_is_not_a_measurement_or_sex_code) ... ok\ntest_complex_values_are_not_silently_truncated (__main__.UpgradeContracts.test_complex_values_are_not_silently_truncated) ... ok\ntest_corrected_ttest_hand_example (__main__.UpgradeContracts.test_corrected_ttest_hand_example) ... ok\ntest_dataset_checksum_mismatch_stops_analysis (__main__.UpgradeContracts.test_dataset_checksum_mismatch_stops_analysis) ... ok\ntest_duplicate_and_fractional_split_indices_rejected (__main__.UpgradeContracts.test_duplicate_and_fractional_split_indices_rejected) ... ok\ntest_fractional_prediction_indices_cannot_be_truncated (__main__.UpgradeContracts.test_fractional_prediction_indices_cannot_be_truncated) ... ok\ntest_huge_finite_value_rejected_before_inference (__main__.UpgradeContracts.test_huge_finite_value_rejected_before_inference) ... ok\ntest_large_outside_observed_value_is_still_allowed (__main__.UpgradeContracts.test_large_outside_observed_value_is_still_allowed) ... ok\ntest_model_comparison_matches_saved_selection (__main__.UpgradeContracts.test_model_comparison_matches_saved_selection) ... ok\ntest_nul_in_csv_is_rejected_without_truncating_cell (__main__.UpgradeContracts.test_nul_in_csv_is_rejected_without_truncating_cell) ... ok\ntest_nullable_lab_values_remain_missing (__main__.UpgradeContracts.test_nullable_lab_values_remain_missing) ... ok\ntest_prediction_rows_cannot_be_substituted_or_duplicated (__main__.UpgradeContracts.test_prediction_rows_cannot_be_substituted_or_duplicated) ... ok\ntest_probability_nan_is_rejected (__main__.UpgradeContracts.test_probability_nan_is_rejected) ... ok\ntest_publish_removes_obsolete_v3_outputs_only (__main__.UpgradeContracts.test_publish_removes_obsolete_v3_outputs_only) ... ok\ntest_saved_probabilities_are_verified (__main__.UpgradeContracts.test_saved_probabilities_are_verified) ... ok\ntest_split_must_match_declared_seed (__main__.UpgradeContracts.test_split_must_match_declared_seed) ... ok\ntest_threshold_tampering_is_rejected (__main__.UpgradeContracts.test_threshold_tampering_is_rejected) ... ok\ntest_training_failure_does_not_publish_partial_outputs (__main__.UpgradeContracts.test_training_failure_does_not_publish_partial_outputs) ... ok\n\n----------------------------------------------------------------------\nRan 19 tests in 1.546s\n\nOK\n",
+        "test_count": 19
+      },
+      "status": "PASS",
+      "elapsed_seconds": 3.831734100000176
+    },
+    {
+      "name": "test_load_model.py",
+      "owner": "Chủ sở hữu module",
+      "details": {
+        "returncode": 0,
+        "stdout": "PASS Presets, finite probabilities, sum=1, shuffled column order and missing lab values\nPASS Missing/extra columns, invalid Sex, negative/infinite labs, missing Age rejected\nPASS Missing artifact directory rejected\nPASS Modified model rejected by checksum before deserialization\nPASS Python/scikit-learn minor mismatch blocked before deserialization; patch or other-library mismatch warned\nPASS Historical comparison preserved after repeated training metadata updates\nPASS Train/test disjoint, all indices accounted for, serialized model metrics match metadata\nPASS Streamlit initial render, submit and all preset switches\nPASS Streamlit missing-lab submission\nPASS Streamlit real binary/multiclass disagreement warning displayed\nPASS Streamlit missing-model error stops inference without crash\nAll checks passed; saved Results/test_results.json\n",
+        "stderr": "2026-12-10 17:28:57.902 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-10 17:29:01.133 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n",
+        "test_count": 11
+      },
+      "status": "PASS",
+      "elapsed_seconds": 8.197989500000403
+    },
+    {
+      "name": "test_app_workbench.py",
+      "owner": "Chủ sở hữu module",
+      "details": {
+        "returncode": 0,
+        "stdout": "PASS Standalone CSV helper imports; UTF-8 BOM and reordered columns preserve feature values\nPASS Batch labels and every probability match single-record inference\nPASS Strict JSON preserves missing values, source inputs, out-of-range flags and model provenance\nPASS Malformed, duplicate, wrong-type, invalid, oversized and 1001-row CSV rejected; 1000 rows accepted\nPASS Original UCI/Kaggle layout accepted: ID dropped, Sex m/f mapped, Category kept apart and never used as a feature\nPASS All missing labs use the fitted pipelines and retain missingness flags\nPASS Missing, partial, unexpected or invalid model checksums rejected\nPASS Three main tabs and three model/data sub-tabs render; result and JSON download persist after CV/data exploration changes\nPASS Six algorithm explanations and interactive scatter controls render without refitting models\nPASS Warm model cache detects changed bytes even when file size and modification time are preserved\nPASS Saved result is explicitly separate from unsubmitted inputs; missing lab disabled and sent as null\nPASS UI CSV upload, batch inference and downloadable output match core inference\nPASS UI accepts the original data file, predicts all 615 rows and warns that they overlap training data\nPASS Changed or invalid upload never displays stale batch download\nPASS Result from a different artifact fingerprint is invalidated\nPASS UI and regression tests leave saved models byte-for-byte unchanged\nALL 16 UPGRADE CHECKS PASS\n",
+        "stderr": "2026-12-10 17:29:05.859 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-10 17:29:07.493 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-10 17:29:09.577 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-10 17:29:12.520 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n",
+        "test_count": 16
+      },
+      "status": "PASS",
+      "elapsed_seconds": 11.181516000000556
+    },
+    {
+      "name": "analyze_errors.py",
+      "owner": "Chủ sở hữu module",
+      "details": {
+        "returncode": 0,
+        "stdout": "PASS unchanged model hashes; binary errors 2; multi errors 6; train-only permutation folds disjoint from test\nBootstrap 2000 test binary f1: 0.9412, 95% CI [0.8332, 1.0000]\nBootstrap 2000 test binary f2: 0.9756, 95% CI [0.9259, 1.0000]\nBootstrap 2000 test multiclass macro_f1: 0.6000, 95% CI [0.4379, 0.7427]\nOOF calibration (train): binary Brier 0.0231, ECE 0.0169; multiclass Brier 0.1239, top-label ECE 0.0954\n             mean       std\nfeature                    \nAST      0.140237  0.076291\nALP      0.078544  0.076617\nGGT      0.050913  0.047298\nALT      0.039609  0.042084\nPROT     0.029771  0.033292\nBIL      0.029174  0.032759\nCREA     0.020379  0.026734\nCHOL     0.018776  0.039663\nALB      0.013723  0.027832\nSex      0.013398  0.026843\nCHE      0.007830  0.025905\nAge      0.005895  0.029871\n",
+        "stderr": ""
+      },
+      "status": "PASS",
+      "elapsed_seconds": 16.521591400000034
+    },
+    {
+      "name": "algorithm_walkthrough.py",
+      "owner": "Chủ sở hữu module",
+      "details": {
+        "returncode": 0,
+        "stdout": "PASS six numerical algorithm walkthroughs; output: C:\\Users\\USER\\AppData\\Local\\Temp\\DA06_acceptance_g7gj6hzo\\Ky_thuat\\Results\\algorithm_walkthrough.json\nNo deployed model retraining or test evaluation; original data/models/metadata/split unchanged.\nlogistic_regression label= 1 probability= [0.0016602514866432827, 0.9983397485133567]\ngaussian_naive_bayes label= 1 probability= [2.5302871222247873e-38, 1.0]\nknn label= 1 probability= [0.2, 0.8]\ndecision_tree label= 1 probability= [0.0, 1.0]\nsvm label= 1 probability= [0.03229964481454728, 0.9677003551854527]\nrandom_forest label= 0 probability= [0.29, 0.04, 0.13666666666666666, 0.26666666666666666, 0.26666666666666666]\nSVM margin: 1.009346028620616\nSVM calibrated P(y=1): 0.9677003551854525 | threshold: 0.15139525925367298 | train rows max gap to predict_proba: 0.0\nDecision tree root: {'threshold': 53.04999923706055, 'left_class_counts': [422, 23], 'right_class_counts': [4, 43], 'left_gini': 0.09802802676429734, 'right_gini': 0.1557265731100046, 'weighted_child_gini': 0.10353987976886693, 'gain': 0.12876232130192422, 'feature': 'AST', 'gini_before_split': 0.23230220107079114}\nCompleted in 0.297 seconds.\n",
+        "stderr": ""
+      },
+      "status": "PASS",
+      "elapsed_seconds": 2.8848972999985563
+    },
+    {
+      "name": "model_comparison.py",
+      "owner": "Chủ sở hữu module",
+      "details": {
+        "returncode": 0,
+        "stdout": "binary: highest nested mean Support Vector Machine, Friedman p=0.0002, 1-SE threshold=0.8841\n  Support Vector Machine   mean=0.9040 rank=2.5 1SE=True (selected)\n  AdaBoost                 mean=0.8669 rank=3.8 1SE=False gap=0.0371 won=6/10 p_naive=0.097 p_corr=0.349\n  Random Forest            mean=0.8584 rank=4.5 1SE=False gap=0.0456 won=7/10 p_naive=0.073 p_corr=0.307\n  Soft Voting (LR+SVM+RF)  mean=0.8546 rank=4.7 1SE=False gap=0.0495 won=8/10 p_naive=0.018 p_corr=0.156\n  Gaussian Naive Bayes     mean=0.8531 rank=4.3 1SE=False gap=0.0509 won=7/10 p_naive=0.051 p_corr=0.261\n  Gradient Boosting        mean=0.8287 rank=6.0 1SE=False gap=0.0753 won=7/10 p_naive=0.034 p_corr=0.215\n  Bagging (Decision Tree)  mean=0.8050 rank=7.5 1SE=False gap=0.0990 won=9/10 p_naive=0.002 p_corr=0.050\n  K-Nearest Neighbors      mean=0.7997 rank=6.3 1SE=False gap=0.1043 won=9/10 p_naive=0.004 p_corr=0.069\n  Logistic Regression      mean=0.7983 rank=7.5 1SE=False gap=0.1057 won=10/10 p_naive=0.000 p_corr=0.014\n  Decision Tree            mean=0.7757 rank=7.8 1SE=False gap=0.1283 won=10/10 p_naive=0.000 p_corr=0.014\n  SVM triển khai (hiệu chuẩn + ngưỡng F2): mean=0.9181 gain=+0.0141 better/worse folds=4/0 p_corr=0.333\nmulti: highest nested mean Random Forest, Friedman p=0.0038, 1-SE threshold=0.6060\n  Random Forest            mean=0.6331 rank=3.4 1SE=True (selected)\n  Support Vector Machine   mean=0.6253 rank=4.0 1SE=True gap=0.0078 won=5/10 p_naive=0.843 p_corr=0.916\n  Soft Voting (LR+SVM+RF)  mean=0.6236 rank=4.2 1SE=True gap=0.0095 won=7/10 p_naive=0.788 p_corr=0.886\n  Gaussian Naive Bayes     mean=0.6172 rank=4.6 1SE=True gap=0.0159 won=7/10 p_naive=0.562 p_corr=0.755\n  Logistic Regression      mean=0.6010 rank=5.2 1SE=False gap=0.0321 won=6/10 p_naive=0.533 p_corr=0.737\n  Bagging (Decision Tree)  mean=0.5831 rank=5.2 1SE=False gap=0.0500 won=6/10 p_naive=0.123 p_corr=0.386\n  Gradient Boosting        mean=0.5463 rank=6.1 1SE=False gap=0.0868 won=7/10 p_naive=0.048 p_corr=0.252\n  K-Nearest Neighbors      mean=0.5352 rank=7.3 1SE=False gap=0.0979 won=9/10 p_naive=0.005 p_corr=0.083\n  AdaBoost                 mean=0.5071 rank=7.0 1SE=False gap=0.1260 won=9/10 p_naive=0.005 p_corr=0.077\n  Decision Tree            mean=0.4926 rank=8.1 1SE=False gap=0.1405 won=10/10 p_naive=0.001 p_corr=0.024\nSaved Results/model_significance.json and Figures/Slide/s3_7_kiem_dinh_chenh_lech.png\n",
+        "stderr": ""
+      },
+      "status": "PASS",
+      "elapsed_seconds": 2.718873199999507
+    },
+    {
+      "name": "build_presentation_figures.py",
+      "owner": "Chủ sở hữu module",
+      "details": {
+        "returncode": 0,
+        "stdout": "PASS: verified source inputs; generated 4 figures and Results\\presentation_figures.json\n",
+        "stderr": ""
+      },
+      "status": "PASS",
+      "elapsed_seconds": 3.051648099997692
+    },
+    {
+      "name": "Notebook Restart and Run All",
+      "owner": "Cả nhóm",
+      "details": {
+        "cells": 70,
+        "code_cells": 33,
+        "errors": 0,
+        "RUN_TRAINING": false,
+        "cwd": "C:\\Users\\USER\\AppData\\Local\\Temp\\DA06_acceptance_g7gj6hzo\\Ky_thuat",
+        "kernel_python": "C:\\Users\\Public\\DA06_venv\\Scripts\\python.exe"
+      },
+      "status": "PASS",
+      "elapsed_seconds": 65.76252589999785
+    }
+  ],
+  "model_retraining": false,
+  "second_machine_test": false,
+  "browser_note": "AppTest runs Streamlit logic; it does not replace a real-browser or projector review.",
+  "packages": {
+    "numpy": {
+      "expected": "2.5.3",
+      "installed": "2.5.3"
+    },
+    "pandas": {
+      "expected": "3.0.6",
+      "installed": "3.0.6"
+    },
+    "scipy": {
+      "expected": "1.18.1",
+      "installed": "1.18.1"
+    },
+    "scikit-learn": {
+      "expected": "1.9.1",
+      "installed": "1.9.1"
+    },
+    "imbalanced-learn": {
+      "expected": "0.14.2",
+      "installed": "0.14.2"
+    },
+    "matplotlib": {
+      "expected": "3.11.2",
+      "installed": "3.11.2"
+    },
+    "seaborn": {
+      "expected": "0.13.2",
+      "installed": "0.13.2"
+    },
+    "joblib": {
+      "expected": "1.6.0",
+      "installed": "1.6.0"
+    },
+    "streamlit": {
+      "expected": "1.65.0",
+      "installed": "1.65.0"
+    },
+    "altair": {
+      "expected": "6.3.0",
+      "installed": "6.3.0"
+    },
+    "ipykernel": {
+      "expected": "7.3.0",
+      "installed": "7.3.0"
+    },
+    "nbclient": {
+      "expected": "0.11.0",
+      "installed": "0.11.0"
+    },
+    "nbformat": {
+      "expected": "5.11.1",
+      "installed": "5.11.1"
+    },
+    "threadpoolctl": {
+      "expected": "3.7.0",
+      "installed": "3.7.0"
+    }
+  },
+  "run_id": "DA06-v4-1b62c8453b-0c487dc3d105",
+  "isolated_copy_used": true,
+  "software_checks_passed": 46,
+  "temporary_copy_removed": true,
+  "protected_sha256_before": {
+    "Data/HepatitisCdata.csv": "1b62c8453b7098b695c549b19cfe070458ce6b909f0e990b6cfce7ab3c44c273",
+    "Models/best_model_binary.pkl": "45b46e9c6d0ad6cb81f09d6559fb8175217f3fe57b87ee21d4ff4a18cf7b5ed0",
+    "Models/best_model_multiclass.pkl": "1f77b8acf29e6424870ff929a31bedc30a56d72fb3e4bb8dc660554a595782f5",
+    "Models/model_metadata.json": "7125a7582a31ce8b3733d7067dc972612dcafe60953d04515b537ce270f73b25"
+  },
+  "protected_sha256_after": {
+    "Data/HepatitisCdata.csv": "1b62c8453b7098b695c549b19cfe070458ce6b909f0e990b6cfce7ab3c44c273",
+    "Models/best_model_binary.pkl": "45b46e9c6d0ad6cb81f09d6559fb8175217f3fe57b87ee21d4ff4a18cf7b5ed0",
+    "Models/best_model_multiclass.pkl": "1f77b8acf29e6424870ff929a31bedc30a56d72fb3e4bb8dc660554a595782f5",
+    "Models/model_metadata.json": "7125a7582a31ce8b3733d7067dc972612dcafe60953d04515b537ce270f73b25"
+  },
+  "source_sha256": {
+    "Code/algorithm_walkthrough.py": "d5048aa8ef78925e6769aadd793020d9f1b490f4b0d468ae83935bf8d690914e",
+    "Code/analyze_errors.py": "e9ed191087142829f7207585b8bdfe1df13816265d57126b52205501608650ab",
+    "Code/baseline_comparison.py": "02a7c13776ff524b8fe7e02835c19aa75c84e3f8271d01aebc2d5c40f1120d8c",
+    "Code/benchmark_deploy_check.py": "eb393360153cdd22bb414e27d8867980eab7716ceb464647e47fb962fd56030f",
+    "Code/benchmark_prep.py": "b5e44417b852bfcc0d7e54c3a5831ee3c32c1404169fa717135ede62fe6ae93c",
+    "Code/benchmark_v3_reference.py": "37376e879956b85373c5fabd51e0a52b6d8435ce6ea7c818841907227fb9a73a",
+    "Code/benchmark_v4.py": "7f49b09acb90cd38e95319612322d3b1fdf3238950f44deda10d623e6f5bcc65",
+    "Code/build_presentation_figures.py": "6e733ee69a7a024e6e2036d14f3aeef7a27e2038119c142776e848a5f80cfc2c",
+    "Code/check_project.py": "6eaf7cce702b67b85f0c923957c0603c4734ba18176e217d1c0174fc545ed434",
+    "Code/model_comparison.py": "b2b4bb06dd4f8539370f98e944190e958111c2ccf3f8a357210ff86f18e394ee",
+    "Code/project_core.py": "07d2fadcbc7a5f9fc65982d7fd1c87d80e4c25d91554bd4a581a9f71cbd3af50",
+    "Code/study_validation.py": "fa34d8a3c55ec13fc6e99b49bde4b4408b7c921e5707cc1fb63d4b302b05e06e",
+    "Code/test_app_workbench.py": "84cd24c9070a37af0758e079b5113609330a09b7ca9118c9805a2c5a875cabd8",
+    "Code/test_load_model.py": "0174d1a186441a69c41279323a495a9aaf039b34d296c368ea2e20eaf2747818",
+    "Code/test_upgrade_contracts.py": "d01c8924a7503d05d21f875077d156589eb384cb43eee1f1b90dd98af2e6d305",
+    "Code/train_models.py": "c0e8b9d401099bf00d21ea346bf88b7f149842a66f7b6b8e52b2b85ec04fa438",
+    "App/app.py": "e1b12a1ce5e41d53f448445cbf44b85a1f52678c95325685a33720ba698fe055",
+    "App/workbench.py": "4b2a211c417fbf277fcd7176763d052d26c17237221bc62b32814cfe6077ab12"
+  },
+  "source_sha256_after": {
+    "Code/algorithm_walkthrough.py": "d5048aa8ef78925e6769aadd793020d9f1b490f4b0d468ae83935bf8d690914e",
+    "Code/analyze_errors.py": "e9ed191087142829f7207585b8bdfe1df13816265d57126b52205501608650ab",
+    "Code/baseline_comparison.py": "02a7c13776ff524b8fe7e02835c19aa75c84e3f8271d01aebc2d5c40f1120d8c",
+    "Code/benchmark_deploy_check.py": "eb393360153cdd22bb414e27d8867980eab7716ceb464647e47fb962fd56030f",
+    "Code/benchmark_prep.py": "b5e44417b852bfcc0d7e54c3a5831ee3c32c1404169fa717135ede62fe6ae93c",
+    "Code/benchmark_v3_reference.py": "37376e879956b85373c5fabd51e0a52b6d8435ce6ea7c818841907227fb9a73a",
+    "Code/benchmark_v4.py": "7f49b09acb90cd38e95319612322d3b1fdf3238950f44deda10d623e6f5bcc65",
+    "Code/build_presentation_figures.py": "6e733ee69a7a024e6e2036d14f3aeef7a27e2038119c142776e848a5f80cfc2c",
+    "Code/check_project.py": "6eaf7cce702b67b85f0c923957c0603c4734ba18176e217d1c0174fc545ed434",
+    "Code/model_comparison.py": "b2b4bb06dd4f8539370f98e944190e958111c2ccf3f8a357210ff86f18e394ee",
+    "Code/project_core.py": "07d2fadcbc7a5f9fc65982d7fd1c87d80e4c25d91554bd4a581a9f71cbd3af50",
+    "Code/study_validation.py": "fa34d8a3c55ec13fc6e99b49bde4b4408b7c921e5707cc1fb63d4b302b05e06e",
+    "Code/test_app_workbench.py": "84cd24c9070a37af0758e079b5113609330a09b7ca9118c9805a2c5a875cabd8",
+    "Code/test_load_model.py": "0174d1a186441a69c41279323a495a9aaf039b34d296c368ea2e20eaf2747818",
+    "Code/test_upgrade_contracts.py": "d01c8924a7503d05d21f875077d156589eb384cb43eee1f1b90dd98af2e6d305",
+    "Code/train_models.py": "c0e8b9d401099bf00d21ea346bf88b7f149842a66f7b6b8e52b2b85ec04fa438",
+    "App/app.py": "e1b12a1ce5e41d53f448445cbf44b85a1f52678c95325685a33720ba698fe055",
+    "App/workbench.py": "4b2a211c417fbf277fcd7176763d052d26c17237221bc62b32814cfe6077ab12"
+  },
+  "status": "PASS",
+  "elapsed_seconds": 116.5222720999991,
+  "finished_at_utc": "2026-12-10T10:30:43.971802+00:00"
+}

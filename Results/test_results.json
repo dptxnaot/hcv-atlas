@@ -1,0 +1,135 @@
+{
+  "run_id": "DA06-v4-1b62c8453b-0c487dc3d105",
+  "artifact_sha256": {
+    "best_model_binary.pkl": "45b46e9c6d0ad6cb81f09d6559fb8175217f3fe57b87ee21d4ff4a18cf7b5ed0",
+    "best_model_multiclass.pkl": "1f77b8acf29e6424870ff929a31bedc30a56d72fb3e4bb8dc660554a595782f5"
+  },
+  "status": "PASS",
+  "checks": [
+    "Presets, finite probabilities, sum=1, shuffled column order and missing lab values",
+    "Missing/extra columns, invalid Sex, negative/infinite labs, missing Age rejected",
+    "Missing artifact directory rejected",
+    "Modified model rejected by checksum before deserialization",
+    "Python/scikit-learn minor mismatch blocked before deserialization; patch or other-library mismatch warned",
+    "Historical comparison preserved after repeated training metadata updates",
+    "Train/test disjoint, all indices accounted for, serialized model metrics match metadata",
+    "Streamlit initial render, submit and all preset switches",
+    "Streamlit missing-lab submission",
+    "Streamlit real binary/multiclass disagreement warning displayed",
+    "Streamlit missing-model error stops inference without crash"
+  ],
+  "demo_profiles": [
+    {
+      "profile": "Hồ sơ A",
+      "input": {
+        "Age": 35,
+        "Sex": 1,
+        "ALB": 42.0,
+        "ALP": 65.0,
+        "ALT": 22.0,
+        "AST": 25.0,
+        "BIL": 8.5,
+        "CHE": 8.2,
+        "CHOL": 4.5,
+        "CREA": 78.0,
+        "GGT": 20.0,
+        "PROT": 72.0
+      },
+      "binary": 0,
+      "multiclass": 0,
+      "binary_probability": [
+        0.998604921950649,
+        0.0013950780493510251
+      ],
+      "multiclass_probability": [
+        0.9933333333333333,
+        0.0,
+        0.006666666666666667,
+        0.0,
+        0.0
+      ],
+      "disagreement": false
+    },
+    {
+      "profile": "Hồ sơ B",
+      "input": {
+        "Age": 45,
+        "Sex": 1,
+        "ALB": 38.0,
+        "ALP": 85.0,
+        "ALT": 160.0,
+        "AST": 140.0,
+        "BIL": 28.0,
+        "CHE": 6.5,
+        "CHOL": 4.0,
+        "CREA": 82.0,
+        "GGT": 120.0,
+        "PROT": 70.0
+      },
+      "binary": 1,
+      "multiclass": 0,
+      "binary_probability": [
+        0.03229964481454728,
+        0.9677003551854527
+      ],
+      "multiclass_probability": [
+        0.29,
+        0.04,
+        0.13666666666666666,
+        0.26666666666666666,
+        0.26666666666666666
+      ],
+      "disagreement": true
+    },
+    {
+      "profile": "Hồ sơ C",
+      "input": {
+        "Age": 58,
+        "Sex": 0,
+        "ALB": 24.0,
+        "ALP": 130.0,
+        "ALT": 95.0,
+        "AST": 210.0,
+        "BIL": 65.0,
+        "CHE": 2.8,
+        "CHOL": 2.9,
+        "CREA": 115.0,
+        "GGT": 260.0,
+        "PROT": 58.0
+      },
+      "binary": 1,
+      "multiclass": 4,
+      "binary_probability": [
+        0.009658393107294438,
+        0.9903416068927056
+      ],
+      "multiclass_probability": [
+        0.02666666666666667,
+        0.19,
+        0.09666666666666666,
+        0.01,
+        0.6766666666666666
+      ],
+      "disagreement": false
+    }
+  ],
+  "ui_disagreement_case": {
+    "source_index": 42,
+    "input": {
+      "Age": 35.0,
+      "Sex": 1.0,
+      "ALB": 27.8,
+      "ALP": 99.0,
+      "ALT": 30.7,
+      "AST": 27.8,
+      "BIL": 9.4,
+      "CHE": 6.8,
+      "CHOL": 4.27,
+      "CREA": 65.0,
+      "GGT": 40.5,
+      "PROT": 80.7
+    },
+    "scope": "UI functional test only; not held-out model evaluation"
+  },
+  "scope": "Software and numerical consistency checks, not clinical validation; no verified patient labels for presets."
+}

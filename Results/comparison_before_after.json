@@ -1,0 +1,310 @@
+{
+  "previous": {
+    "accuracy": 0.991869918699187,
+    "recall": 1.0,
+    "recall_95ci_clopper_pearson": [
+      0.7940927857921772,
+      1.0
+    ],
+    "precision": 0.9411764705882353,
+    "f1_score": 0.9696969696969697,
+    "roc_auc": 0.9988317757009346
+  },
+  "previous_multiclass": {
+    "accuracy": 0.943089430894309,
+    "macro_f1": 0.5462000962000962,
+    "weighted_f1": 0.9376742649100372,
+    "per_class": {
+      "Blood Donor": {
+        "precision": 0.981651376146789,
+        "recall": 1.0,
+        "f1-score": 0.9907407407407407,
+        "support": 107.0
+      },
+      "Suspect Donor": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "Hepatitis": {
+        "precision": 0.5,
+        "recall": 0.6,
+        "f1-score": 0.5454545454545454,
+        "support": 5.0
+      },
+      "Fibrosis": {
+        "precision": 0.3333333333333333,
+        "recall": 0.25,
+        "f1-score": 0.2857142857142857,
+        "support": 4.0
+      },
+      "Cirrhosis": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.9090909090909091,
+        "support": 6.0
+      },
+      "accuracy": 0.943089430894309,
+      "macro avg": {
+        "precision": 0.5629969418960246,
+        "recall": 0.5366666666666667,
+        "f1-score": 0.5462000962000962,
+        "support": 123.0
+      },
+      "weighted avg": {
+        "precision": 0.9339026876507297,
+        "recall": 0.943089430894309,
+        "f1-score": 0.9376742649100372,
+        "support": 123.0
+      }
+    }
+  },
+  "previous_repeated_cv": {
+    "recall_mean": 0.8454945054945056,
+    "recall_std": 0.11619620382300132,
+    "f1_mean": 0.8199313628860467,
+    "f1_std": 0.0857031971983454,
+    "accuracy_mean": 0.9503689960832817,
+    "accuracy_std": 0.023132138258356257
+  },
+  "pre_v4_run_id": "DA06-v2-1b62c8453b-seed42",
+  "pre_v4": {
+    "accuracy": 0.975609756097561,
+    "precision": 0.8823529411764706,
+    "recall": 0.9375,
+    "specificity": 0.9813084112149533,
+    "f1": 0.9090909090909091,
+    "f2": 0.9259259259259259,
+    "roc_auc": 0.9947429906542056,
+    "average_precision": 0.9678702731092437,
+    "recall_95ci_clopper_pearson": [
+      0.697679261565468,
+      0.9984188882772341
+    ],
+    "confusion_matrix": [
+      [
+        105,
+        2
+      ],
+      [
+        1,
+        15
+      ]
+    ],
+    "tn": 105,
+    "fp": 2,
+    "fn": 1,
+    "tp": 15,
+    "n_test": 123,
+    "n_positive": 16
+  },
+  "pre_v4_multiclass": {
+    "accuracy": 0.9512195121951219,
+    "macro_f1": 0.5999663299663299,
+    "weighted_f1": 0.9468602009252415,
+    "balanced_accuracy": 0.5866666666666667,
+    "per_class": {
+      "Blood Donor": {
+        "precision": 0.981651376146789,
+        "recall": 1.0,
+        "f1-score": 0.9907407407407407,
+        "support": 107.0
+      },
+      "Suspect Donor": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "Hepatitis": {
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1-score": 0.6,
+        "support": 5.0
+      },
+      "Fibrosis": {
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1-score": 0.5,
+        "support": 4.0
+      },
+      "Cirrhosis": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.9090909090909091,
+        "support": 6.0
+      },
+      "accuracy": 0.9512195121951219,
+      "macro avg": {
+        "precision": 0.6163302752293578,
+        "recall": 0.5866666666666667,
+        "f1-score": 0.5999663299663299,
+        "support": 123.0
+      },
+      "weighted avg": {
+        "precision": 0.9433877825016783,
+        "recall": 0.9512195121951219,
+        "f1-score": 0.9468602009252415,
+        "support": 123.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        107,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        3,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        5
+      ]
+    ]
+  },
+  "current": {
+    "accuracy": 0.983739837398374,
+    "precision": 0.8888888888888888,
+    "recall": 1.0,
+    "specificity": 0.9813084112149533,
+    "f1": 0.9411764705882353,
+    "f2": 0.975609756097561,
+    "roc_auc": 1.0,
+    "average_precision": 1.0,
+    "brier": 0.009124002054507627,
+    "recall_95ci_clopper_pearson": [
+      0.7940927857921772,
+      1.0
+    ],
+    "confusion_matrix": [
+      [
+        105,
+        2
+      ],
+      [
+        0,
+        16
+      ]
+    ],
+    "tn": 105,
+    "fp": 2,
+    "fn": 0,
+    "tp": 16,
+    "n_test": 123,
+    "n_positive": 16
+  },
+  "current_multiclass": {
+    "accuracy": 0.9512195121951219,
+    "macro_f1": 0.5999663299663299,
+    "weighted_f1": 0.9468602009252415,
+    "balanced_accuracy": 0.5866666666666667,
+    "per_class": {
+      "Blood Donor": {
+        "precision": 0.981651376146789,
+        "recall": 1.0,
+        "f1-score": 0.9907407407407407,
+        "support": 107.0
+      },
+      "Suspect Donor": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "Hepatitis": {
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1-score": 0.6,
+        "support": 5.0
+      },
+      "Fibrosis": {
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1-score": 0.5,
+        "support": 4.0
+      },
+      "Cirrhosis": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.9090909090909091,
+        "support": 6.0
+      },
+      "accuracy": 0.9512195121951219,
+      "macro avg": {
+        "precision": 0.6163302752293578,
+        "recall": 0.5866666666666667,
+        "f1-score": 0.5999663299663299,
+        "support": 123.0
+      },
+      "weighted avg": {
+        "precision": 0.9433877825016783,
+        "recall": 0.9512195121951219,
+        "f1-score": 0.9468602009252415,
+        "support": 123.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        107,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        3,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        5
+      ]
+    ]
+  },
+  "caution": "Same fixed test splits; pipelines and tuning differ. Test sizes are small (16 positives); not paired significance tests."
+}

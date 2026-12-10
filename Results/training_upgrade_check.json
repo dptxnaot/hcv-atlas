@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "run_date_asia_ho_chi_minh": "2026-11-06",
+  "isolated_copy": true,
+  "original_data_and_models_unchanged": true,
+  "canonical_run_id": "DA06-v2-1b62c8453b-seed42",
+  "isolated_training_run_id": "DA06-v3-1b62c8453b-c6d2ce315b31",
+  "training_provenance": {
+    "signature_sha256": "c6d2ce315b31980ff6ef7732e31cfba8baa74601711c07991e41d866b9519c03",
+    "source_sha256": {
+      "train_models.py": "06028f4991ca292ed634232c71cb90d7ca59cb98aef5ac90b0d184ef0f7af1a6",
+      "project_core.py": "57a2ec0bf73d1adf34ced2df1df80059e6055605f9005cd47fef0d250a3da9aa",
+      "study_validation.py": "fa34d8a3c55ec13fc6e99b49bde4b4408b7c921e5707cc1fb63d4b302b05e06e"
+    },
+    "split_sha256": "a14b6dffe8833f5fd0a506499cd2a1656982c6707a059fff3055412509f58cdf",
+    "nested_enabled": true
+  },
+  "unchanged_results": {
+    "metrics_test": true,
+    "multiclass_metrics": true,
+    "binary_cv_comparison": true,
+    "multiclass_cv_comparison": true,
+    "nested_binary": true,
+    "nested_multiclass": true,
+    "preprocessing_ablation": true
+  },
+  "selected_binary": "Support Vector Machine",
+  "selected_multiclass": "Random Forest",
+  "full_nested_cv": {
+    "binary_outer_folds": 5,
+    "multiclass_outer_folds": 5,
+    "inner_folds": 3
+  },
+  "runs": [
+    {
+      "script": "train_models.py",
+      "returncode": 0,
+      "elapsed_seconds": 143.0076526999983,
+      "log": "D:\\HUIT\\Năm 3 Kỳ 1\\ML _ Học Máy\\Đồ án CK\\tmp\\audit_upgrade\\full_train_models.py.log",
+      "stdout": "BINARY Logistic Regression f2 0.7689\nBINARY Decision Tree f2 0.7625\nBINARY Gaussian Naive Bayes f2 0.7484\nBINARY K-Nearest Neighbors f2 0.5487\nBINARY Support Vector Machine f2 0.886\nBINARY Random Forest f2 0.856\nMULTI Logistic Regression macro_f1 0.6254\nMULTI Decision Tree macro_f1 0.5734\nMULTI Gaussian Naive Bayes macro_f1 0.6026\nMULTI K-Nearest Neighbors macro_f1 0.4169\nMULTI Support Vector Machine macro_f1 0.4755\nMULTI Random Forest macro_f1 0.6545\nNESTED BINARY 1 SVC 0.873\nNESTED BINARY 2 RandomForestClassifier 0.3968\nNESTED BINARY 3 SVC 0.8333\nNESTED BINARY 4 SVC 0.8955\nNESTED BINARY 5 RandomForestClassifier 0.9231\nNESTED MULTI 1 RandomForestClassifier 0.5215\nNESTED MULTI 2 LogisticRegression 0.6003\nNESTED MULTI 3 RandomForestClassifier 0.4846\nNESTED MULTI 4 LogisticRegression 0.5498\nNESTED MULTI 5 RandomForestClassifier 0.7563\nFINAL Support Vector Machine {'accuracy': 0.975609756097561, 'precision': 0.8823529411764706, 'recall': 0.9375, 'specificity': 0.9813084112149533, 'f1': 0.9090909090909091, 'f2': 0.9259259259259259, 'roc_auc': 0.9947429906542056, 'average_precision': 0.9678702731092437, 'recall_95ci_clopper_pearson': [0.697679261565468, 0.9984188882772341], 'confusion_matrix': [[105, 2], [1, 15]], 'tn': 105, 'fp': 2, 'fn': 1, 'tp': 15, 'n_test': 123, 'n_positive': 16}\nFINAL MULTI Random Forest {'accuracy': 0.9512195121951219, 'macro_f1': 0.5999663299663299, 'weighted_f1': 0.9468602009252415, 'balanced_accuracy': 0.5866666666666667, 'per_class': {'Blood Donor': {'precision': 0.981651376146789, 'recall': 1.0, 'f1-score': 0.9907407407407407, 'support': 107.0}, 'Suspect Donor': {'precision': 0.0, 'recall': 0.0, 'f1-score': 0.0, 'support': 1.0}, 'Hepatitis': {'precision': 0.6, 'recall': 0.6, 'f1-score': 0.6, 'support': 5.0}, 'Fibrosis': {'precision': 0.5, 'recall': 0.5, 'f1-score': 0.5, 'support': 4.0}, 'Cirrhosis': {'precision': 1.0, 'recall': 0.8333333333333334, 'f1-score': 0.9090909090909091, 'support': 6.0}, 'accuracy': 0.9512195121951219, 'macro avg': {'precision': 0.6163302752293578, 'recall': 0.5866666666666667, 'f1-score': 0.5999663299663299, 'support': 123.0}, 'weighted avg': {'precision': 0.9433877825016783, 'recall': 0.9512195121951219, 'f1-score': 0.9468602009252415, 'support': 123.0}}, 'confusion_matrix': [[107, 0, 0, 0, 0], [1, 0, 0, 0, 0], [1, 0, 3, 1, 0], [0, 0, 2, 2, 0], [0, 0, 0, 1, 5]]}\nPASS complete study published: D:\\HUIT\\Năm 3 Kỳ 1\\ML _ Học Máy\\Đồ án CK\\tmp\\audit_upgrade\\full_run\\Ky_thuat\nRefresh analysis, numerical walkthrough, figures, tests and notebook before using this run in the report.\n"
+    },
+    {
+      "script": "analyze_errors.py",
+      "returncode": 0,
+      "elapsed_seconds": 7.739676500001224,
+      "log": "D:\\HUIT\\Năm 3 Kỳ 1\\ML _ Học Máy\\Đồ án CK\\tmp\\audit_upgrade\\full_analyze_errors.py.log",
+      "stdout": "PASS unchanged model hashes; binary errors 3; multi errors 6; train-only permutation folds disjoint from test\n             mean       std\nfeature                    \nAST      0.145299  0.063233\nALP      0.097303  0.052197\nGGT      0.048895  0.038994\nCREA     0.025568  0.057891\nALT      0.023980  0.053927\nBIL      0.023523  0.029057\nCHOL     0.020042  0.035242\nPROT     0.018781  0.022748\nALB      0.015434  0.040891\nCHE      0.014741  0.040607\nSex      0.011004  0.027736\nAge      0.010864  0.031114\n"
+    },
+    {
+      "script": "algorithm_walkthrough.py",
+      "returncode": 0,
+      "elapsed_seconds": 2.633618599997135,
+      "log": "D:\\HUIT\\Năm 3 Kỳ 1\\ML _ Học Máy\\Đồ án CK\\tmp\\audit_upgrade\\full_algorithm_walkthrough.py.log",
+      "stdout": "PASS six numerical algorithm walkthroughs; output: D:\\HUIT\\Năm 3 Kỳ 1\\ML _ Học Máy\\Đồ án CK\\tmp\\audit_upgrade\\full_run\\Ky_thuat\\Results\\algorithm_walkthrough.json\nNo deployed model retraining or test evaluation; original data/models/metadata/split unchanged.\nlogistic_regression label= 1 probability= [0.0016602514866432827, 0.9983397485133567]\ngaussian_naive_bayes label= 1 probability= [2.5302871222247873e-38, 1.0]\nknn label= 1 probability= [0.2, 0.8]\ndecision_tree label= 1 probability= [0.0, 1.0]\nsvm label= 1 probability= [0.05121847296747251, 0.9487815270325274]\nrandom_forest label= 3 probability= [0.27, 0.06, 0.12, 0.29, 0.26]\nSVM margin: 1.0056343688284193\nDecision tree root: {'threshold': 53.04999923706055, 'left_class_counts': [422, 23], 'right_class_counts': [4, 43], 'left_gini': 0.09802802676429734, 'right_gini': 0.1557265731100046, 'weighted_child_gini': 0.10353987976886693, 'gain': 0.12876232130192422, 'feature': 'AST', 'gini_before_split': 0.23230220107079114}\nCompleted in 0.204 seconds.\n"
+    },
+    {
+      "script": "build_presentation_figures.py",
+      "returncode": 0,
+      "elapsed_seconds": 2.2916170000025886,
+      "log": "D:\\HUIT\\Năm 3 Kỳ 1\\ML _ Học Máy\\Đồ án CK\\tmp\\audit_upgrade\\full_build_presentation_figures.py.log",
+      "stdout": "PASS: verified source inputs; generated 3 figures and Results\\presentation_figures.json\n"
+    }
+  ],
+  "canonical_model_replacement": false,
+  "scope": "Full train, tuning, nested CV and downstream analysis in a copied folder. The original research results were reproduced, not improved by selecting on test."
+}

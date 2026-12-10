@@ -1,0 +1,177 @@
+{
+  "status": "PASS",
+  "review_date_asia_ho_chi_minh": "2026-11-06",
+  "created_at_utc": "2026-11-05T23:29:34.024284+00:00",
+  "app_version": "2.1",
+  "run_id": "DA06-v2-1b62c8453b-seed42",
+  "reproduced_failures_before_fix": [
+    {
+      "case": "finite_float_overflow",
+      "validation": "ACCEPTED",
+      "validated_value": "1e+308",
+      "prediction": "ValueError: Input X contains infinity or a value too large for dtype('float32').",
+      "warnings": [
+        "overflow encountered in cast"
+      ]
+    },
+    {
+      "case": "complex_silently_cast",
+      "validation": "ACCEPTED",
+      "validated_value": "20.0",
+      "prediction": "completed",
+      "warnings": [
+        "Casting complex values to real discards the imaginary part",
+        "Casting complex values to real discards the imaginary part"
+      ]
+    },
+    {
+      "case": "boolean_sex_accepted",
+      "validation": "ACCEPTED",
+      "validated_value": "1.0",
+      "prediction": "completed",
+      "warnings": []
+    },
+    {
+      "case": "nul_csv_silently_truncated",
+      "status": "ACCEPTED",
+      "Age": 35.0
+    }
+  ],
+  "analysis_and_cache_before_after": [
+    {
+      "case": "Non-SVM binary model in diagnostic analysis",
+      "before_returncode": 1,
+      "before_stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\USER\\AppData\\Local\\Python\\pythoncore-3.12-64\\Lib\\site-packages\\sklearn\\utils\\_available_if.py\", line 32, in _check\n    check_result = self.check(obj)\n                   ^^^^^^^^^^^^^^^\n  File \"C:\\Users\\USER\\AppData\\Local\\Python\\pythoncore-3.12-64\\Lib\\site-packages\\sklearn\\pipeline.py\", line 47, in check\n    getattr(self._final_estimator, attr)\nAttributeError: 'RandomForestClassifier' object has no attribute 'decision_function'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\USER\\AppData\\Local\\Temp\\DA06_rf_regression_jfb7f5gk\\Ky_thuat\\Code\\analyze_errors.py\", line 124, in <module>\n    if not args.source_only:main()\n                            ^^^^^^\n  File \"C:\\Users\\USER\\AppData\\Local\\Temp\\DA06_rf_regression_jfb7f5gk\\Ky_thuat\\Code\\analyze_errors.py\", line 69, in main\n    record['decision_margin']=float(pipe.decision_function(X.iloc[[idx]])[0])\n                                    ^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\USER\\AppData\\Local\\Python\\pythoncore-3.12-64\\Lib\\site-packages\\sklearn\\utils\\_available_if.py\", line 43, in __get__\n    self._check(obj, owner=owner)\n  File \"C:\\Users\\USER\\AppData\\Local\\Python\\pythoncore-3.12-64\\Lib\\site-packages\\sklearn\\utils\\_available_if.py\", line 34, in _check\n    raise AttributeError(attr_err_msg) from e\nAttributeError: This 'Pipeline' has no attribute 'decision_function'\n",
+      "after_returncode": 0,
+      "after_stdout": "PASS unchanged model hashes; binary errors 6; multi errors 6; train-only permutation folds disjoint from test\n             mean       std\nfeature                    \nAST      0.476069  0.164620\nBIL      0.099279  0.094582\nGGT      0.072037  0.088326\nCHE      0.036207  0.041143\nALB      0.022559  0.039281\nCHOL     0.020433  0.041973\nALT      0.017647  0.031646\nALP      0.000000  0.000000\nAge      0.000000  0.000000\nCREA     0.000000  0.000000\nSex      0.000000  0.000000\nPROT    -0.001520  0.010745\n",
+      "selected_model": "Random Forest",
+      "correct_diagnostic_label": true
+    },
+    {
+      "case": "Warm cache with changed model bytes and preserved file size/mtime",
+      "before": "Corrupted model file silently bypassed due to warm resource cache",
+      "after": "Checksum error displayed; inference stopped",
+      "after_errors": [
+        "Không nạp được bộ mô hình đồng bộ: Model checksum differs from metadata: best_model_binary.pkl"
+      ]
+    }
+  ],
+  "fixes": [
+    "Reject finite values too large for float32 before inference",
+    "Reject Boolean, complex and datetime measurements instead of silently casting",
+    "Reject NUL bytes in uploaded CSV instead of truncating cells",
+    "Invalidate model and dataset caches using content hashes",
+    "Verify dataset, declared split and complete prediction/probability tables before diagnostics",
+    "Support selected binary classifiers without decision_function and label importance correctly",
+    "Stage training outputs, publish metadata last and remove stale debug nested CSVs",
+    "Derive training run identity from data, source, configuration, mode and version"
+  ],
+  "upgrades": [
+    "One-command environment diagnosis and isolated acceptance with JSON evidence",
+    "Interactive two-feature scatter with pairwise counts/correlation",
+    "Six verified numerical algorithm explanations in the application",
+    "Named ownership from code through report, slides and live defense"
+  ],
+  "acceptance": {
+    "regression_cases": 15,
+    "model_check_groups": 10,
+    "app_check_groups": 14,
+    "total": 39,
+    "real_browser_flows": 7,
+    "notebook_cells": 24,
+    "notebook_code_cells": 12,
+    "full_training_nested_reproduced": true,
+    "clinical_or_external_validation": false,
+    "second_physical_machine": false
+  },
+  "canonical_data_models_unchanged": true,
+  "study_scores_unchanged": true,
+  "members": [
+    {
+      "name": "Đào Phú Toàn",
+      "ownership_assigned": true,
+      "understanding_accepted": false,
+      "completion_percent": null
+    },
+    {
+      "name": "Phan Chí Hải",
+      "ownership_assigned": true,
+      "understanding_accepted": false,
+      "completion_percent": null
+    },
+    {
+      "name": "Nguyễn Thanh Quốc Hưng",
+      "ownership_assigned": true,
+      "understanding_accepted": false,
+      "completion_percent": null
+    },
+    {
+      "name": "Lâm Thị Minh Châu",
+      "ownership_assigned": true,
+      "understanding_accepted": false,
+      "completion_percent": null
+    },
+    {
+      "name": "Nguyễn Trọng Nghĩa",
+      "ownership_assigned": true,
+      "understanding_accepted": false,
+      "completion_percent": null
+    },
+    {
+      "name": "Đào Lê Quang",
+      "ownership_assigned": true,
+      "understanding_accepted": false,
+      "completion_percent": null
+    }
+  ],
+  "source_files_sha256": {
+    "HUONG_DAN_CHAY.md": "9800d6da92981064d618b5534252643d000e18ae9ad82d99af1632e83b97837c",
+    "3. Nộp từng tv/TV1/NHIEM_VU_TV1.md": "2b15ea53c701edc998a446bb731d823ebd5d8e231632a3376d6c1a51fc476b9d",
+    "3. Nộp từng tv/TV2/NHIEM_VU_TV2.md": "bbe6f9782a3eaf31023263607804dbc02508e214e2dee40c348bca9fa6d5f40d",
+    "3. Nộp từng tv/TV3/NHIEM_VU_TV3.md": "3b23c382af84228650853a141490d5d0a59c25ad7f71865a66f3c930d2ff8e96",
+    "3. Nộp từng tv/TV4/NHIEM_VU_TV4.md": "cb0f5a9048663e46aca017cc96275268888480d18c3a23c3e3e1a930c709d89c",
+    "3. Nộp từng tv/TV5/NHIEM_VU_TV5.md": "ac36d2826b7ec9c433ce22ecd76e8560cac93b0860dba60ce6597c02af287258",
+    "3. Nộp từng tv/TV6/NHIEM_VU_TV6.md": "2c53a5e560683125f6325f88f539a29370b3f538a6bbdd092e349df3890e2ead",
+    ".vscode/tasks.json": "5f3d41601cf793a57bc3628ae9624d7c283ba1cccf4e25d1b51ee389c4ea5854",
+    "02_Tai_nguyen_chung/Ky_thuat/0_Kiem_Tra_Va_Nghiem_Thu.bat": "222b33ff0cb28a64acbe9eb8dc0b7745079e3bba8cb03b1d54e1b8c37d423ae0",
+    "02_Tai_nguyen_chung/Ky_thuat/Code/01_Do_an_Hoc_May_DA06_Hepatitis_C.ipynb": "f609e17edaf968be3c953b8fb068c01056341acbb967eb5068d97ed41857a268",
+    "02_Tai_nguyen_chung/Ky_thuat/Code/algorithm_walkthrough.py": "172f08bdf3111dcc571f85f43c3e85ec31868a211f762c0b8fe8107adcfd1ff0",
+    "02_Tai_nguyen_chung/Ky_thuat/Code/analyze_errors.py": "af87f7cb5febe1e353028f644a9ea9911649ecd3220307431d194faa95525089",
+    "02_Tai_nguyen_chung/Ky_thuat/Code/build_presentation_figures.py": "3b4cf4dbd265b79d4b404b7a74a4e70867c0ca5d12b5a2f494a22ce303c653b7",
+    "02_Tai_nguyen_chung/Ky_thuat/Code/check_project.py": "6f165a1483eeefed04363db4a9d64275f97b9845fb30f9e137ba340b214b0d1b",
+    "02_Tai_nguyen_chung/Ky_thuat/Code/project_core.py": "57a2ec0bf73d1adf34ced2df1df80059e6055605f9005cd47fef0d250a3da9aa",
+    "02_Tai_nguyen_chung/Ky_thuat/Code/study_validation.py": "fa34d8a3c55ec13fc6e99b49bde4b4408b7c921e5707cc1fb63d4b302b05e06e",
+    "02_Tai_nguyen_chung/Ky_thuat/Code/test_app_workbench.py": "5682b9509703280ef184bdf8c0ecc1d91b2e61ec7a56770744da155d5b440c2a",
+    "02_Tai_nguyen_chung/Ky_thuat/Code/test_load_model.py": "5ff125b14f4cb33315b5f14b6f6457855b803533230b92d2eb4a53fbe7133c25",
+    "02_Tai_nguyen_chung/Ky_thuat/Code/test_upgrade_contracts.py": "43a5a678d5ae593bb62b0f3e14cb7e088c3cf7f5cc54b288ea86f569c26d6070",
+    "02_Tai_nguyen_chung/Ky_thuat/Code/train_models.py": "06028f4991ca292ed634232c71cb90d7ca59cb98aef5ac90b0d184ef0f7af1a6",
+    "02_Tai_nguyen_chung/Ky_thuat/App/app.py": "6229c98d752cb872dc42f986c46ecc433d8db6d2da2f100151c82ba95ba63850",
+    "02_Tai_nguyen_chung/Ky_thuat/App/workbench.py": "17fcfacb717ac1bb38445722525b97792c6d45bcf39a3d672f93f9aa00c31c96",
+    "02_Tai_nguyen_chung/Ky_thuat/Results/acceptance_check.json": "23af4da1cc075a41bb098a6e7898e7e0e83a14bb7faa992591556cac1934bbe7",
+    "02_Tai_nguyen_chung/Ky_thuat/Results/training_upgrade_check.json": "396ad43cced0452eab9f8d7197581f9b20bed62c68edc50fa982007b46857d89",
+    "02_Tai_nguyen_chung/Ky_thuat/Results/app_browser_upgrade_check.json": "5778e2066f5157ec335f0c64e59b3449eb4799d7f913ad6fd904741c668a87ea",
+    "02_Tai_nguyen_chung/Ky_thuat/Results/test_results.json": "4bccec5e56ddd153fb41be351ea26f83d8797145e227cd396365b746f2f0e7d7",
+    "02_Tai_nguyen_chung/Ky_thuat/Results/app_upgrade_tests.json": "29d3d882ad705ed95aa3edc89866e1663f299e2f8b9dc7628849fc52d7823b2f",
+    "02_Tai_nguyen_chung/Ky_thuat/Results/interpretability_and_errors.json": "079a5f9b84405c2afa246e0b41757bb2c86f926c185e4b3c7337561c45d3a86d",
+    "02_Tai_nguyen_chung/Ky_thuat/Results/algorithm_walkthrough.json": "59ab8f8028d5b7d5a500cb1f824796eac189aeb82185b3c8a5ea46066769e433",
+    "02_Tai_nguyen_chung/Ky_thuat/Results/presentation_figures.json": "ca7e2ad84ac1409334b1e15e04cc0126648e7131157b9ed742e13d1f582cd4e9",
+    "02_Tai_nguyen_chung/Ky_thuat/Figures/app_upgrade_demo.png": "ef8a9db534e657e57cd5fb5cd2cd9d90ec5e1e4aa5307553d162a2473f030c96",
+    "02_Tai_nguyen_chung/Ky_thuat/Figures/app_upgrade_scatter.png": "d7fc9c08c7fff0d8cb3e0573afdaee83b9d528b5ed35b2709dfddea714041a3f",
+    "02_Tai_nguyen_chung/Ky_thuat/Figures/app_upgrade_learning.png": "5bc6c0ea3a2fcab655030dfc356d34842ebbfdea9e440edae5a736841043f48d",
+    "02_Tai_nguyen_chung/Ky_thuat/Figures/app_upgrade_mobile.png": "10ea7eba6ccfe630920f6a4b3094cbc52dab0b77e42385643c56d20868cc7ed9"
+  },
+  "pending_group_actions": [
+    "Each member independently runs, explains code and handles a live case for their owned part",
+    "Each member hands over Word and slide content with peer acceptance",
+    "Nghia and Toan update report screenshots/function descriptions/test counts to application 2.1",
+    "Hai designs the final PPT using the four required sections",
+    "Run on another physical member machine and rehearse projector/demo/Q&A",
+    "Confirm applicable class rubric and record actual submission"
+  ],
+  "known_limits": [
+    "Numerical walkthrough is tied to the currently deployed SVM/RF; update it if selected families change",
+    "File publication replaces individual files atomically, not an entire multi-file transaction",
+    "Existing test had been viewed; performance remains descriptive for this small imbalanced dataset"
+  ],
+  "scope": "Executed acceptance of current software on this machine. Member understanding/contribution and final report/PPT synchronization remain assigned group work, not certified completion."
+}

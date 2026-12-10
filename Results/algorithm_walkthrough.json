@@ -1,0 +1,4037 @@
+{
+  "status": "PASS",
+  "created_at_utc": "2026-12-09T04:55:29.383070+00:00",
+  "elapsed_seconds": 0.3094870999921113,
+  "run_id": "DA06-v4-1b62c8453b-0c487dc3d105",
+  "artifact_sha256": {
+    "best_model_binary.pkl": "45b46e9c6d0ad6cb81f09d6559fb8175217f3fe57b87ee21d4ff4a18cf7b5ed0",
+    "best_model_multiclass.pkl": "1f77b8acf29e6424870ff929a31bedc30a56d72fb3e4bb8dc660554a595782f5"
+  },
+  "protected_file_sha256_before": {
+    "Data/HepatitisCdata.csv": "1b62c8453b7098b695c549b19cfe070458ce6b909f0e990b6cfce7ab3c44c273",
+    "Models/model_metadata.json": "7125a7582a31ce8b3733d7067dc972612dcafe60953d04515b537ce270f73b25",
+    "Models/best_model_binary.pkl": "45b46e9c6d0ad6cb81f09d6559fb8175217f3fe57b87ee21d4ff4a18cf7b5ed0",
+    "Models/best_model_multiclass.pkl": "1f77b8acf29e6424870ff929a31bedc30a56d72fb3e4bb8dc660554a595782f5",
+    "Results/split_indices.json": "a14b6dffe8833f5fd0a506499cd2a1656982c6707a059fff3055412509f58cdf"
+  },
+  "protected_file_sha256_after": {
+    "Data/HepatitisCdata.csv": "1b62c8453b7098b695c549b19cfe070458ce6b909f0e990b6cfce7ab3c44c273",
+    "Models/model_metadata.json": "7125a7582a31ce8b3733d7067dc972612dcafe60953d04515b537ce270f73b25",
+    "Models/best_model_binary.pkl": "45b46e9c6d0ad6cb81f09d6559fb8175217f3fe57b87ee21d4ff4a18cf7b5ed0",
+    "Models/best_model_multiclass.pkl": "1f77b8acf29e6424870ff929a31bedc30a56d72fb3e4bb8dc660554a595782f5",
+    "Results/split_indices.json": "a14b6dffe8833f5fd0a506499cd2a1656982c6707a059fff3055412509f58cdf"
+  },
+  "versions": {
+    "python": "3.12.10",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6"
+  },
+  "implementation_references": [
+    {
+      "symbol": "LinearClassifierMixin._predict_proba_lr",
+      "local_source_file": "C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\sklearn\\linear_model\\_base.py",
+      "source_start_line": 429
+    },
+    {
+      "symbol": "GaussianNB._joint_log_likelihood",
+      "local_source_file": "C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\sklearn\\naive_bayes.py",
+      "source_start_line": 533
+    },
+    {
+      "symbol": "KNeighborsClassifier.predict_proba",
+      "local_source_file": "C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\sklearn\\neighbors\\_classification.py",
+      "source_start_line": 314
+    },
+    {
+      "symbol": "DecisionTreeClassifier.predict_proba",
+      "local_source_file": "C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\sklearn\\tree\\_classes.py",
+      "source_start_line": 1023
+    },
+    {
+      "symbol": "BaseSVC.decision_function",
+      "local_source_file": "C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\sklearn\\svm\\_base.py",
+      "source_start_line": 795
+    },
+    {
+      "symbol": "_SigmoidCalibration.predict",
+      "local_source_file": "C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\sklearn\\calibration.py",
+      "source_start_line": 1053
+    },
+    {
+      "symbol": "ForestClassifier.predict_proba",
+      "local_source_file": "C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\sklearn\\ensemble\\_forest.py",
+      "source_start_line": 921
+    }
+  ],
+  "scope": "Numerical teaching walkthrough. Four baselines are fitted only in memory on saved binary_train, without CV/tuning/test evaluation. Saved deployment models are unchanged. Preset B is synthetic and has no verified patient label. This is not new evidence of accuracy.",
+  "fit_scope": {
+    "explanatory_baseline_train_indices": [
+      101,
+      536,
+      245,
+      297,
+      416,
+      145,
+      114,
+      7,
+      290,
+      348,
+      599,
+      225,
+      486,
+      334,
+      146,
+      63,
+      151,
+      342,
+      546,
+      139,
+      92,
+      612,
+      323,
+      395,
+      288,
+      131,
+      90,
+      543,
+      565,
+      341,
+      601,
+      226,
+      533,
+      517,
+      188,
+      397,
+      580,
+      447,
+      406,
+      37,
+      304,
+      441,
+      464,
+      442,
+      558,
+      554,
+      202,
+      47,
+      155,
+      490,
+      294,
+      186,
+      324,
+      195,
+      377,
+      293,
+      231,
+      74,
+      292,
+      404,
+      211,
+      589,
+      340,
+      153,
+      371,
+      534,
+      317,
+      428,
+      117,
+      271,
+      69,
+      471,
+      232,
+      318,
+      499,
+      414,
+      85,
+      132,
+      440,
+      171,
+      332,
+      111,
+      261,
+      224,
+      407,
+      215,
+      96,
+      338,
+      206,
+      200,
+      86,
+      108,
+      135,
+      347,
+      234,
+      95,
+      255,
+      613,
+      286,
+      310,
+      300,
+      144,
+      489,
+      457,
+      298,
+      598,
+      593,
+      402,
+      192,
+      60,
+      17,
+      203,
+      497,
+      79,
+      46,
+      473,
+      476,
+      4,
+      541,
+      194,
+      429,
+      100,
+      602,
+      444,
+      390,
+      64,
+      39,
+      257,
+      563,
+      569,
+      56,
+      59,
+      595,
+      281,
+      575,
+      307,
+      515,
+      449,
+      179,
+      572,
+      33,
+      238,
+      482,
+      516,
+      520,
+      98,
+      78,
+      420,
+      370,
+      19,
+      82,
+      126,
+      266,
+      172,
+      450,
+      451,
+      316,
+      487,
+      408,
+      355,
+      291,
+      196,
+      184,
+      27,
+      576,
+      180,
+      501,
+      478,
+      468,
+      93,
+      376,
+      55,
+      120,
+      305,
+      244,
+      14,
+      45,
+      119,
+      12,
+      331,
+      35,
+      436,
+      368,
+      507,
+      75,
+      110,
+      73,
+      115,
+      354,
+      555,
+      147,
+      492,
+      228,
+      3,
+      314,
+      65,
+      142,
+      356,
+      70,
+      218,
+      185,
+      10,
+      424,
+      483,
+      597,
+      104,
+      237,
+      375,
+      254,
+      392,
+      333,
+      573,
+      403,
+      154,
+      249,
+      250,
+      455,
+      128,
+      83,
+      469,
+      465,
+      278,
+      453,
+      335,
+      107,
+      529,
+      150,
+      394,
+      382,
+      163,
+      422,
+      325,
+      137,
+      283,
+      504,
+      296,
+      247,
+      229,
+      526,
+      326,
+      437,
+      89,
+      284,
+      173,
+      141,
+      258,
+      32,
+      393,
+      282,
+      61,
+      378,
+      611,
+      170,
+      197,
+      591,
+      608,
+      2,
+      94,
+      18,
+      578,
+      122,
+      267,
+      519,
+      547,
+      512,
+      31,
+      44,
+      26,
+      380,
+      327,
+      452,
+      502,
+      299,
+      320,
+      311,
+      358,
+      9,
+      425,
+      559,
+      164,
+      531,
+      253,
+      233,
+      209,
+      38,
+      386,
+      388,
+      143,
+      242,
+      521,
+      260,
+      381,
+      509,
+      446,
+      220,
+      439,
+      51,
+      352,
+      246,
+      248,
+      571,
+      485,
+      176,
+      423,
+      426,
+      550,
+      175,
+      391,
+      510,
+      140,
+      221,
+      168,
+      472,
+      588,
+      262,
+      129,
+      127,
+      498,
+      24,
+      322,
+      353,
+      574,
+      68,
+      15,
+      177,
+      97,
+      36,
+      280,
+      540,
+      77,
+      62,
+      204,
+      22,
+      610,
+      11,
+      560,
+      587,
+      528,
+      301,
+      162,
+      467,
+      410,
+      222,
+      312,
+      265,
+      532,
+      488,
+      604,
+      594,
+      396,
+      562,
+      552,
+      461,
+      123,
+      523,
+      277,
+      5,
+      103,
+      230,
+      272,
+      360,
+      496,
+      182,
+      544,
+      567,
+      275,
+      584,
+      239,
+      586,
+      72,
+      577,
+      181,
+      268,
+      351,
+      0,
+      432,
+      76,
+      500,
+      165,
+      213,
+      399,
+      157,
+      549,
+      29,
+      81,
+      167,
+      415,
+      583,
+      321,
+      116,
+      367,
+      289,
+      557,
+      124,
+      156,
+      592,
+      564,
+      433,
+      138,
+      113,
+      159,
+      412,
+      505,
+      136,
+      274,
+      365,
+      434,
+      216,
+      148,
+      178,
+      579,
+      456,
+      438,
+      219,
+      152,
+      302,
+      421,
+      362,
+      42,
+      193,
+      208,
+      109,
+      551,
+      118,
+      411,
+      41,
+      227,
+      480,
+      223,
+      537,
+      538,
+      57,
+      535,
+      84,
+      614,
+      508,
+      373,
+      545,
+      503,
+      384,
+      522,
+      240,
+      346,
+      374,
+      133,
+      460,
+      6,
+      379,
+      28,
+      256,
+      112,
+      329,
+      361,
+      548,
+      67,
+      199,
+      462,
+      23,
+      570,
+      479,
+      30,
+      349,
+      400,
+      506,
+      149,
+      405,
+      16,
+      431,
+      582,
+      198,
+      8,
+      383,
+      158,
+      183,
+      287,
+      125,
+      481,
+      336,
+      25,
+      285,
+      357,
+      369,
+      417,
+      364,
+      40,
+      66,
+      514,
+      448,
+      210,
+      418,
+      398,
+      585
+    ],
+    "n_train": 492,
+    "class_counts": {
+      "0": 426,
+      "1": 66
+    },
+    "test_rows_used_for_fit_or_explanation_neighbors": 0,
+    "deployed_models_refitted": false
+  },
+  "input_profile": "Hồ sơ B",
+  "input": {
+    "Age": 45.0,
+    "Sex": 1.0,
+    "ALB": 38.0,
+    "ALP": 85.0,
+    "ALT": 160.0,
+    "AST": 140.0,
+    "BIL": 28.0,
+    "CHE": 6.5,
+    "CHOL": 4.0,
+    "CREA": 82.0,
+    "GGT": 120.0,
+    "PROT": 70.0
+  },
+  "preprocessing": {
+    "logistic_regression": {
+      "scaled": true,
+      "features": [
+        {
+          "feature": "Age",
+          "input": 45.0,
+          "train_median": 47.0,
+          "after_imputation": 45.0,
+          "train_mean": 47.19512195121951,
+          "train_scale_ddof0": 10.028340764107632,
+          "classifier_input": -0.21889183892474603,
+          "classifier_input_position": 0
+        },
+        {
+          "feature": "Sex",
+          "input": 1.0,
+          "train_median": 1.0,
+          "after_imputation": 1.0,
+          "train_mean": 0.6239837398373984,
+          "train_scale_ddof0": 0.4843841783707765,
+          "classifier_input": 0.7762769242945345,
+          "classifier_input_position": 1
+        },
+        {
+          "feature": "ALB",
+          "input": 38.0,
+          "train_median": 41.849999999999994,
+          "after_imputation": 38.0,
+          "train_mean": 41.64207317073171,
+          "train_scale_ddof0": 5.6839703083488,
+          "classifier_input": -0.6407621738245391,
+          "classifier_input_position": 2
+        },
+        {
+          "feature": "ALP",
+          "input": 85.0,
+          "train_median": 65.65,
+          "after_imputation": 85.0,
+          "train_mean": 67.59695121951219,
+          "train_scale_ddof0": 25.662596172853473,
+          "classifier_input": 0.6781484095867581,
+          "classifier_input_position": 3
+        },
+        {
+          "feature": "ALT",
+          "input": 160.0,
+          "train_median": 22.5,
+          "after_imputation": 160.0,
+          "train_mean": 28.43963414634146,
+          "train_scale_ddof0": 23.96109300334464,
+          "classifier_input": 5.490582830895674,
+          "classifier_input_position": 4
+        },
+        {
+          "feature": "AST",
+          "input": 140.0,
+          "train_median": 26.05,
+          "after_imputation": 140.0,
+          "train_mean": 34.84390243902439,
+          "train_scale_ddof0": 33.12327405251422,
+          "classifier_input": 3.174689114193823,
+          "classifier_input_position": 5
+        },
+        {
+          "feature": "BIL",
+          "input": 28.0,
+          "train_median": 7.4,
+          "after_imputation": 28.0,
+          "train_mean": 10.686585365853661,
+          "train_scale_ddof0": 14.036554445375733,
+          "classifier_input": 1.2334518917390123,
+          "classifier_input_position": 6
+        },
+        {
+          "feature": "CHE",
+          "input": 6.5,
+          "train_median": 8.23,
+          "after_imputation": 6.5,
+          "train_mean": 8.174634146341463,
+          "train_scale_ddof0": 2.1852275811910884,
+          "classifier_input": -0.766343130919426,
+          "classifier_input_position": 7
+        },
+        {
+          "feature": "CHOL",
+          "input": 4.0,
+          "train_median": 5.29,
+          "after_imputation": 4.0,
+          "train_mean": 5.352784552845528,
+          "train_scale_ddof0": 1.0918968774480937,
+          "classifier_input": -1.2389306909707107,
+          "classifier_input_position": 8
+        },
+        {
+          "feature": "CREA",
+          "input": 82.0,
+          "train_median": 76.1,
+          "after_imputation": 82.0,
+          "train_mean": 80.59491869918699,
+          "train_scale_ddof0": 51.707351486588614,
+          "classifier_input": 0.027173724053096135,
+          "classifier_input_position": 9
+        },
+        {
+          "feature": "GGT",
+          "input": 120.0,
+          "train_median": 23.3,
+          "after_imputation": 120.0,
+          "train_mean": 39.515447154471545,
+          "train_scale_ddof0": 57.1374078802285,
+          "classifier_input": 1.4086140031805479,
+          "classifier_input_position": 10
+        },
+        {
+          "feature": "PROT",
+          "input": 70.0,
+          "train_median": 72.0,
+          "after_imputation": 70.0,
+          "train_mean": 71.94817073170732,
+          "train_scale_ddof0": 5.392476005211858,
+          "classifier_input": -0.3612757348988487,
+          "classifier_input_position": 11
+        }
+      ],
+      "rule": "median learned on train; z=(x_imputed-train_mean)/train_scale"
+    },
+    "gaussian_naive_bayes": {
+      "scaled": false,
+      "features": [
+        {
+          "feature": "Age",
+          "input": 45.0,
+          "train_median": 47.0,
+          "after_imputation": 45.0,
+          "classifier_input": 45.0
+        },
+        {
+          "feature": "Sex",
+          "input": 1.0,
+          "train_median": 1.0,
+          "after_imputation": 1.0,
+          "classifier_input": 1.0
+        },
+        {
+          "feature": "ALB",
+          "input": 38.0,
+          "train_median": 41.849999999999994,
+          "after_imputation": 38.0,
+          "classifier_input": 38.0
+        },
+        {
+          "feature": "ALP",
+          "input": 85.0,
+          "train_median": 65.65,
+          "after_imputation": 85.0,
+          "classifier_input": 85.0
+        },
+        {
+          "feature": "ALT",
+          "input": 160.0,
+          "train_median": 22.5,
+          "after_imputation": 160.0,
+          "classifier_input": 160.0
+        },
+        {
+          "feature": "AST",
+          "input": 140.0,
+          "train_median": 26.05,
+          "after_imputation": 140.0,
+          "classifier_input": 140.0
+        },
+        {
+          "feature": "BIL",
+          "input": 28.0,
+          "train_median": 7.4,
+          "after_imputation": 28.0,
+          "classifier_input": 28.0
+        },
+        {
+          "feature": "CHE",
+          "input": 6.5,
+          "train_median": 8.23,
+          "after_imputation": 6.5,
+          "classifier_input": 6.5
+        },
+        {
+          "feature": "CHOL",
+          "input": 4.0,
+          "train_median": 5.29,
+          "after_imputation": 4.0,
+          "classifier_input": 4.0
+        },
+        {
+          "feature": "CREA",
+          "input": 82.0,
+          "train_median": 76.1,
+          "after_imputation": 82.0,
+          "classifier_input": 82.0
+        },
+        {
+          "feature": "GGT",
+          "input": 120.0,
+          "train_median": 23.3,
+          "after_imputation": 120.0,
+          "classifier_input": 120.0
+        },
+        {
+          "feature": "PROT",
+          "input": 70.0,
+          "train_median": 72.0,
+          "after_imputation": 70.0,
+          "classifier_input": 70.0
+        }
+      ],
+      "rule": "median learned on train; no scaling for this classifier"
+    },
+    "knn": {
+      "scaled": true,
+      "features": [
+        {
+          "feature": "Age",
+          "input": 45.0,
+          "train_median": 47.0,
+          "after_imputation": 45.0,
+          "train_mean": 47.19512195121951,
+          "train_scale_ddof0": 10.028340764107632,
+          "classifier_input": -0.21889183892474603,
+          "classifier_input_position": 0
+        },
+        {
+          "feature": "Sex",
+          "input": 1.0,
+          "train_median": 1.0,
+          "after_imputation": 1.0,
+          "train_mean": 0.6239837398373984,
+          "train_scale_ddof0": 0.4843841783707765,
+          "classifier_input": 0.7762769242945345,
+          "classifier_input_position": 1
+        },
+        {
+          "feature": "ALB",
+          "input": 38.0,
+          "train_median": 41.849999999999994,
+          "after_imputation": 38.0,
+          "train_mean": 41.64207317073171,
+          "train_scale_ddof0": 5.6839703083488,
+          "classifier_input": -0.6407621738245391,
+          "classifier_input_position": 2
+        },
+        {
+          "feature": "ALP",
+          "input": 85.0,
+          "train_median": 65.65,
+          "after_imputation": 85.0,
+          "train_mean": 67.59695121951219,
+          "train_scale_ddof0": 25.662596172853473,
+          "classifier_input": 0.6781484095867581,
+          "classifier_input_position": 3
+        },
+        {
+          "feature": "ALT",
+          "input": 160.0,
+          "train_median": 22.5,
+          "after_imputation": 160.0,
+          "train_mean": 28.43963414634146,
+          "train_scale_ddof0": 23.96109300334464,
+          "classifier_input": 5.490582830895674,
+          "classifier_input_position": 4
+        },
+        {
+          "feature": "AST",
+          "input": 140.0,
+          "train_median": 26.05,
+          "after_imputation": 140.0,
+          "train_mean": 34.84390243902439,
+          "train_scale_ddof0": 33.12327405251422,
+          "classifier_input": 3.174689114193823,
+          "classifier_input_position": 5
+        },
+        {
+          "feature": "BIL",
+          "input": 28.0,
+          "train_median": 7.4,
+          "after_imputation": 28.0,
+          "train_mean": 10.686585365853661,
+          "train_scale_ddof0": 14.036554445375733,
+          "classifier_input": 1.2334518917390123,
+          "classifier_input_position": 6
+        },
+        {
+          "feature": "CHE",
+          "input": 6.5,
+          "train_median": 8.23,
+          "after_imputation": 6.5,
+          "train_mean": 8.174634146341463,
+          "train_scale_ddof0": 2.1852275811910884,
+          "classifier_input": -0.766343130919426,
+          "classifier_input_position": 7
+        },
+        {
+          "feature": "CHOL",
+          "input": 4.0,
+          "train_median": 5.29,
+          "after_imputation": 4.0,
+          "train_mean": 5.352784552845528,
+          "train_scale_ddof0": 1.0918968774480937,
+          "classifier_input": -1.2389306909707107,
+          "classifier_input_position": 8
+        },
+        {
+          "feature": "CREA",
+          "input": 82.0,
+          "train_median": 76.1,
+          "after_imputation": 82.0,
+          "train_mean": 80.59491869918699,
+          "train_scale_ddof0": 51.707351486588614,
+          "classifier_input": 0.027173724053096135,
+          "classifier_input_position": 9
+        },
+        {
+          "feature": "GGT",
+          "input": 120.0,
+          "train_median": 23.3,
+          "after_imputation": 120.0,
+          "train_mean": 39.515447154471545,
+          "train_scale_ddof0": 57.1374078802285,
+          "classifier_input": 1.4086140031805479,
+          "classifier_input_position": 10
+        },
+        {
+          "feature": "PROT",
+          "input": 70.0,
+          "train_median": 72.0,
+          "after_imputation": 70.0,
+          "train_mean": 71.94817073170732,
+          "train_scale_ddof0": 5.392476005211858,
+          "classifier_input": -0.3612757348988487,
+          "classifier_input_position": 11
+        }
+      ],
+      "rule": "median learned on train; z=(x_imputed-train_mean)/train_scale"
+    },
+    "decision_tree": {
+      "scaled": false,
+      "features": [
+        {
+          "feature": "Age",
+          "input": 45.0,
+          "train_median": 47.0,
+          "after_imputation": 45.0,
+          "classifier_input": 45.0
+        },
+        {
+          "feature": "Sex",
+          "input": 1.0,
+          "train_median": 1.0,
+          "after_imputation": 1.0,
+          "classifier_input": 1.0
+        },
+        {
+          "feature": "ALB",
+          "input": 38.0,
+          "train_median": 41.849999999999994,
+          "after_imputation": 38.0,
+          "classifier_input": 38.0
+        },
+        {
+          "feature": "ALP",
+          "input": 85.0,
+          "train_median": 65.65,
+          "after_imputation": 85.0,
+          "classifier_input": 85.0
+        },
+        {
+          "feature": "ALT",
+          "input": 160.0,
+          "train_median": 22.5,
+          "after_imputation": 160.0,
+          "classifier_input": 160.0
+        },
+        {
+          "feature": "AST",
+          "input": 140.0,
+          "train_median": 26.05,
+          "after_imputation": 140.0,
+          "classifier_input": 140.0
+        },
+        {
+          "feature": "BIL",
+          "input": 28.0,
+          "train_median": 7.4,
+          "after_imputation": 28.0,
+          "classifier_input": 28.0
+        },
+        {
+          "feature": "CHE",
+          "input": 6.5,
+          "train_median": 8.23,
+          "after_imputation": 6.5,
+          "classifier_input": 6.5
+        },
+        {
+          "feature": "CHOL",
+          "input": 4.0,
+          "train_median": 5.29,
+          "after_imputation": 4.0,
+          "classifier_input": 4.0
+        },
+        {
+          "feature": "CREA",
+          "input": 82.0,
+          "train_median": 76.1,
+          "after_imputation": 82.0,
+          "classifier_input": 82.0
+        },
+        {
+          "feature": "GGT",
+          "input": 120.0,
+          "train_median": 23.3,
+          "after_imputation": 120.0,
+          "classifier_input": 120.0
+        },
+        {
+          "feature": "PROT",
+          "input": 70.0,
+          "train_median": 72.0,
+          "after_imputation": 70.0,
+          "classifier_input": 70.0
+        }
+      ],
+      "rule": "median learned on train; no scaling for this classifier"
+    },
+    "svm": {
+      "scaled": true,
+      "features": [
+        {
+          "feature": "Age",
+          "input": 45.0,
+          "train_median": 47.0,
+          "after_imputation": 45.0,
+          "yeo_johnson_lambda": 0.35680063509971877,
+          "after_yeo_johnson": 8.183512652206925,
+          "train_mean": 8.311966291105724,
+          "train_scale_ddof0": 0.8315894952445124,
+          "classifier_input": -0.15446760647334762,
+          "classifier_input_position": 0
+        },
+        {
+          "feature": "Sex",
+          "input": 1.0,
+          "train_median": 1.0,
+          "after_imputation": 1.0,
+          "train_mean": 0.6239837398373984,
+          "train_scale_ddof0": 0.4843841783707765,
+          "classifier_input": 0.7762769242945345,
+          "classifier_input_position": 11
+        },
+        {
+          "feature": "ALB",
+          "input": 38.0,
+          "train_median": 41.849999999999994,
+          "after_imputation": 38.0,
+          "yeo_johnson_lambda": 1.163052707568769,
+          "after_yeo_johnson": 60.07881196791161,
+          "train_mean": 66.86284888518755,
+          "train_scale_ddof0": 10.451538775225826,
+          "classifier_input": -0.6490945556607143,
+          "classifier_input_position": 1
+        },
+        {
+          "feature": "ALP",
+          "input": 85.0,
+          "train_median": 65.65,
+          "after_imputation": 85.0,
+          "yeo_johnson_lambda": 0.0955290267572325,
+          "after_yeo_johnson": 5.5520840968548235,
+          "train_mean": 5.137541882290124,
+          "train_scale_ddof0": 0.48376468330057354,
+          "classifier_input": 0.8569088006516077,
+          "classifier_input_position": 2
+        },
+        {
+          "feature": "ALT",
+          "input": 160.0,
+          "train_median": 22.5,
+          "after_imputation": 160.0,
+          "yeo_johnson_lambda": -0.0032525309394559223,
+          "after_yeo_johnson": 5.039643483565439,
+          "train_mean": 3.166082776760534,
+          "train_scale_ddof0": 0.6066360813025552,
+          "classifier_input": 3.088442584526193,
+          "classifier_input_position": 3
+        },
+        {
+          "feature": "AST",
+          "input": 140.0,
+          "train_median": 26.05,
+          "after_imputation": 140.0,
+          "yeo_johnson_lambda": -1.0605527209891197,
+          "after_yeo_johnson": 0.9379488339563065,
+          "train_mean": 0.9146649803416387,
+          "train_scale_ddof0": 0.010665119388506452,
+          "classifier_input": 2.183177962335822,
+          "classifier_input_position": 4
+        },
+        {
+          "feature": "BIL",
+          "input": 28.0,
+          "train_median": 7.4,
+          "after_imputation": 28.0,
+          "yeo_johnson_lambda": -0.4474676481444138,
+          "after_yeo_johnson": 1.7395050069420275,
+          "train_mean": 1.3785807648837265,
+          "train_scale_ddof0": 0.20726700801129494,
+          "classifier_input": 1.7413492167486324,
+          "classifier_input_position": 5
+        },
+        {
+          "feature": "CHE",
+          "input": 6.5,
+          "train_median": 8.23,
+          "after_imputation": 6.5,
+          "yeo_johnson_lambda": 1.1357233836961709,
+          "after_yeo_johnson": 7.800208382403591,
+          "train_mean": 10.082740640495313,
+          "train_scale_ddof0": 2.934635335399862,
+          "classifier_input": -0.7777907634921574,
+          "classifier_input_position": 6
+        },
+        {
+          "feature": "CHOL",
+          "input": 4.0,
+          "train_median": 5.29,
+          "after_imputation": 4.0,
+          "yeo_johnson_lambda": 0.45415422403157185,
+          "after_yeo_johnson": 2.371479904529485,
+          "train_mean": 2.8782206677563855,
+          "train_scale_ddof0": 0.3976787343745206,
+          "classifier_input": -1.2742465699703946,
+          "classifier_input_position": 7
+        },
+        {
+          "feature": "CREA",
+          "input": 82.0,
+          "train_median": 76.1,
+          "after_imputation": 82.0,
+          "yeo_johnson_lambda": -0.05127848637310133,
+          "after_yeo_johnson": 3.953969585284151,
+          "train_mean": 3.8985312995134938,
+          "train_scale_ddof0": 0.21937717876267873,
+          "classifier_input": 0.2527076247554006,
+          "classifier_input_position": 8
+        },
+        {
+          "feature": "GGT",
+          "input": 120.0,
+          "train_median": 23.3,
+          "after_imputation": 120.0,
+          "yeo_johnson_lambda": -0.47439010994949,
+          "after_yeo_johnson": 1.891293356108488,
+          "train_mean": 1.6497495888066591,
+          "train_scale_ddof0": 0.1398234112883978,
+          "classifier_input": 1.7274915915448812,
+          "classifier_input_position": 9
+        },
+        {
+          "feature": "PROT",
+          "input": 70.0,
+          "train_median": 72.0,
+          "after_imputation": 70.0,
+          "yeo_johnson_lambda": 3.3351567356314336,
+          "after_yeo_johnson": 447837.2475980563,
+          "train_mean": 500246.1543929453,
+          "train_scale_ddof0": 114656.74710043594,
+          "classifier_input": -0.45709396193649515,
+          "classifier_input_position": 10
+        }
+      ],
+      "rule": "median learned on train; Yeo-Johnson with train lambda, then z=(value-train_mean)/train_scale; Sex only standardized; continuous columns come first, Sex last"
+    },
+    "random_forest": {
+      "scaled": false,
+      "features": [
+        {
+          "feature": "Age",
+          "input": 45.0,
+          "train_median": 47.0,
+          "after_imputation": 45.0,
+          "classifier_input": 45.0
+        },
+        {
+          "feature": "Sex",
+          "input": 1.0,
+          "train_median": 1.0,
+          "after_imputation": 1.0,
+          "classifier_input": 1.0
+        },
+        {
+          "feature": "ALB",
+          "input": 38.0,
+          "train_median": 41.8,
+          "after_imputation": 38.0,
+          "classifier_input": 38.0
+        },
+        {
+          "feature": "ALP",
+          "input": 85.0,
+          "train_median": 65.95,
+          "after_imputation": 85.0,
+          "classifier_input": 85.0
+        },
+        {
+          "feature": "ALT",
+          "input": 160.0,
+          "train_median": 22.8,
+          "after_imputation": 160.0,
+          "classifier_input": 160.0
+        },
+        {
+          "feature": "AST",
+          "input": 140.0,
+          "train_median": 26.1,
+          "after_imputation": 140.0,
+          "classifier_input": 140.0
+        },
+        {
+          "feature": "BIL",
+          "input": 28.0,
+          "train_median": 7.4,
+          "after_imputation": 28.0,
+          "classifier_input": 28.0
+        },
+        {
+          "feature": "CHE",
+          "input": 6.5,
+          "train_median": 8.215,
+          "after_imputation": 6.5,
+          "classifier_input": 6.5
+        },
+        {
+          "feature": "CHOL",
+          "input": 4.0,
+          "train_median": 5.29,
+          "after_imputation": 4.0,
+          "classifier_input": 4.0
+        },
+        {
+          "feature": "CREA",
+          "input": 82.0,
+          "train_median": 76.7,
+          "after_imputation": 82.0,
+          "classifier_input": 82.0
+        },
+        {
+          "feature": "GGT",
+          "input": 120.0,
+          "train_median": 23.3,
+          "after_imputation": 120.0,
+          "classifier_input": 120.0
+        },
+        {
+          "feature": "PROT",
+          "input": 70.0,
+          "train_median": 72.0,
+          "after_imputation": 70.0,
+          "classifier_input": 70.0
+        }
+      ],
+      "rule": "median learned on train; no scaling for this classifier"
+    }
+  },
+  "missing_ALT_example": {
+    "input_ALT": null,
+    "filled_ALT": 22.5,
+    "source": "median of saved binary_train, from the deployed SVM imputer"
+  },
+  "algorithms": {
+    "logistic_regression": {
+      "role": "Fixed explanatory binary baseline fitted on binary_train only; not deployed.",
+      "parameters": {
+        "C": 1.0,
+        "class_weight": null
+      },
+      "intercept": -2.9838333516895217,
+      "z": 6.399124558878939,
+      "feature_contributions": [
+        {
+          "feature": "Age",
+          "coefficient": -0.06780064409436487,
+          "transformed_input": -0.21889183892474603,
+          "contribution": 0.014841007666097748
+        },
+        {
+          "feature": "Sex",
+          "coefficient": -0.1013724188663816,
+          "transformed_input": 0.7762769242945345,
+          "contribution": -0.07869306952589195
+        },
+        {
+          "feature": "ALB",
+          "coefficient": -0.7301754400910928,
+          "transformed_input": -0.6407621738245391,
+          "contribution": 0.4678688022660582
+        },
+        {
+          "feature": "ALP",
+          "coefficient": -1.1541409718717806,
+          "transformed_input": 0.6781484095867581,
+          "contribution": -0.7826788645137633
+        },
+        {
+          "feature": "ALT",
+          "coefficient": 0.023098353708257163,
+          "transformed_input": 5.490582830895674,
+          "contribution": 0.1268234242925122
+        },
+        {
+          "feature": "AST",
+          "coefficient": 1.889632971585946,
+          "transformed_input": 3.174689114193823,
+          "contribution": 5.9989972247156285
+        },
+        {
+          "feature": "BIL",
+          "coefficient": 0.67395804229032,
+          "transformed_input": 1.2334518917390123,
+          "contribution": 0.8312948222157164
+        },
+        {
+          "feature": "CHE",
+          "coefficient": 0.2511122988692343,
+          "transformed_input": -0.766343130919426,
+          "contribution": -0.19243818532782364
+        },
+        {
+          "feature": "CHOL",
+          "coefficient": -0.8331067075413329,
+          "transformed_input": -1.2389306909707107,
+          "contribution": 1.0321614688265173
+        },
+        {
+          "feature": "CREA",
+          "coefficient": 0.4034401495866054,
+          "transformed_input": 0.027173724053096135,
+          "contribution": 0.010962971296806241
+        },
+        {
+          "feature": "GGT",
+          "coefficient": 1.4555565462940458,
+          "transformed_input": 1.4086140031805479,
+          "contribution": 2.0503173335309084
+        },
+        {
+          "feature": "PROT",
+          "coefficient": 0.2671063001264769,
+          "transformed_input": -0.3612757348988487,
+          "contribution": -0.09649902487430538
+        }
+      ],
+      "manual_probability": [
+        0.0016602514866432827,
+        0.9983397485133567
+      ],
+      "pipeline_probability": [
+        0.0016602514866432827,
+        0.9983397485133567
+      ],
+      "predicted_label": 1,
+      "hand_steps": [
+        "Điền khuyết và chuẩn hóa bằng thống kê chỉ học từ binary_train.",
+        "z = b + tổng(w_j*x_j) = 6.3991245589.",
+        "P(y=1|x) = 1/(1+exp(-z)) = 0.9983397485.",
+        "Logistic nhị phân dùng dấu của z để ra nhãn 1; kết quả khớp pipeline."
+      ]
+    },
+    "gaussian_naive_bayes": {
+      "role": "Fixed explanatory binary baseline fitted on binary_train only; not deployed.",
+      "class_prior": [
+        0.8658536585365854,
+        0.13414634146341464
+      ],
+      "epsilon_added_to_variance": 3.2646833792715984e-06,
+      "per_class": [
+        {
+          "label": 0,
+          "log_prior": -0.1440393702229377,
+          "joint_log_likelihood": -135.75874918707441,
+          "features": [
+            {
+              "feature": "Age",
+              "class_mean": 46.88028169014085,
+              "class_variance": 89.55139849049834,
+              "log_density": -3.186084738451448
+            },
+            {
+              "feature": "Sex",
+              "class_mean": 0.6032863849765259,
+              "class_variance": 0.23933518736186044,
+              "log_density": -0.5327826965712701
+            },
+            {
+              "feature": "ALB",
+              "class_mean": 42.18403755868544,
+              "class_variance": 25.18707240881263,
+              "log_density": -2.8796268926244997
+            },
+            {
+              "feature": "ALP",
+              "class_mean": 67.87723004694837,
+              "class_variance": 332.0816678925131,
+              "log_density": -4.263070483811629
+            },
+            {
+              "feature": "ALT",
+              "class_mean": 26.82793427230049,
+              "class_variance": 232.8563825655276,
+              "log_density": -41.72513075169391
+            },
+            {
+              "feature": "AST",
+              "class_mean": 26.653755868544582,
+              "class_variance": 127.00685535531782,
+              "log_density": -53.91852995363775
+            },
+            {
+              "feature": "BIL",
+              "class_mean": 8.70164319248826,
+              "class_variance": 39.99251230169096,
+              "log_density": -7.419488454879785
+            },
+            {
+              "feature": "CHE",
+              "class_mean": 8.343497652582162,
+              "class_variance": 3.4058048808750536,
+              "log_density": -2.0306043554536894
+            },
+            {
+              "feature": "CHOL",
+              "class_mean": 5.479835680751171,
+              "class_variance": 1.0764663832224703,
+              "log_density": -1.972957414468858
+            },
+            {
+              "feature": "CREA",
+              "class_mean": 78.5680751173709,
+              "class_variance": 201.15147232946336,
+              "log_density": -3.6002443565366637
+            },
+            {
+              "feature": "GGT",
+              "class_mean": 28.78403755868544,
+              "class_variance": 555.7036451787656,
+              "log_density": -11.565377163193748
+            },
+            {
+              "feature": "PROT",
+              "class_mean": 71.99389671361504,
+              "class_variance": 20.23151531035334,
+              "log_density": -2.520812555528249
+            }
+          ]
+        },
+        {
+          "label": 1,
+          "log_prior": -2.0088239744658827,
+          "joint_log_likelihood": -49.188848436646374,
+          "features": [
+            {
+              "feature": "Age",
+              "class_mean": 49.22727272727273,
+              "class_variance": 166.90289582666688,
+              "log_density": -3.5311782507077707
+            },
+            {
+              "feature": "Sex",
+              "class_mean": 0.7575757575757576,
+              "class_variance": 0.18365799379265374,
+              "log_density": -0.23159569889211135
+            },
+            {
+              "feature": "ALB",
+              "class_mean": 38.14393939393939,
+              "class_variance": 64.13398168525269,
+              "log_density": -2.9995872381968085
+            },
+            {
+              "feature": "ALP",
+              "class_mean": 65.78787878787875,
+              "class_variance": 2762.1153866439317,
+              "log_density": -4.9476303342250585
+            },
+            {
+              "feature": "ALT",
+              "class_mean": 38.84242424242425,
+              "class_variance": 2651.9415367816728,
+              "log_density": -7.628086954727108
+            },
+            {
+              "feature": "AST",
+              "class_mean": 87.70757575757578,
+              "class_variance": 4131.463430721065,
+              "log_density": -5.413067733526297
+            },
+            {
+              "feature": "BIL",
+              "class_mean": 23.49848484848485,
+              "class_variance": 1021.0216676356656,
+              "log_density": -4.393141269926468
+            },
+            {
+              "feature": "CHE",
+              "class_mean": 7.08469696969697,
+              "class_variance": 12.242179688007532,
+              "log_density": -2.1853450169743036
+            },
+            {
+              "feature": "CHOL",
+              "class_mean": 4.532727272727272,
+              "class_variance": 1.1628382509092747,
+              "log_density": -1.1163987243583429
+            },
+            {
+              "feature": "CREA",
+              "class_mean": 93.67727272727271,
+              "class_variance": 18434.841759463034,
+              "log_density": -5.833635792894732
+            },
+            {
+              "feature": "GGT",
+              "class_mean": 108.78181818181815,
+              "class_variance": 15208.760278746779,
+              "log_density": -5.737889309980645
+            },
+            {
+              "feature": "PROT",
+              "class_mean": 71.6530303030303,
+              "class_variance": 86.08340317285601,
+              "log_density": -3.162468137770846
+            }
+          ]
+        }
+      ],
+      "manual_probability": [
+        2.5302871222249314e-38,
+        1.0
+      ],
+      "pipeline_probability": [
+        2.5302871222247873e-38,
+        1.0
+      ],
+      "predicted_label": 1,
+      "hand_steps": [
+        "Không chuẩn hóa trong baseline GaussianNB này; điền khuyết bằng median train.",
+        "Với mỗi lớp, cộng log(prior) và log mật độ Gaussian của từng đặc trưng.",
+        "Joint log likelihood theo lớp 0/1: [-135.75874918707441, -49.188848436646374].",
+        "Dùng logsumexp để chuẩn hóa sang xác suất mà không nhân các số rất nhỏ.",
+        "Chọn lớp có joint log likelihood lớn nhất: 1.",
+        "Giả định độc lập có điều kiện và Gaussian cho cả Sex nhị phân là giới hạn của baseline."
+      ]
+    },
+    "knn": {
+      "role": "Fixed 5-neighbor uniform-vote binary baseline on binary_train only; not deployed.",
+      "distance": "Euclidean distance after train-fitted median imputation and StandardScaler",
+      "neighbors": [
+        {
+          "rank": 1,
+          "source_index": 592,
+          "label": 1,
+          "distance": 3.2856282752705948
+        },
+        {
+          "rank": 2,
+          "source_index": 582,
+          "label": 1,
+          "distance": 3.8647714191155784
+        },
+        {
+          "rank": 3,
+          "source_index": 576,
+          "label": 1,
+          "distance": 4.085760249595396
+        },
+        {
+          "rank": 4,
+          "source_index": 114,
+          "label": 0,
+          "distance": 4.190993529228109
+        },
+        {
+          "rank": 5,
+          "source_index": 585,
+          "label": 1,
+          "distance": 4.512400824964258
+        }
+      ],
+      "library_neighbor_source_indices": [
+        592,
+        582,
+        576,
+        114,
+        585
+      ],
+      "class_vote_counts": [
+        1,
+        4
+      ],
+      "manual_probability": [
+        0.2,
+        0.8
+      ],
+      "pipeline_probability": [
+        0.2,
+        0.8
+      ],
+      "predicted_label": 1,
+      "distance_tie_at_k_boundary": false,
+      "tie_rule": "Class-vote ties select the first/smallest sorted class (numpy argmax). Five binary votes cannot tie. Manual distance ties preserve saved train order; sklearn may order equal-distance neighbors differently. Distance ties at the k boundary can change the selected subset; none occur here.",
+      "hand_steps": [
+        "Chuẩn hóa cả hồ sơ B và 492 hồ sơ train bằng cùng scaler đã fit.",
+        "Tính d(x,x_i)=sqrt(tổng_j (x_j-x_ij)^2), sắp tăng và lấy 5 láng giềng.",
+        "Số phiếu cho lớp 0/1: [1, 4]; chia 5 ra xác suất [0.2, 0.8].",
+        "Nhãn có nhiều phiếu hơn là 1; không dùng hồ sơ test làm láng giềng."
+      ]
+    },
+    "decision_tree": {
+      "role": "Fixed max_depth=3 explanatory binary decision tree on binary_train only; not deployed.",
+      "criterion": "gini",
+      "root_split": {
+        "threshold": 53.04999923706055,
+        "left_class_counts": [
+          422,
+          23
+        ],
+        "right_class_counts": [
+          4,
+          43
+        ],
+        "left_gini": 0.09802802676429734,
+        "right_gini": 0.1557265731100046,
+        "weighted_child_gini": 0.10353987976886693,
+        "gain": 0.12876232130192422,
+        "feature": "AST",
+        "gini_before_split": 0.23230220107079114
+      },
+      "path": [
+        {
+          "node": 0,
+          "feature": "AST",
+          "input_value": 140.0,
+          "threshold": 53.04999923706055,
+          "rule": ">",
+          "next_node": 8
+        },
+        {
+          "node": 8,
+          "feature": "BIL",
+          "input_value": 28.0,
+          "threshold": 8.849999904632568,
+          "rule": ">",
+          "next_node": 12
+        }
+      ],
+      "leaf_node": 12,
+      "leaf_train_class_counts": [
+        0,
+        37
+      ],
+      "manual_probability": [
+        0.0,
+        1.0
+      ],
+      "pipeline_probability": [
+        0.0,
+        1.0
+      ],
+      "predicted_label": 1,
+      "hand_steps": [
+        "Gốc có 492 mẫu train, Gini = 0.2323022011.",
+        "Ngưỡng gốc AST <= 53.0499992371 giảm Gini 0.1287623213.",
+        "Đi theo từng phép so sánh ghi trong path; độ sâu tối đa bằng 3.",
+        "Lá 12 chứa số mẫu lớp 0/1 [0, 37]; chia tổng mẫu lá ra xác suất.",
+        "Dự đoán lớp 1. Gini là tiêu chí phân loại, không phải MSE của cây hồi quy."
+      ]
+    },
+    "svm": {
+      "role": "Actual saved deployed binary SVM (calibrated, fixed threshold); loaded unchanged, never refitted here.",
+      "C": 0.1,
+      "class_weight": "balanced",
+      "fitted_class_weights": [
+        0.5774647887323944,
+        3.727272727272727
+      ],
+      "gamma_parameter": 0.03,
+      "gamma_fitted": 0.03,
+      "gamma_scale_from_training_variance": 0.08333333333333333,
+      "support_vector_count": 266,
+      "support_vectors_per_class": [
+        226,
+        40
+      ],
+      "intercept": 1.0048426202806442,
+      "dual_kernel_sum": 0.0045034083399717595,
+      "manual_margin": 1.009346028620616,
+      "library_margin": 1.0093460286206164,
+      "calibration": {
+        "method": "sigmoid (Platt), fitted on 5-fold out-of-fold SVC margins of binary_train",
+        "a": -4.681928621976236,
+        "b": 1.3258198056637138,
+        "formula": "P(y=1) = 1/(1+exp(a*f(x)+b))"
+      },
+      "manual_probability": [
+        0.0322996448145475,
+        0.9677003551854525
+      ],
+      "pipeline_probability": [
+        0.03229964481454728,
+        0.9677003551854527
+      ],
+      "decision_threshold": 0.15139525925367298,
+      "predicted_label": 1,
+      "margin_where_probability_is_half": 0.28317813292593236,
+      "margin_where_probability_equals_threshold": -0.08498200591560737,
+      "train_probability_check": {
+        "rows": 492,
+        "max_abs_manual_minus_predict_proba": 0.0,
+        "labels_equal_probability_at_least_threshold": true
+      },
+      "largest_absolute_support_contributions": [
+        {
+          "support_vector_position": 264,
+          "source_index": 582,
+          "dual_coefficient": 0.37272727272727274,
+          "squared_distance": 10.47998062306106,
+          "rbf_kernel": 0.7302273034688647,
+          "margin_contribution": 0.2721756312929405
+        },
+        {
+          "support_vector_position": 238,
+          "source_index": 576,
+          "dual_coefficient": 0.37272727272727274,
+          "squared_distance": 11.221690711719408,
+          "rbf_kernel": 0.7141582365693447,
+          "margin_contribution": 0.26618625181221034
+        },
+        {
+          "support_vector_position": 235,
+          "source_index": 602,
+          "dual_coefficient": 0.37272727272727274,
+          "squared_distance": 13.231551339677331,
+          "rbf_kernel": 0.6723699694424751,
+          "margin_contribution": 0.25061062497401343
+        },
+        {
+          "support_vector_position": 261,
+          "source_index": 614,
+          "dual_coefficient": 0.37272727272727274,
+          "squared_distance": 13.718172850937579,
+          "rbf_kernel": 0.6626255792312726,
+          "margin_contribution": 0.24697862498620163
+        },
+        {
+          "support_vector_position": 244,
+          "source_index": 571,
+          "dual_coefficient": 0.37272727272727274,
+          "squared_distance": 15.245316644737596,
+          "rbf_kernel": 0.6329527530581993,
+          "margin_contribution": 0.23591875341260157
+        },
+        {
+          "support_vector_position": 236,
+          "source_index": 569,
+          "dual_coefficient": 0.37272727272727274,
+          "squared_distance": 16.09674514823952,
+          "rbf_kernel": 0.6169900667684004,
+          "margin_contribution": 0.2299690248864038
+        },
+        {
+          "support_vector_position": 233,
+          "source_index": 613,
+          "dual_coefficient": 0.37272727272727274,
+          "squared_distance": 16.34263175648059,
+          "rbf_kernel": 0.6124555242345114,
+          "margin_contribution": 0.22827887721468154
+        },
+        {
+          "support_vector_position": 234,
+          "source_index": 541,
+          "dual_coefficient": 0.37272727272727274,
+          "squared_distance": 17.278103639587734,
+          "rbf_kernel": 0.5955064201196015,
+          "margin_contribution": 0.22196148386276057
+        },
+        {
+          "support_vector_position": 265,
+          "source_index": 585,
+          "dual_coefficient": 0.28006539095068,
+          "squared_distance": 9.432221500129966,
+          "rbf_kernel": 0.7535449219284744,
+          "margin_contribution": 0.21104185315879784
+        },
+        {
+          "support_vector_position": 255,
+          "source_index": 583,
+          "dual_coefficient": 0.37272727272727274,
+          "squared_distance": 18.9725044258263,
+          "rbf_kernel": 0.5659921145452876,
+          "margin_contribution": 0.21096069723960723
+        }
+      ],
+      "hand_steps": [
+        "Dùng imputer và phép biến đổi (Yeo-Johnson + chuẩn hóa) của SVM đã lưu; không fit với hồ sơ nhập.",
+        "K(s_i,x) = exp(-gamma*||s_i-x||^2), gamma = 0.0300000000.",
+        "f(x) = tổng(dual_coef_i*K_i) + b0 = 1.0093460286; khớp decision_function của SVC.",
+        "Hiệu chuẩn sigmoid (Platt): P(y=1) = 1/(1+exp(a*f(x)+b)), a = -4.6819286220, b = 1.3258198057; ra 0.9677003552, khớp predict_proba. a, b học trên điểm f(x) ngoài fold (CV 5 fold) của train.",
+        "Ngưỡng quyết định t = 0.1513952593 (tối ưu F2 bằng CV trên train): nhãn 1 khi P >= t. P = t tại f(x) = -0.0849820059; P = 0,5 tại f(x) = 0.2831781329.",
+        "P = 0.9677003552 >= t nên nhãn = 1; nhãn và xác suất luôn khớp nhau (kiểm tra trên cả 492 hồ sơ train).",
+        "Ví dụ trình bày cách tính đầu ra, không tự kiểm chứng xác suất thành nguy cơ y khoa."
+      ]
+    },
+    "random_forest": {
+      "role": "Actual saved deployed multiclass Random Forest; loaded unchanged, never refitted here.",
+      "n_estimators": 300,
+      "classes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "class_names": [
+        "Blood Donor",
+        "Suspect Donor",
+        "Hepatitis",
+        "Fibrosis",
+        "Cirrhosis"
+      ],
+      "per_tree_probability": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "manual_mean_probability": [
+        0.29,
+        0.04,
+        0.13666666666666666,
+        0.26666666666666666,
+        0.26666666666666666
+      ],
+      "pipeline_probability": [
+        0.29,
+        0.04,
+        0.13666666666666666,
+        0.26666666666666666,
+        0.26666666666666666
+      ],
+      "predicted_label": 0,
+      "hard_vote_counts_for_comparison_only": [
+        87,
+        12,
+        41,
+        80,
+        80
+      ],
+      "hard_vote_winner": 0,
+      "hard_vote_winner_equals_forest_prediction": true,
+      "tie_rule": "numpy argmax chooses the first class on an exact probability tie.",
+      "hand_steps": [
+        "Mỗi cây xuất một vector xác suất 5 lớp; có 300 cây đã lưu.",
+        "Cộng các vector rồi chia số cây, tương đương trung bình xác suất từ các lá.",
+        "Xác suất trung bình = [0.29, 0.04, 0.13666666666666666, 0.26666666666666666, 0.26666666666666666].",
+        "Chọn argmax: lớp 0 (Blood Donor).",
+        "Phiếu cứng từng cây = [87, 12, 41, 80, 80]; chỉ dùng đối chiếu, forest thực dùng trung bình xác suất.",
+        "RF phân loại vận dụng ensemble của tài liệu RF hồi quy; đầu ra xác suất/lớp khác trung bình giá trị hồi quy."
+      ]
+    }
+  },
+  "toy_gini": {
+    "scope": "Invented teaching records from report Table 2.3; not six patient records.",
+    "feature": "ALT",
+    "values": [
+      25.0,
+      30.0,
+      35.0,
+      70.0,
+      85.0,
+      110.0
+    ],
+    "labels": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "root_gini": 0.4444444444444444,
+    "candidate_splits": [
+      {
+        "threshold": 50.0,
+        "left_class_counts": [
+          2,
+          1
+        ],
+        "right_class_counts": [
+          0,
+          3
+        ],
+        "left_gini": 0.4444444444444444,
+        "right_gini": 0.0,
+        "weighted_child_gini": 0.2222222222222222,
+        "gain": 0.2222222222222222
+      },
+      {
+        "threshold": 32.5,
+        "left_class_counts": [
+          2,
+          0
+        ],
+        "right_class_counts": [
+          0,
+          4
+        ],
+        "left_gini": 0.0,
+        "right_gini": 0.0,
+        "weighted_child_gini": 0.0,
+        "gain": 0.4444444444444444
+      }
+    ],
+    "hand_steps": [
+      "Có 2 mẫu nhãn 0 và 4 mẫu nhãn 1: Gini = 1 - (2/6)^2 - (4/6)^2 = 4/9.",
+      "ALT <= 50: trái [0,0,1], phải [1,1,1]; Gini sau chia = 2/9, gain = 2/9.",
+      "ALT <= 32.5: trái [0,0], phải [1,1,1,1]; Gini sau chia = 0, gain = 4/9.",
+      "Chọn 32.5 trong hai ngưỡng đang xét vì giảm Gini nhiều hơn.",
+      "Đây là cây phân loại dùng Gini. Cây hồi quy trong tài liệu học dùng sai số bình phương/MSE; hai tiêu chí khác nhau."
+    ]
+  },
+  "checks": [
+    "Dataset SHA-256 equals model metadata and model checksums validated before loading.",
+    "Saved binary train/test indices are distinct, disjoint and cover all data.",
+    "Four explanatory baselines fit only binary_train, with no tuning or test scoring.",
+    "Every imputer median equals its own saved training split median.",
+    "Manual standardization equals each fitted pipeline transform.",
+    "Logistic dot product, sigmoid and predicted class equal sklearn.",
+    "Gaussian log density and logsumexp probabilities equal sklearn.",
+    "Manual Euclidean neighbors and uniform votes equal sklearn.",
+    "Decision tree root Gini/gain, path, leaf counts and probabilities equal sklearn.",
+    "Saved SVM RBF dual sum equals the SVC decision_function.",
+    "Manual Yeo-Johnson plus standardization equals the saved scaler transform.",
+    "Saved sigmoid calibration 1/(1+exp(a*f+b)) equals predict_proba, and label = P >= threshold, on preset B and on every binary_train row.",
+    "Saved RF mean per-tree probability and argmax equal forest inference.",
+    "Toy Gini example matches report Table 2.3 by arithmetic.",
+    "Original data, two models, metadata and split SHA-256 values are unchanged."
+  ]
+}

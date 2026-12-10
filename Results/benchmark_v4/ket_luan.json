@@ -1,0 +1,212 @@
+{
+  "info": {
+    "protocol_sha256": "6a73f94f8c152cf41665575f29fbca5ae7a25448608a266bfeffebc05d2855d8",
+    "smoke": false,
+    "data_sha256": "1b62c8453b7098b695c549b19cfe070458ce6b909f0e990b6cfce7ab3c44c273",
+    "n_train": {
+      "binary": 492,
+      "multi": 492
+    },
+    "class_counts_train": {
+      "binary": {
+        "0": 426,
+        "1": 66
+      },
+      "multi": {
+        "0": 426,
+        "1": 6,
+        "2": 19,
+        "3": 17,
+        "4": 24
+      }
+    },
+    "test_rows_used_in_experiment": 0,
+    "versions": {
+      "python": "3.12.10",
+      "scikit-learn": "1.9.1",
+      "imbalanced-learn": "0.14.2",
+      "numpy": "2.5.3",
+      "pandas": "3.0.6"
+    },
+    "outer": "5-fold x 2 repeats, seed 20261208",
+    "inner": "5-fold, seed 42+fold",
+    "flat": "5-fold x 5 repeats, seed 42",
+    "run_signature": "741fb19111e3c5c424a6114afa86ee8d4416832e5f18ce21f03bdef934507f1a",
+    "minutes": 2.6
+  },
+  "binary": {
+    "winner": "Support Vector Machine",
+    "winner_family": "Support Vector Machine",
+    "final_params": {
+      "clf__C": 0.1,
+      "clf__class_weight": "balanced",
+      "clf__gamma": 0.03,
+      "clf__kernel": "rbf",
+      "prep__kind": "yj",
+      "prep__ratio": false
+    },
+    "final_threshold": null,
+    "nested_mean": 0.904017802929778,
+    "nested_std": 0.06304999645212872,
+    "nested_pooled": 0.9044172989246568,
+    "not_significantly_different_from_winner": [
+      "Support Vector Machine + ngưỡng F2",
+      "AdaBoost + ngưỡng F2",
+      "AdaBoost",
+      "Random Forest + ngưỡng F2",
+      "Gradient Boosting + ngưỡng F2",
+      "Bagging (Decision Tree) + ngưỡng F2",
+      "Random Forest",
+      "Gaussian Naive Bayes + ngưỡng F2",
+      "Soft Voting (LR+SVM+RF) + ngưỡng F2",
+      "Soft Voting (LR+SVM+RF)",
+      "Gaussian Naive Bayes",
+      "Gradient Boosting",
+      "K-Nearest Neighbors + ngưỡng F2",
+      "K-Nearest Neighbors"
+    ],
+    "v3_nested_mean": 0.8502953564146954,
+    "v3_p_vs_winner": 0.15790548730060577,
+    "v4_procedure_nested_mean": 0.904017802929778,
+    "v4_family_choices": [
+      "Support Vector Machine",
+      "Support Vector Machine",
+      "Support Vector Machine",
+      "Support Vector Machine",
+      "Support Vector Machine",
+      "Support Vector Machine",
+      "Support Vector Machine",
+      "Support Vector Machine",
+      "Support Vector Machine",
+      "Support Vector Machine"
+    ],
+    "v3_family_choices": [
+      "Support Vector Machine",
+      "Support Vector Machine",
+      "Support Vector Machine",
+      "Support Vector Machine",
+      "Support Vector Machine",
+      "Support Vector Machine",
+      "Random Forest",
+      "Support Vector Machine",
+      "Support Vector Machine",
+      "Support Vector Machine"
+    ],
+    "deritis_ablation": [
+      {
+        "family": "Support Vector Machine",
+        "without_mean": 0.9040178029297777,
+        "with_ratio_mean": 0.889389538983844,
+        "diff": -0.01462826394593375,
+        "t": -0.7684465358310876,
+        "p": 0.4619087654636452,
+        "folds_better": 1,
+        "n_folds": 10
+      },
+      {
+        "family": "AdaBoost",
+        "without_mean": 0.8668767182620798,
+        "with_ratio_mean": 0.8549286828786213,
+        "diff": -0.011948035383458455,
+        "t": -0.4991200242987847,
+        "p": 0.6296669326089007,
+        "folds_better": 4,
+        "n_folds": 10
+      },
+      {
+        "family": "Random Forest",
+        "without_mean": 0.858423335412336,
+        "with_ratio_mean": 0.8849216754363208,
+        "diff": 0.02649834002398488,
+        "t": 0.6101073250228158,
+        "p": 0.5568798324178906,
+        "folds_better": 6,
+        "n_folds": 10
+      }
+    ]
+  },
+  "multi": {
+    "winner": "Random Forest",
+    "winner_family": "Random Forest",
+    "final_params": {
+      "clf__class_weight": "balanced",
+      "clf__max_depth": null,
+      "clf__max_features": "sqrt",
+      "clf__min_samples_leaf": 1,
+      "prep__ratio": false
+    },
+    "final_threshold": null,
+    "nested_mean": 0.6331065447277031,
+    "nested_std": 0.08560372206397854,
+    "nested_pooled": 0.6530866326004099,
+    "not_significantly_different_from_winner": [
+      "Support Vector Machine",
+      "Soft Voting (LR+SVM+RF)",
+      "Gaussian Naive Bayes",
+      "Logistic Regression",
+      "Bagging (Decision Tree)",
+      "Gradient Boosting",
+      "K-Nearest Neighbors",
+      "AdaBoost"
+    ],
+    "v3_nested_mean": 0.611703336365689,
+    "v3_p_vs_winner": 0.7250324538299029,
+    "v4_procedure_nested_mean": 0.6326526248466167,
+    "v4_family_choices": [
+      "Support Vector Machine",
+      "Gradient Boosting",
+      "Support Vector Machine",
+      "Random Forest",
+      "Support Vector Machine",
+      "Support Vector Machine",
+      "Random Forest",
+      "Support Vector Machine",
+      "Gaussian Naive Bayes",
+      "Support Vector Machine"
+    ],
+    "v3_family_choices": [
+      "Logistic Regression",
+      "Random Forest",
+      "Logistic Regression",
+      "Random Forest",
+      "Random Forest",
+      "Logistic Regression",
+      "Random Forest",
+      "Logistic Regression",
+      "Random Forest",
+      "Logistic Regression"
+    ],
+    "deritis_ablation": [
+      {
+        "family": "Random Forest",
+        "without_mean": 0.6331065447277031,
+        "with_ratio_mean": 0.6269631121738657,
+        "diff": -0.006143432553837425,
+        "t": -0.07819148599518419,
+        "p": 0.939386568338663,
+        "folds_better": 5,
+        "n_folds": 10
+      },
+      {
+        "family": "Support Vector Machine",
+        "without_mean": 0.6252585364337101,
+        "with_ratio_mean": 0.606936022902857,
+        "diff": -0.018322513530853124,
+        "t": -0.22619214662242115,
+        "p": 0.8261054245212649,
+        "folds_better": 4,
+        "n_folds": 10
+      },
+      {
+        "family": "Soft Voting (LR+SVM+RF)",
+        "without_mean": 0.623616086432653,
+        "with_ratio_mean": 0.6430337116480055,
+        "diff": 0.019417625215352508,
+        "t": 0.3351712610379213,
+        "p": 0.7451759707645044,
+        "folds_better": 4,
+        "n_folds": 10
+      }
+    ]
+  }
+}

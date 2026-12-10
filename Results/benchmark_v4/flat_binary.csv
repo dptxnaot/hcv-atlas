@@ -1,0 +1,11 @@
+family,n_configs,flat_mean,flat_std,params,boundary,seconds
+Support Vector Machine,212,0.9143980053429889,0.052403124201213784,"{""clf__C"": 0.1, ""clf__class_weight"": ""balanced"", ""clf__gamma"": 0.03, ""clf__kernel"": ""rbf"", ""prep__kind"": ""yj"", ""prep__ratio"": false}",,64.0
+Gaussian Naive Bayes,16,0.8667332782121508,0.07462668064530444,"{""clf__priors"": [0.5, 0.5], ""clf__var_smoothing"": 0.1, ""prep__kind"": ""yj"", ""prep__ratio"": false}",clf__var_smoothing=max(0.1),9.4
+Random Forest,36,0.8642070417383951,0.08185693911097375,"{""clf__class_weight"": ""balanced"", ""clf__max_depth"": 6, ""clf__max_features"": ""sqrt"", ""clf__min_samples_leaf"": 5, ""prep__ratio"": false}",clf__min_samples_leaf=max(5),90.7
+Soft Voting (LR+SVM+RF),2,0.8576372660859025,0.08356100660903373,"{""prep__kind"": ""std"", ""prep__ratio"": false}",,8.1
+Gradient Boosting,32,0.8477432029673486,0.09560041470838987,"{""clf__learning_rate"": 0.1, ""clf__max_depth"": 2, ""clf__n_estimators"": 100, ""clf__subsample"": 0.7, ""prep__ratio"": false, ""ros"": ""RandomOverSampler(random_state=42)""}",,45.7
+AdaBoost,54,0.8432121557774294,0.09973460606462144,"{""clf__estimator__class_weight"": null, ""clf__estimator__max_depth"": 1, ""clf__learning_rate"": 1.0, ""clf__n_estimators"": 400, ""prep__ratio"": false}",clf__estimator__max_depth=min(1); clf__learning_rate=max(1.0); clf__n_estimators=max(400),132.0
+K-Nearest Neighbors,72,0.8306010837518417,0.06400468308678178,"{""clf__n_neighbors"": 21, ""clf__weights"": ""distance"", ""prep__kind"": ""yj"", ""prep__ratio"": false, ""ros"": ""RandomOverSampler(random_state=42)""}",,10.7
+Logistic Regression,36,0.8286103337608711,0.08510416445260216,"{""clf__C"": 0.01, ""clf__class_weight"": ""balanced"", ""prep__kind"": ""yj"", ""prep__ratio"": false}",,8.7
+Bagging (Decision Tree),8,0.8030019629988159,0.10829091324510541,"{""clf__estimator__class_weight"": ""balanced"", ""clf__estimator__min_samples_leaf"": 3, ""clf__max_samples"": 1.0, ""prep__ratio"": false}",,18.1
+Decision Tree,112,0.8005807995458499,0.07690517071546193,"{""clf__class_weight"": ""balanced"", ""clf__criterion"": ""gini"", ""clf__max_depth"": 3, ""clf__min_samples_leaf"": 8, ""prep__ratio"": false}",clf__min_samples_leaf=max(8),19.5

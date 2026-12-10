@@ -1,0 +1,11 @@
+family,n_configs,flat_mean,flat_std,params,boundary,seconds,n_fit_failed
+Support Vector Machine,212,0.6740879282164979,0.09463009792034681,"{""clf__C"": 1, ""clf__class_weight"": ""balanced"", ""clf__gamma"": 0.01, ""clf__kernel"": ""rbf"", ""prep__kind"": ""yj"", ""prep__ratio"": false}",,60.3,0
+Gaussian Naive Bayes,16,0.6324751629310108,0.13430468050657585,"{""clf__priors"": null, ""clf__var_smoothing"": 0.1, ""prep__kind"": ""yj"", ""prep__ratio"": false}",clf__var_smoothing=max(0.1),6.2,0
+Random Forest,36,0.6312498793905434,0.14799014023304546,"{""clf__class_weight"": ""balanced"", ""clf__max_depth"": null, ""clf__max_features"": ""sqrt"", ""clf__min_samples_leaf"": 1, ""prep__ratio"": false}",clf__min_samples_leaf=min(1),91.1,0
+Logistic Regression,36,0.6309227016802601,0.12866896112095208,"{""clf__C"": 1, ""clf__class_weight"": null, ""prep__kind"": ""std"", ""prep__ratio"": false}",,8.7,0
+Gradient Boosting,32,0.6249774640210671,0.12984322413420085,"{""clf__learning_rate"": 0.03, ""clf__max_depth"": 3, ""clf__n_estimators"": 300, ""clf__subsample"": 0.7, ""prep__ratio"": false, ""ros"": ""RandomOverSampler(random_state=42)""}",,590.9,0
+Soft Voting (LR+SVM+RF),2,0.6036816949555842,0.11731845924911036,"{""prep__kind"": ""std"", ""prep__ratio"": false}",,6.2,0
+Bagging (Decision Tree),8,0.6024111921528873,0.13740672837082665,"{""clf__estimator__class_weight"": ""balanced"", ""clf__estimator__min_samples_leaf"": 3, ""clf__max_samples"": 1.0, ""prep__ratio"": false}",,19.7,0
+K-Nearest Neighbors,72,0.5581416316568409,0.11944600828237839,"{""clf__n_neighbors"": 5, ""clf__weights"": ""distance"", ""prep__kind"": ""yj"", ""prep__ratio"": false, ""ros"": ""RandomOverSampler(random_state=42)""}",,9.4,0
+Decision Tree,112,0.5576922483399239,0.13922720714886558,"{""clf__class_weight"": ""balanced"", ""clf__criterion"": ""gini"", ""clf__max_depth"": null, ""clf__min_samples_leaf"": 1, ""prep__ratio"": false}",clf__min_samples_leaf=min(1),17.8,0
+AdaBoost,54,0.5576339444542754,0.11984300412715879,"{""clf__estimator__class_weight"": ""balanced"", ""clf__estimator__max_depth"": 3, ""clf__learning_rate"": 1.0, ""clf__n_estimators"": 150, ""prep__ratio"": false}",clf__estimator__max_depth=max(3); clf__learning_rate=max(1.0),65.0,198

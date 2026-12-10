@@ -1,0 +1,33 @@
+{
+  "purpose": "Phiên bản code chung đã thống nhất của DA06. Không ai sửa riêng; mọi thay đổi do trưởng nhóm thực hiện sau khi cả nhóm đồng ý, rồi chạy check_project.py --full và khóa lại.",
+  "locked_at_utc": "2026-12-10T10:28:46+00:00",
+  "files": {
+    ".streamlit/config.toml": "8f88b960c783cf32c727b15524f12b7c169253e8db9f38a7a3349f0afb545390",
+    "00_Cai_Dat_Moi_Truong.bat": "8913d7e02c2871e200ad22ccd43b49fcd06556358147b7855557d14a699178e0",
+    "0_Kiem_Tra_Va_Nghiem_Thu.bat": "09db59dcd04897eb40e4d7165f11574f7f6d4fc5f2864eb76404d4c757ec1312",
+    "1_Chay_Huan_Luyen_Mo_Hinh.bat": "c22dd537779829efc3a409c678919c327708930943050bfa0e678baac98dbfe1",
+    "2_Kiem_Thu_Nap_Mo_Hinh.bat": "4ad6c7f382d8ac18a66dd02d20507ac2b9776adea661bcecd5572454453a9194",
+    "3_Khoi_Chay_Web_App.bat": "f07d2e5ebb3fc5aa3402305684147b6f650fb8d67b6efce1059a79a7bdabc71c",
+    "App/app.py": "c453f343ea9ce6b6dcc0e5bb16fe6fa2385dceaae30dc2dc815d562f7e17507b",
+    "App/styles.css": "43b87a1d581f99c01ddb7981b1d338c658484cd429c73e8ffb31f8b74eb33db6",
+    "App/workbench.py": "680399e58b3190df8c02ecddae80fba0eed67c1214f6884197e62ad61b24c2d0",
+    "Code/algorithm_walkthrough.py": "e64f53dcfbd4f3b92005d8ef32da4e903e33679c0e2f9910c02986410d0367d1",
+    "Code/analyze_errors.py": "df52e0ae690332e721480414926d493186c923b747dddc94f240534ecc575fea",
+    "Code/baseline_comparison.py": "02a7c13776ff524b8fe7e02835c19aa75c84e3f8271d01aebc2d5c40f1120d8c",
+    "Code/benchmark_deploy_check.py": "0713a3c4c9ad6c3de44f07f3fec594b8c5485dd3f12015da6b4f1ab752a9c568",
+    "Code/benchmark_prep.py": "8a4b6b7287ab036e6943570fed26156f73131f063edef332e02c12175a808012",
+    "Code/benchmark_v3_reference.py": "37376e879956b85373c5fabd51e0a52b6d8435ce6ea7c818841907227fb9a73a",
+    "Code/benchmark_v4.py": "8a5f316598c2e42eaf9df61e525bbe94b7e384d68e9cb1640f07ae182b2b97e4",
+    "Code/build_presentation_figures.py": "b23bc8861170e8d897ac58b49c59c70fb7909ceb57b9c8779114047c79c998ad",
+    "Code/check_project.py": "6eaf7cce702b67b85f0c923957c0603c4734ba18176e217d1c0174fc545ed434",
+    "Code/model_comparison.py": "17ea98b1e50b230d7fc3ca20a82db244a7c4b00fde9621de2025f8bfe56a23f4",
+    "Code/project_core.py": "69e94a94f39d91a020ffe092a6bad3ff3462731cf4316bf739746ca1ddd9eedc",
+    "Code/requirements.txt": "49910123219945428e380d298597d93041ee0b7463ac2df5d22025f5ababb62c",
+    "Code/study_validation.py": "fa34d8a3c55ec13fc6e99b49bde4b4408b7c921e5707cc1fb63d4b302b05e06e",
+    "Code/test_app_workbench.py": "84cd24c9070a37af0758e079b5113609330a09b7ca9118c9805a2c5a875cabd8",
+    "Code/test_load_model.py": "0174d1a186441a69c41279323a495a9aaf039b34d296c368ea2e20eaf2747818",
+    "Code/test_upgrade_contracts.py": "756603fe09740a53ea997f279330b1eadf6f5476a3640c68bf0ad9673c2d2ce7",
+    "Code/train_models.py": "c0e8b9d401099bf00d21ea346bf88b7f149842a66f7b6b8e52b2b85ec04fa438",
+    "Code/01_Do_an_Hoc_May_DA06_Hepatitis_C.ipynb (source cells)": "c0ea166799cb827e0cf2937bab8f5fc47a1aea726fbcd7b3fc7865565d7b5f48"
+  }
+}

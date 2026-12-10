@@ -1,0 +1,3 @@
+param_prep__kind,param_prep__ratio,mean_test_score,std_test_score,rank_test_score
+std,False,0.6036816949555842,0.11731845924911036,1
+yj,False,0.6008837084751333,0.13297156962633497,2

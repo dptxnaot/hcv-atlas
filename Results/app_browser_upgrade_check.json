@@ -1,0 +1,41 @@
+{
+  "app_version": "2.1",
+  "started_at_utc": "2026-11-12T16:29:18.557340+00:00",
+  "run_id": "DA06-v2-1b62c8453b-seed42",
+  "checks": [
+    "Five tabs and initial desktop form render",
+    "Profile B prediction and JSON download match saved models and version",
+    "Template download, upload, batch inference and downloaded CSV match core predictions",
+    "NUL CSV rejected and stale batch download hidden",
+    "Interactive scatter displays pair count and actual correlation",
+    "Numerical SVM explanation renders from verified saved artifacts",
+    "Mobile 390px viewport has no page overflow"
+  ],
+  "errors": [],
+  "screenshots": [
+    "Figures\\app_handoff_form.png",
+    "Figures\\app_upgrade_demo.png",
+    "Figures\\app_upgrade_scatter.png",
+    "Figures\\app_upgrade_learning.png",
+    "Figures\\app_upgrade_mobile.png"
+  ],
+  "scope": "Headless local Microsoft Edge on current machine; synthetic profiles, no clinical or second-machine validation.",
+  "status": "PASS",
+  "source_sha256": {
+    "App/app.py": "6229c98d752cb872dc42f986c46ecc433d8db6d2da2f100151c82ba95ba63850",
+    "App/workbench.py": "17fcfacb717ac1bb38445722525b97792c6d45bcf39a3d672f93f9aa00c31c96",
+    "App/styles.css": "41d3fbc181ee60e749e148f25d40833d8e0dbb39c055f6d3ef9fe467a1b0c869",
+    "Code/project_core.py": "57a2ec0bf73d1adf34ced2df1df80059e6055605f9005cd47fef0d250a3da9aa"
+  },
+  "artifact_sha256": {
+    "best_model_binary.pkl": "a3847fbba25d0971cecaf922084e7e5770b49c55d5a956e5be8dfc4ed4e972c4",
+    "best_model_multiclass.pkl": "1927cfbe08040cf75038a6ec697cd7f91df8366f6f79618bd62e2bb71fe06e0c"
+  },
+  "screenshot_sha256": {
+    "Figures\\app_handoff_form.png": "3fe8b9784fcd7924f84e231665ec0f983feb59faaff62316c871ec0dbb41a533",
+    "Figures\\app_upgrade_demo.png": "ef8a9db534e657e57cd5fb5cd2cd9d90ec5e1e4aa5307553d162a2473f030c96",
+    "Figures\\app_upgrade_scatter.png": "a343a3440cc05b8dc37a44cc0b51cb0d022a7f25b50a7e3661a2754ebb0e5535",
+    "Figures\\app_upgrade_learning.png": "9e03e4a7cc3ca4e45baa5ebdc2d9515da57496a0a2177a832aa390557cdbf6b9",
+    "Figures\\app_upgrade_mobile.png": "10ea7eba6ccfe630920f6a4b3094cbc52dab0b77e42385643c56d20868cc7ed9"
+  }
+}
