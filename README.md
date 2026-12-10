@@ -1,6 +1,7 @@
 # HCV Atlas – Phân loại bệnh viêm gan C từ chỉ số xét nghiệm máu
 
 Đồ án kết thúc học phần **Học máy (DA06)** · Nhóm 03 · Trường Đại học Công Thương TP. Hồ Chí Minh (HUIT) · Lớp 15DHKHDL04 · Tháng 12/2026
+
 Giảng viên hướng dẫn: ThS. Nguyễn Thị Huyền Trang
 
 > Ứng dụng phục vụ học tập. Kết quả là dự đoán nhãn của bộ dữ liệu nghiên cứu, **không dùng để chẩn đoán bệnh**.
