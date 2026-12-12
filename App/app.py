@@ -1,5 +1,6 @@
 """HCV Atlas: Streamlit app that predicts with the saved DA06 pipelines and never refits them."""
 from pathlib import Path
+import base64
 import hashlib
 import html
 import json
@@ -49,11 +50,16 @@ LAB_VN = {'ALB': 'Albumin', 'ALP': 'Phosphatase kiềm', 'ALT': 'Men gan ALT', '
           'BIL': 'Bilirubin', 'CHE': 'Cholinesterase', 'CHOL': 'Cholesterol', 'CREA': 'Creatinine',
           'GGT': 'Gamma-GT', 'PROT': 'Protein toàn phần'}
 # Five dataset labels, ordered from healthy donor to cirrhosis. Colour encodes that order.
+LAB_UNIT = {'ALB': 'g/L', 'ALP': 'U/L', 'ALT': 'U/L', 'AST': 'U/L', 'BIL': 'µmol/L', 'CHE': 'kU/L',
+            'CHOL': 'mmol/L', 'CREA': 'µmol/L', 'GGT': 'U/L', 'PROT': 'g/L'}   # đơn vị theo Bảng 3.1 của báo cáo
 CLASS_VN = ['Người hiến máu khỏe', 'Hiến máu – nghi ngờ', 'Viêm gan (Hepatitis)', 'Xơ hóa gan (Fibrosis)', 'Xơ gan (Cirrhosis)']
 CLASS_SHORT = ['Khỏe', 'Nghi ngờ', 'Viêm gan', 'Xơ hóa', 'Xơ gan']
 CLASS_COLOR = ['#15803D', '#B45309', '#C2410C', '#B91C1C', '#881337']
 CLASS_BG = ['#DCFCE7', '#FEF3C7', '#FFEDD5', '#FEE2E2', '#FFE4E6']
 NORMAL = ('#15803D', '#DCFCE7')
+ORIGINAL_LABEL = {code: label for label, code in CATEGORY_MAP.items()}   # nhãn gốc trong cột Category
+# Hình minh họa nhóm nhãn (TV3 cung cấp, nguồn ghi trong App/assets/liver/NGUON_ANH.txt). Nhóm nghi ngờ dùng hình gan khỏe.
+LIVER_ART = ['healthy.png', 'healthy.png', 'hepatitis.png', 'fibrosis.png', 'cirrhosis.png']
 ATTENTION = ('#C2410C', '#FFEDD5')
 
 
@@ -61,6 +67,14 @@ def vn(value, digits=1, percent=False):
     """Vietnamese number format: decimal comma."""
     text = f'{value * 100:.{digits}f}%' if percent else f'{value:.{digits}f}'
     return text.replace('.', ',')
+
+
+def liver_img(code, cls='liver'):
+    path = APP_DIR / 'assets' / 'liver' / LIVER_ART[code]
+    if not path.exists():
+        return ''
+    data = base64.b64encode(path.read_bytes()).decode('ascii')
+    return f'<img class="{cls}" src="data:image/png;base64,{data}" alt="Hình minh họa nhóm {html.escape(CLASS_VN[code])}">'
 
 
 def lab_number(value):
@@ -126,10 +140,10 @@ def lab_tile(feature, value, reference):
         shown = lab_number(value)
         mark = f'<span class="mark" style="left:{min(max(position, 3), 97):.1f}%"></span>'
     return (f'<div class="lab" style="--c:{color};--bg:{background}">'
-            f'<div class="lab-name"><b>{feature}</b><span>{html.escape(LAB_VN[feature])}</span></div>'
+            f'<div class="lab-name"><b>{feature}</b><span>{html.escape(LAB_VN[feature])} · {LAB_UNIT[feature]}</span></div>'
             f'<div class="lab-value">{shown}</div><span class="lab-tag">{html.escape(tag)}</span>'
             f'<div class="lab-bar"><span class="band"></span>{mark}</div>'
-            f'<div class="lab-foot">Trung vị người khỏe: {lab_number(median)}</div></div>')
+            f'<div class="lab-foot">Trung vị người khỏe: {lab_number(median)} {LAB_UNIT[feature]}</div></div>')
 
 
 def row_keys(frame):
@@ -210,7 +224,7 @@ with st.sidebar:
         st.caption(meta['run_id'])
         st.json({'models': meta['artifact_sha256'], 'dataset': meta['dataset_sha256']}, expanded=False)
 
-st.html('<div class="hero"><div class="hero-eyebrow">HCV Atlas · Đồ án Học máy · DA06 · Nhóm 03</div><h1>Sàng lọc viêm gan C từ 12 chỉ số xét nghiệm máu</h1>'
+st.html('<div class="hero">' + liver_img(0, 'hero-art') + '<div class="hero-eyebrow">HCV Atlas · Đồ án Học máy · DA06 · Nhóm 03</div><h1>Sàng lọc viêm gan C từ 12 chỉ số xét nghiệm máu</h1>'
         '<p>Nhập hồ sơ hoặc tải file CSV. Hai mô hình học máy cho biết hồ sơ giống người hiến máu khỏe '
         'hay cần chú ý, và gần với nhóm bệnh nào nhất.</p>'
         '<div class="chips"><span>615 người trong dữ liệu</span><span>12 đặc trưng</span>'
@@ -235,7 +249,7 @@ with predict_tab:
             with st.form('patient_input', border=False):
                 st.html('<div class="group-label">Thông tin chung</div>')
                 demographics = st.columns(2)
-                age = demographics[0].number_input('Tuổi', min_value=1, max_value=120,
+                age = demographics[0].number_input('Tuổi (năm)', min_value=1, max_value=120,
                                                   value=int(defaults['Age']), key=preset+'_Age')
                 sex = demographics[1].selectbox('Giới tính', ['Nữ', 'Nam'], index=int(defaults['Sex']), key=preset+'_Sex')
                 values = {'Age': age, 'Sex': int(sex == 'Nam')}
@@ -243,7 +257,7 @@ with predict_tab:
                 columns = st.columns(2)
                 for i, feature in enumerate(LABS):
                     values[feature] = columns[i % 2].number_input(
-                        f'{feature} · {LAB_VN[feature]}', min_value=0.0, value=float(defaults[feature]), step=.1,
+                        f'{feature} ({LAB_UNIT[feature]}) · {LAB_VN[feature]}', min_value=0.0, value=float(defaults[feature]), step=.1,
                         key=preset+'_'+feature, disabled=feature in missing)
                 submitted = st.form_submit_button('Dự đoán', type='primary', width='stretch', icon=':material/play_arrow:')
             if submitted:
@@ -281,7 +295,9 @@ with predict_tab:
                 st.html(f'<div class="verdict" style="--c:{CLASS_COLOR[k]};--bg:{CLASS_BG[k]}"><div style="flex:1">'
                         f'<div class="eyebrow">5 nhóm · {html.escape(multi_title)}</div>'
                         f'<div class="verdict-title">{html.escape(CLASS_VN[k])}</div>'
-                        f'<div class="scale">{scale}</div><div class="scale-labels">{labels}</div></div></div>')
+                        f'<div class="verdict-source">Nhãn gốc trong bộ dữ liệu: <b>{html.escape(ORIGINAL_LABEL[k])}</b></div>'
+                        f'<div class="scale">{scale}</div><div class="scale-labels">{labels}</div></div>'
+                        f'<figure class="liver-fig">{liver_img(k)}<figcaption>Hình minh họa nhóm, không phải ảnh gan của người nhập</figcaption></figure></div>')
                 if result['missing_features']:
                     st.info('Đã điền trung vị cho: ' + ', '.join(result['missing_features']), icon=':material/edit_note:')
                 if result['outside_observed_features']:

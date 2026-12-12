@@ -1,0 +1,7 @@
+Hình minh họa gan dùng trong ứng dụng (chỉ để minh họa nhóm nhãn của bộ dữ liệu, không mô tả gan của người dùng).
+Nguồn: bộ hình do TV3 Nguyễn Thanh Quốc Hưng cung cấp ngày 11/12/2026 (bài nộp TV3_HCV).
+- healthy.png: reference.png của TV3 (người hiến máu; dùng chung cho nhóm nghi ngờ).
+- hepatitis.png: hepatitis.png của TV3.
+- cirrhosis.png: fibrosis.png của TV3 (gan sần sùi, vàng nâu: đúng hình ảnh xơ gan nên đổi nhãn).
+- fibrosis.png: pha 50/50 giữa hepatitis.png và cirrhosis.png ở trên, minh họa giai đoạn trung gian.
+Ảnh nhỏ được phóng lên 320 px (LANCZOS) để hiển thị nét trên màn hình mật độ cao.

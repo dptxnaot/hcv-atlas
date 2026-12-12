@@ -242,3 +242,15 @@ h4 { font-size:1.12rem!important; letter-spacing:-.2px; }
 .metric-table td:nth-child(4) { width:34%; }
 .metric-table .f1 { flex:1; min-width:48px; height:7px; border-radius:6px; background:#E6EEEB; overflow:hidden; }
 .metric-table .f1 span { display:block; height:100%; background:var(--c); border-radius:6px; }
+
+/* Hình minh họa gan (ý tưởng của TV3): hero và thẻ kết quả 5 nhóm */
+.hero-art { position:absolute!important; right:34px; top:50%; transform:translateY(-50%); width:190px; height:auto;
+  filter:drop-shadow(0 10px 18px rgba(0,0,0,.28)); pointer-events:none; }
+.hero:has(.hero-art) > :not(.hero-art) { max-width:calc(100% - 230px); }
+.verdict-source { font-size:.84rem; color:#4A625D; margin:-2px 0 4px; }
+.verdict-source b { color:var(--c); }
+.liver-fig { flex:none; width:150px; margin:0; text-align:center; }
+.liver-fig img { width:150px; height:auto; filter:drop-shadow(0 6px 12px rgba(0,0,0,.18)); }
+.liver-fig figcaption { font-size:.68rem; line-height:1.3; color:#6A817C; margin-top:4px; }
+@media (max-width:900px) { .hero-art { display:none; } .hero:has(.hero-art) > :not(.hero-art) { max-width:none; } }
+@media (max-width:700px) { .liver-fig { width:120px; } .liver-fig img { width:120px; } }

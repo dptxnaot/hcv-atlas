@@ -1,6 +1,6 @@
 {
   "purpose": "Phiên bản code chung đã thống nhất của DA06. Không ai sửa riêng; mọi thay đổi do trưởng nhóm thực hiện sau khi cả nhóm đồng ý, rồi chạy check_project.py --full và khóa lại.",
-  "locked_at_utc": "2026-12-10T14:48:28+00:00",
+  "locked_at_utc": "2026-12-12T19:07:07+00:00",
   "files": {
     ".streamlit/config.toml": "8f88b960c783cf32c727b15524f12b7c169253e8db9f38a7a3349f0afb545390",
     "00_Cai_Dat_Moi_Truong.bat": "8913d7e02c2871e200ad22ccd43b49fcd06556358147b7855557d14a699178e0",
@@ -8,8 +8,8 @@
     "1_Chay_Huan_Luyen_Mo_Hinh.bat": "c22dd537779829efc3a409c678919c327708930943050bfa0e678baac98dbfe1",
     "2_Kiem_Thu_Nap_Mo_Hinh.bat": "4ad6c7f382d8ac18a66dd02d20507ac2b9776adea661bcecd5572454453a9194",
     "3_Khoi_Chay_Web_App.bat": "f07d2e5ebb3fc5aa3402305684147b6f650fb8d67b6efce1059a79a7bdabc71c",
-    "App/app.py": "c453f343ea9ce6b6dcc0e5bb16fe6fa2385dceaae30dc2dc815d562f7e17507b",
-    "App/styles.css": "43b87a1d581f99c01ddb7981b1d338c658484cd429c73e8ffb31f8b74eb33db6",
+    "App/app.py": "96bbc169fbce99059c8b70bdc1311bac3175a3b818f3378ac290c6b423f9d2cc",
+    "App/styles.css": "4e38488455302cde95029d44e2f1cc6090ed48c3396cb105ef4238b40cc9f78b",
     "App/workbench.py": "680399e58b3190df8c02ecddae80fba0eed67c1214f6884197e62ad61b24c2d0",
     "Code/algorithm_walkthrough.py": "e64f53dcfbd4f3b92005d8ef32da4e903e33679c0e2f9910c02986410d0367d1",
     "Code/analyze_errors.py": "df52e0ae690332e721480414926d493186c923b747dddc94f240534ecc575fea",
