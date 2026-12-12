@@ -41,7 +41,7 @@ if __name__ == '__main__':
         sys.argv = ['streamlit', 'run', str(APP_DIR / 'app.py'), *sys.argv[1:]]
         raise SystemExit(streamlit_cli.main())
 
-st.set_page_config(page_title='HCV Atlas · Nhóm 03', page_icon=':material/biotech:', layout='wide',
+st.set_page_config(page_title='HCV Atlas · Nhóm 03', page_icon=str(APP_DIR / 'assets' / 'liver' / 'icon.png'), layout='wide',
                    initial_sidebar_state='collapsed')
 st.html('<style>' + (APP_DIR / 'styles.css').read_text(encoding='utf-8') + '</style>')
 
@@ -75,6 +75,19 @@ def liver_img(code, cls='liver'):
         return ''
     data = base64.b64encode(path.read_bytes()).decode('ascii')
     return f'<img class="{cls}" src="data:image/png;base64,{data}" alt="Hình minh họa nhóm {html.escape(CLASS_VN[code])}">'
+
+
+@st.cache_data
+def liver_thumbs():
+    from io import BytesIO
+    from PIL import Image
+    out = {}
+    for code, name in enumerate(LIVER_ART):
+        im = Image.open(APP_DIR / 'assets' / 'liver' / name).convert('RGBA')
+        im.thumbnail((72, 52))
+        buf = BytesIO(); im.save(buf, format='PNG')
+        out[code] = 'data:image/png;base64,' + base64.b64encode(buf.getvalue()).decode('ascii')
+    return out
 
 
 def lab_number(value):
@@ -204,6 +217,56 @@ try:
 except (OSError, ValueError) as exc:
     raw, reference, data_error = None, None, str(exc)
 
+def quick_predict(name):
+    # callback: chạy trước lần vẽ lại, nên được phép đặt giá trị cho ô chọn hồ sơ
+    st.session_state['preset'] = name
+    st.session_state['last_prediction'] = make_snapshot(dict(PRESETS[name]), binary, multi, meta, name)
+
+
+def report_html(result):
+    """Phiếu kết quả in được: một tệp HTML tự chứa (CSS và hình nhúng sẵn)."""
+    k, attention = result['multiclass'], result['binary'] == 1
+    c_bin = ATTENTION[0] if attention else NORMAL[0]
+    rows = ''
+    for f in ['Age', 'Sex'] + LABS:
+        v = result['input'][f]
+        if f == 'Age':
+            name, shown, note = 'Tuổi (năm)', str(int(v)), ''
+        elif f == 'Sex':
+            name, shown, note = 'Giới tính', 'Nam' if v == 1 else 'Nữ', ''
+        else:
+            name = f'{f} · {LAB_VN[f]} ({LAB_UNIT[f]})'
+            shown = 'Thiếu (điền trung vị)' if v is None else lab_number(v)
+            q1, med, q3 = reference.loc[f, [.25, .5, .75]] if reference is not None else (None, None, None)
+            note = '' if v is None or med is None else ('↑ Cao' if v > q3 else '↓ Thấp' if v < q1 else '✓ Phổ biến') + f' · trung vị người khỏe {lab_number(med)}'
+        rows += f'<tr><td>{html.escape(name)}</td><td><b>{html.escape(shown)}</b></td><td>{html.escape(note)}</td></tr>'
+    probs = ''.join(f'<div class="p"><span>{html.escape(CLASS_VN[i])}</span><i><em style="width:{p*100:.1f}%;background:{CLASS_COLOR[i]}"></em></i><b>{vn(p, percent=True)}</b></div>'
+                    for i, p in enumerate(result['multiclass_probability']))
+    warn = '<div class="warn">Hai mô hình không thống nhất: nên xem như hồ sơ cần kiểm tra thêm.</div>' if result['disagreement'] else ''
+    return f'''<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><title>Phiếu kết quả HCV Atlas · {html.escape(result["profile"])}</title>
+<style>body{{font-family:'Segoe UI',Arial,sans-serif;color:#10302C;max-width:820px;margin:28px auto;padding:0 24px}}
+header{{display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #0F766E;padding-bottom:10px}}
+h1{{font-size:22px;margin:0}} small{{color:#55706A}} h2{{font-size:16px;margin:22px 0 8px;color:#0F766E}}
+.grid{{display:grid;grid-template-columns:1fr 1fr;gap:14px}} .card{{border:1px solid #DCE7E3;border-radius:12px;padding:14px 16px}}
+.big{{font-size:24px;font-weight:800}} .card img{{float:right;width:120px}}
+table{{width:100%;border-collapse:collapse;font-size:13px}} td{{padding:6px 8px;border-bottom:1px solid #E9F0EE}}
+.p{{display:grid;grid-template-columns:200px 1fr 60px;gap:10px;align-items:center;font-size:13px;margin:4px 0}}
+.p i{{height:8px;background:#E6EEEB;border-radius:6px;overflow:hidden;display:block}} .p em{{display:block;height:100%}} .p b{{text-align:right}}
+.warn{{background:#FEF9C3;border-radius:10px;padding:10px 12px;margin-top:12px;font-size:13px}}
+footer{{margin-top:24px;font-size:11px;color:#6A817C;border-top:1px solid #DCE7E3;padding-top:8px}}
+@media print{{body{{margin:0}}}}</style></head><body>
+<header><div><h1>Phiếu kết quả · HCV Atlas</h1><small>Đồ án Học máy DA06 · Nhóm 03 · HUIT</small></div><small>{html.escape(result["profile"])}</small></header>
+{warn}<h2>Nhận định của hai mô hình</h2><div class="grid">
+<div class="card"><small>NHỊ PHÂN · {html.escape(binary_title)}</small><div class="big" style="color:{c_bin}">{"Cần chú ý" if attention else "Bình thường"}</div>
+<small>Xác suất cần chú ý {vn(result["probability"][1], percent=True)}</small></div>
+<div class="card">{liver_img(k)}<small>5 NHÓM · {html.escape(multi_title)}</small><div class="big" style="color:{CLASS_COLOR[k]}">{html.escape(CLASS_VN[k])}</div>
+<small>Nhãn gốc: {html.escape(ORIGINAL_LABEL[k])}</small></div></div>
+<h2>Xác suất từng nhóm (Random Forest)</h2>{probs}
+<h2>Hồ sơ đầu vào</h2><table>{rows}</table>
+<footer>Ứng dụng phục vụ học tập, không dùng để chẩn đoán. Hình gan chỉ minh họa nhóm nhãn của bộ dữ liệu. Mã lần chạy mô hình: {html.escape(result["run_id"])}</footer>
+</body></html>'''
+
+
 previous = st.session_state.get('last_prediction', {})
 if previous and (previous.get('run_id') != meta['run_id'] or previous.get('artifact_sha256') != meta['artifact_sha256']):
     st.session_state.pop('last_prediction', None)
@@ -258,6 +321,7 @@ with predict_tab:
                 for i, feature in enumerate(LABS):
                     values[feature] = columns[i % 2].number_input(
                         f'{feature} ({LAB_UNIT[feature]}) · {LAB_VN[feature]}', min_value=0.0, value=float(defaults[feature]), step=.1,
+                        format='%.2f' if feature in ('CHE', 'CHOL') else '%.1f',
                         key=preset+'_'+feature, disabled=feature in missing)
                 submitted = st.form_submit_button('Dự đoán', type='primary', width='stretch', icon=':material/play_arrow:')
             if submitted:
@@ -272,8 +336,13 @@ with predict_tab:
     with right:
         with st.container(border=True, key='result_panel'):
             if not result:
-                st.html('<div class="empty"><div class="empty-icon">✚</div><h3>Chưa có kết quả</h3>'
-                        '<p>Chọn <b>Hồ sơ B</b> ở bên trái rồi bấm <b>Dự đoán</b> để xem hai mô hình nhận định.</p></div>')
+                st.html('<div class="empty">' + liver_img(0, 'empty-liver') + '<h3>Chưa có kết quả</h3>'
+                        '<p>Bấm một hồ sơ mẫu để xem ngay, hoặc nhập ở bên trái rồi bấm <b>Dự đoán</b>.</p></div>')
+                quick = st.columns(3)
+                for col, name in zip(quick, ['Hồ sơ A', 'Hồ sơ B', 'Hồ sơ C']):
+                    col.button(f'Thử {name}', key='quick_' + name[-1], on_click=quick_predict, args=(name,),
+                               width='stretch', icon=':material/bolt:')
+                st.caption('A, B, C là dữ liệu giả lập để thử ứng dụng, không phải bệnh nhân thật.')
             else:
                 section('Kết quả', f'Lần dự đoán gần nhất: {result["profile"]}. Kết quả chỉ đổi khi bấm Dự đoán lại.')
                 if result['disagreement']:
@@ -318,6 +387,9 @@ with predict_tab:
                 cols[1].download_button('Tải kết quả JSON', snapshot_json(result), file_name='hcv_atlas_result.json',
                                         mime='application/json', width='stretch', key='single_download',
                                         on_click='ignore', icon=':material/download:')
+                st.download_button('Tải phiếu kết quả (in được)', report_html(result).encode('utf-8'),
+                                   file_name='phieu_ket_qua_hcv_atlas.html', mime='text/html', width='stretch',
+                                   key='report_download', on_click='ignore', icon=':material/print:', type='primary')
     if result and reference is not None:
         st.markdown('#### So từng chỉ số với người hiến máu khỏe')
         st.caption('Vạch xanh là khoảng 50% giữa của 533 người hiến máu trong dữ liệu; vạch màu là giá trị của hồ sơ. '
@@ -371,6 +443,7 @@ with batch_tab:
                         'STT': output.row_number,
                         'Nhị phân': np.where(output.binary_label == 1, 'Cần chú ý', 'Bình thường'),
                         'Xác suất cần chú ý': [vn(v, 1, True) for v in output.binary_other_probability],
+                        'Minh họa': [liver_thumbs()[int(i)] for i in output.multiclass_label],
                         'Nhóm (5 lớp)': [CLASS_VN[int(i)] for i in output.multiclass_label],
                         'Bất đồng': np.where(output.models_disagree, 'Có', ''),
                         'Ô thiếu': output.missing_lab_count,
@@ -390,7 +463,10 @@ with batch_tab:
                                 'Cần chú ý': ATTENTION[0], 'Bình thường': NORMAL[0]}
                     styled = view.style.map(lambda v: f'color:{color_of[v]};font-weight:700' if v in color_of else '',
                                             subset=[c for c in ['Nhị phân', 'Nhóm (5 lớp)', 'Nhãn trong file'] if c in view])
-                    st.dataframe(styled, hide_index=True)
+                    # màu nền chỉ mang một nghĩa: dòng hai mô hình bất đồng (cần xem kỹ) tô vàng nhạt
+                    styled = styled.apply(lambda row: ['background-color:#FEF9C3' if row['Bất đồng'] == 'Có' else ''] * len(row), axis=1)
+                    st.dataframe(styled, hide_index=True, row_height=48,
+                                 column_config={'Minh họa': st.column_config.ImageColumn('Minh họa', width='small')})
                     st.download_button('Tải CSV kết quả đầy đủ', output.to_csv(index=False).encode('utf-8-sig'),
                                        'hcv_atlas_predictions.csv', 'text/csv', key='batch_download', on_click='ignore',
                                        icon=':material/download:')

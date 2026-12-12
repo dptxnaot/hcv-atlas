@@ -10,7 +10,7 @@
     "Original UCI/Kaggle layout accepted: ID dropped, Sex m/f mapped, Category kept apart and never used as a feature",
     "All missing labs use the fitted pipelines and retain missingness flags",
     "Missing, partial, unexpected or invalid model checksums rejected",
-    "Three main tabs and three model/data sub-tabs render; result and JSON download persist after CV/data exploration changes",
+    "Three main tabs and three model/data sub-tabs render; result and JSON download persist after CV/data exploration changes; one-click samples predict like the form and offer the printable report",
     "Six algorithm explanations and interactive scatter controls render without refitting models",
     "Warm model cache detects changed bytes even when file size and modification time are preserved",
     "Saved result is explicitly separate from unsubmitted inputs; missing lab disabled and sent as null",

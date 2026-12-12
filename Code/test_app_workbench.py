@@ -119,7 +119,17 @@ def main():
         finally:
             if old_directory is None:os.environ.pop('DA06_MODELS_DIR',None)
             else:os.environ['DA06_MODELS_DIR']=old_directory
-    passed('Three main tabs and three model/data sub-tabs render; result and JSON download persist after CV/data exploration changes')
+    # One-click sample buttons in the empty result panel: select the preset and predict through the same pipelines
+    quick=AppTest.from_file(str(RUNTIME/'App/app.py'),default_timeout=45).run();assert not quick.exception
+    quick.button(key='quick_C').click().run();assert not quick.exception
+    q=quick.session_state['last_prediction']
+    assert q['profile']=='Hồ sơ C' and quick.session_state['preset']=='Hồ sơ C'
+    expected=make_snapshot(dict(PRESETS['Hồ sơ C']),*load_artifacts(),'Hồ sơ C')
+    assert q['binary']==expected['binary'] and q['multiclass']==expected['multiclass']
+    assert np.allclose(q['multiclass_probability'],expected['multiclass_probability'])
+    assert any(d.key=='report_download' for d in quick.get('download_button'))
+    passed('Three main tabs and three model/data sub-tabs render; result and JSON download persist after CV/data exploration changes; '
+           'one-click samples predict like the form and offer the printable report')
     for algorithm in ['logistic_regression','gaussian_naive_bayes','knn','decision_tree','svm','random_forest']:
         at.selectbox(key='lesson_algorithm').select(algorithm).run()
         assert not at.exception
