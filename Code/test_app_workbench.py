@@ -92,16 +92,21 @@ def main():
             else:raise AssertionError('Missing/invalid checksum accepted')
     passed('Missing, partial, unexpected or invalid model checksums rejected')
     at=AppTest.from_file(str(RUNTIME/'App/app.py'),default_timeout=45).run();assert not at.exception
-    labels=[tab.label for tab in at.tabs]
-    assert [l.split(': ',1)[-1] for l in labels[:3]]==['Dự đoán một hồ sơ','Xử lý file CSV','Mô hình & dữ liệu'],labels
-    assert labels[3:]==['Hiệu năng','Dữ liệu','Phương pháp'],labels
+    assert list(at.radio(key='nav').options)!=[] and at.session_state['nav']=='home'
+    for page in ['home','predict','batch','compare','model','guide']:   # six sidebar pages render
+        at.radio(key='nav').set_value(page).run();assert not at.exception and not at.error,page
+    at.radio(key='nav').set_value('model').run()
+    assert [tab.label for tab in at.tabs]==['Hiệu năng','Dữ liệu','Phương pháp']
+    at.radio(key='nav').set_value('predict').run()
     at.selectbox(key='preset').select('Hồ sơ B').run()
     at.button[0].click().run();assert not at.exception
     saved=at.session_state['last_prediction']
+    at.radio(key='nav').set_value('model').run()
     at.selectbox(key='cv_task').select('Đa lớp · Macro-F1').run()
     at.selectbox(key='explore_feature').select('Sex').run()
     assert not at.exception and at.session_state['last_prediction']==saved
-    assert len(at.get('download_button'))>=2
+    at.radio(key='nav').set_value('predict').run()
+    assert {'single_download','report_download'} <= {d.key for d in at.get('download_button')}
     # The supported --skip-nested training option must not crash any app tab
     # or cause the guide to claim that nested evaluation was completed.
     with tempfile.TemporaryDirectory() as temporary:
@@ -114,6 +119,8 @@ def main():
         try:
             debug_app=AppTest.from_file(str(RUNTIME/'App/app.py'),default_timeout=45).run()
             assert not debug_app.exception
+            debug_app.radio(key='nav').set_value('model').run()
+            assert not debug_app.exception
             assert any('chưa có nested CV' in message.value for message in debug_app.info)
             assert not any(metric.label=='Nested train CV · Recall' for metric in debug_app.metric)
         finally:
@@ -121,6 +128,7 @@ def main():
             else:os.environ['DA06_MODELS_DIR']=old_directory
     # One-click sample buttons in the empty result panel: select the preset and predict through the same pipelines
     quick=AppTest.from_file(str(RUNTIME/'App/app.py'),default_timeout=45).run();assert not quick.exception
+    quick.radio(key='nav').set_value('predict').run()
     quick.button(key='quick_C').click().run();assert not quick.exception
     q=quick.session_state['last_prediction']
     assert q['profile']=='Hồ sơ C' and quick.session_state['preset']=='Hồ sơ C'
@@ -128,8 +136,9 @@ def main():
     assert q['binary']==expected['binary'] and q['multiclass']==expected['multiclass']
     assert np.allclose(q['multiclass_probability'],expected['multiclass_probability'])
     assert any(d.key=='report_download' for d in quick.get('download_button'))
-    passed('Three main tabs and three model/data sub-tabs render; result and JSON download persist after CV/data exploration changes; '
+    passed('Six sidebar pages and three model/data sub-tabs render; result and JSON download persist after CV/data exploration changes; '
            'one-click samples predict like the form and offer the printable report')
+    at.radio(key='nav').set_value('model').run()
     for algorithm in ['logistic_regression','gaussian_naive_bayes','knn','decision_tree','svm','random_forest']:
         at.selectbox(key='lesson_algorithm').select(algorithm).run()
         assert not at.exception
@@ -155,13 +164,20 @@ def main():
             if old_directory is None:os.environ.pop('DA06_MODELS_DIR',None)
             else:os.environ['DA06_MODELS_DIR']=old_directory
     passed('Warm model cache detects changed bytes even when file size and modification time are preserved')
+    at.radio(key='nav').set_value('predict').run()
     at.selectbox(key='preset').select('Hồ sơ A').run()
     assert at.session_state['last_prediction']['profile']=='Hồ sơ B'
     at.button[0].click().run();assert at.session_state['last_prediction']['profile']=='Hồ sơ A'
-    at.multiselect(key='Hồ sơ A_missing').set_value(['ALT']).run()
-    assert at.number_input(key='Hồ sơ A_ALT').disabled
+    # The page keeps typed values across sidebar pages by re-assigning st.session_state['in_*'], which AppTest's
+    # widget setter does not survive; set the same state keys directly (typing was checked in a real browser).
+    at.session_state['in_a_ALT']=''                          # an empty lab field means "not measured"
     at.button[0].click().run();assert at.session_state['last_prediction']['input']['ALT'] is None
-    passed('Saved result is explicitly separate from unsubmitted inputs; missing lab disabled and sent as null')
+    at.session_state['in_a_ALT']='22,5'                      # decimal comma accepted
+    at.button[0].click().run();assert at.session_state['last_prediction']['input']['ALT']==22.5
+    at.session_state['in_a_ALT']='abc'                       # invalid text is reported and nothing is predicted
+    at.button[0].click().run();assert 'last_prediction' not in at.session_state and at.session_state['form_errors']==[('ALT','ALT phải là số.')]
+    passed('Saved result is explicitly separate from unsubmitted inputs; empty lab sent as null; decimal comma read; invalid text blocks prediction')
+    at.radio(key='nav').set_value('batch').run()
     at.file_uploader(key='batch_upload').set_value(('valid.csv',content,'text/csv')).run()
     assert not at.exception
     at.button(key='batch_predict').click().run()

@@ -95,21 +95,22 @@ def main():
     app_path=RUNTIME/'App/app.py'
     at=AppTest.from_file(str(app_path),default_timeout=30).run()
     assert not at.exception
+    at.radio(key='nav').set_value('predict').run();assert not at.exception
     at.button[0].click().run();assert not at.exception and 'last_prediction' in at.session_state
     for name in PRESETS:
         at.selectbox(key='preset').select(name).run();at.button[0].click().run();assert not at.exception
     passed.append('Streamlit initial render, submit and all preset switches')
-    at.multiselect[0].select('ALT').run();at.button[0].click().run();assert not at.exception
+    at.session_state['in_c_ALT']='';at.button[0].click().run()   # empty field = missing lab (state key, see test_app_workbench)
+    assert not at.exception and at.session_state['last_prediction']['input']['ALT'] is None
     passed.append('Streamlit missing-lab submission')
     # Real model outputs can disagree; this is a functional test, not a new accuracy estimate.
     disagree=(binary['pipeline'].predict(X)!=(multi['pipeline'].predict(X)!=0).astype(int))&X.notna().all(axis=1).to_numpy()
     candidates=np.flatnonzero(disagree);assert len(candidates)>0
     case_index=int(candidates[0]);case=X.iloc[case_index]
     at.selectbox(key='preset').select('Tự nhập').run()
-    at.multiselect(key='Tự nhập_missing').set_value([])
-    at.selectbox(key='Tự nhập_Sex').select('Nam' if int(case.Sex) else 'Nữ')
+    at.session_state['in_custom_Sex']='Nam' if int(case.Sex) else 'Nữ'
     for feature in FEATURES:
-        if feature!='Sex':at.number_input(key='Tự nhập_'+feature).set_value(int(case[feature]) if feature=='Age' else float(case[feature]))
+        if feature!='Sex':at.session_state['in_custom_'+feature]=str(int(case[feature])) if feature=='Age' else repr(float(case[feature]))
     at.button[0].click().run();assert not at.exception
     assert any('không thống nhất' in warning.value for warning in at.warning)
     passed.append('Streamlit real binary/multiclass disagreement warning displayed')

@@ -1,24 +1,25 @@
 [theme]
 base = "light"
-primaryColor = "#0F766E"
-backgroundColor = "#F4F7F6"
-secondaryBackgroundColor = "#E7EFEC"
-textColor = "#10302C"
-borderColor = "#D5E2DE"
-font = "'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+primaryColor = "#007F79"
+backgroundColor = "#EAF6FC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#102542"
+borderColor = "#C9DCE8"
+# Be Vietnam Pro (giấy phép OFL) nạp từ Google Fonts trong trình duyệt; không có mạng thì tự lùi về phông hệ thống.
+font = "Be Vietnam Pro:https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"
 baseFontSize = 16
 baseRadius = "12px"
-buttonRadius = "10px"
+buttonRadius = "12px"
 headingFontWeights = [750, 700, 650]
 metricValueFontWeight = 700
 showWidgetBorder = true
-chartCategoricalColors = ["#15803D", "#B45309", "#C2410C", "#B91C1C", "#881337", "#0F766E", "#64748B"]
+chartCategoricalColors = ["#0B6B3A", "#B45309", "#C2410C", "#B3261E", "#7A1035", "#007F79", "#64748B"]
 
 [theme.sidebar]
-backgroundColor = "#0B3D3A"
-secondaryBackgroundColor = "#14524D"
-textColor = "#E6F2EF"
-borderColor = "#2A6A63"
+backgroundColor = "#0A4A57"
+secondaryBackgroundColor = "#0D5C6A"
+textColor = "#F1FBFC"
+borderColor = "#2E7E8A"
 
 [client]
 toolbarMode = "minimal"

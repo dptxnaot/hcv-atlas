@@ -46,11 +46,14 @@ Hạn chế:
 
 Bản chạy trực tuyến: <https://hcv-atlas-nhom03.streamlit.app> (Streamlit Community Cloud, Python 3.12).
 
-Ứng dụng Streamlit (`App/app.py`) chỉ **nạp hai mô hình đã lưu** để dự đoán, không huấn luyện lại. Khi nạp, ứng dụng kiểm mã băm của từng tệp mô hình và phiên bản thư viện. App có ba tab:
+Ứng dụng Streamlit (`App/app.py`) chỉ **nạp hai mô hình đã lưu** để dự đoán, không huấn luyện lại. Khi nạp, ứng dụng kiểm mã băm của từng tệp mô hình và phiên bản thư viện. App có thanh bên với sáu trang (Trang chủ, Dự đoán, Xử lý file CSV, So sánh mô hình, Mô hình & dữ liệu, Hướng dẫn); các trang chính:
 
-1. **Dự đoán một hồ sơ:** nhập 12 chỉ số hoặc chọn hồ sơ mẫu A, B, C (dữ liệu giả lập). App hiện nhận định nhị phân, nhóm gần nhất trong 5 nhóm và xác suất từng nhóm, rồi so từng chỉ số với người hiến máu khỏe.
+1. **Dự đoán:** nhập 12 chỉ số hoặc bấm thử nhanh hồ sơ mẫu A, B, C (dữ liệu giả lập). App hiện nhận định nhị phân, nhóm gần nhất trong 5 nhóm và xác suất từng nhóm, rồi so từng chỉ số với người hiến máu khỏe.
 2. **Xử lý file CSV:** dự đoán hàng loạt tối đa 1000 hồ sơ và tải kết quả về. App nhận cả tệp gốc của bộ dữ liệu, kèm cảnh báo khi trùng dữ liệu huấn luyện.
-3. **Mô hình & dữ liệu:** độ đo trên tập kiểm tra, so sánh mười thuật toán, khám phá dữ liệu, cách từng thuật toán tính ra kết quả.
+3. **So sánh mô hình:** SVM và Random Forest đặt cạnh nhau, kèm bốn độ đo trên tập kiểm tra.
+4. **Mô hình & dữ liệu:** độ đo trên tập kiểm tra, so sánh mười thuật toán, khám phá dữ liệu, cách từng thuật toán tính ra kết quả.
+
+Khung giao diện nhiều trang dựa trên bài của thành viên Nguyễn Thanh Quốc Hưng.
 
 ## Chạy trên máy
 

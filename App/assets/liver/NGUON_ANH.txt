@@ -6,3 +6,4 @@ Nguồn: bộ hình do TV3 Nguyễn Thanh Quốc Hưng cung cấp ngày 11/12/20
 - fibrosis.png: pha 50/50 giữa hepatitis.png và cirrhosis.png ở trên, minh họa giai đoạn trung gian.
 Ảnh nhỏ được phóng lên 320 px (LANCZOS) để hiển thị nét trên màn hình mật độ cao.
 - icon.png: healthy.png đặt giữa khung vuông 64 px, làm biểu tượng trang (favicon).
+logo.png: thu nhỏ từ healthy.png (cùng nguồn), dùng làm logo thanh bên (13/12).
