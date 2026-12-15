@@ -79,6 +79,11 @@ def section(title, description=''):
         st.caption(description)
 
 
+def preview_table(frame):
+    """Bảng xem trước đầu vào, số ghi dấu phẩy thập phân như mọi chỗ khác của app; ô trống để trắng."""
+    return frame.style.format(lambda v: '' if pd.isna(v) else lab_number(v))
+
+
 def page_header(title, description):
     st.html(f'<header class="page-head"><h1>{html.escape(title)}</h1><p>{html.escape(description)}</p></header>')
 
@@ -134,7 +139,7 @@ def lab_tile(feature, value, reference):
             f'<div class="lab-name"><b>{feature}</b> · {html.escape(LAB_VN[feature])}</div>'
             f'<div class="lab-value">{shown} <small>{unit}</small></div><span class="lab-tag">{html.escape(tag)}</span>'
             f'<div class="lab-bar"><span class="band"></span>{mark}</div>'
-            f'<div class="lab-foot">Trung vị người hiến máu khỏe: {lab_number(median)} {unit}</div></div>')
+            f'<div class="lab-foot">Trung vị: {lab_number(median)} {unit}</div></div>')
 
 
 @st.cache_data
@@ -385,17 +390,12 @@ def input_field(feature, key, default_text, label, help_text, checked, ranges_):
     return text
 
 
-def lower_first(text):
-    """Viết thường chữ đầu để đặt giữa câu, giữ nguyên tên tiếng Anh trong ngoặc."""
-    return text[:1].lower() + text[1:]
-
-
 def render_result(result):
     seq = st.session_state.get('prediction_seq', 0)
     binary_probs = map_probabilities(binary['pipeline'].classes_, result['probability']) if result.get('probability') else None
     multi_probs = (map_probabilities(multi['pipeline'].classes_, result['multiclass_probability'])
                    if result.get('multiclass_probability') else None)
-    section('Kết quả', f'Lần dự đoán gần nhất: {result["profile"]}. Kết quả chỉ đổi khi bấm Dự đoán lại.')
+    section('Kết quả')
     b_info, m_info = BINARY[result['binary']], CLASSES[result['multiclass']]
     p1 = dict(binary_probs).get(1) if binary_probs else None
     agree = ('<span class="sum-tag warn">Hai mô hình bất đồng</span>' if result['disagreement']
@@ -404,10 +404,6 @@ def render_result(result):
             f'<span class="sum-item" style="--c:{b_info["color"]}"><small>SVM</small>{html.escape(b_info["title"])}'
             f'{" · " + vn(p1, 1, True) if p1 is not None else ""}</span>'
             f'<span class="sum-item" style="--c:{m_info["color"]}"><small>Random Forest</small>{html.escape(m_info["short"])}</span>{agree}</div>')
-    if result['disagreement']:
-        st.warning(f'Hai mô hình không thống nhất: {binary_title} xếp vào {BINARY[result["binary"]]["title"].lower()}, '
-                   f'còn {multi_title} xếp vào {lower_first(CLASSES[result["multiclass"]]["title"])}. '
-                   'Nên xem đây là hồ sơ cần kiểm tra thêm.', icon=':material/compare_arrows:')
     if result['missing_features']:
         st.info('Chưa nhập: ' + ', '.join(result['missing_features']) + '. Mô hình đã điền trung vị học từ tập train.',
                 icon=':material/edit_note:')
@@ -507,8 +503,8 @@ def render_predict():
                 render_result(result)
     if result and not errors and reference is not None:
         st.markdown('#### So từng chỉ số với người hiến máu khỏe')
-        st.caption('Vạch xanh là khoảng 50% giữa của 533 người hiến máu (Blood Donor) trong dữ liệu; vạch màu là giá trị '
-                   'của hồ sơ. Đây là mô tả dữ liệu, không phải ngưỡng chẩn đoán.')
+        st.caption('Vạch xanh: khoảng 50% giữa của 533 người hiến máu khỏe. Vạch màu: giá trị của hồ sơ. '
+                   'Không phải ngưỡng chẩn đoán.')
         st.html('<div class="labs">' + ''.join(lab_tile(f, result['input'][f], reference) for f in LABS) + '</div>')
 
 
@@ -621,7 +617,7 @@ def render_batch():
     with b:
         if upload is None:
             st.info('Tải file CSV mẫu, sửa số liệu rồi kéo file vào ô bên trái.', icon=':material/info:')
-            st.dataframe(pd.DataFrame(list(PRESETS.values()), columns=FEATURES), hide_index=True)
+            st.dataframe(preview_table(pd.DataFrame(list(PRESETS.values()), columns=FEATURES)), hide_index=True)
         else:
             data = upload.getvalue()
             token = source_fingerprint(data)
@@ -631,7 +627,8 @@ def render_batch():
                     st.info('Đã nhận file dạng gốc: bỏ cột ID, đổi giới tính m/f thành 1/0, tách cột Category ra để '
                             'đối chiếu. Category không được đưa vào mô hình.', icon=':material/rule:')
                 st.caption(f'{len(frame)} hồ sơ hợp lệ · {int(frame.isna().sum().sum())} ô xét nghiệm thiếu')
-                st.dataframe(frame.head(10), hide_index=True)
+                with st.expander('Xem trước dữ liệu (10 dòng đầu)', icon=':material/table_view:'):
+                    st.dataframe(preview_table(frame.head(10)), hide_index=True)
                 if st.button('Phân tích file', type='primary', key='batch_predict', icon=':material/play_arrow:'):
                     with st.spinner('Đang chạy hai mô hình…'):
                         output = prediction_table(frame, binary, multi, meta)
@@ -664,9 +661,8 @@ def render_batch():
                         n = len(output)
                         if reference is not None:
                             seen = sum(key in training_rows(meta['dataset_sha256'], csv_hash) for key in row_keys(frame))
-                            st.warning(f'{seen}/{n} hồ sơ trong file trùng với dữ liệu đã dùng để huấn luyện, nên tỉ lệ '
-                                       'trùng nhãn dưới đây cao giả tạo và không phải đánh giá mô hình. Kết quả đánh giá '
-                                       'thật nằm ở trang Mô hình & dữ liệu.', icon=':material/warning:')
+                            st.warning(f'{seen}/{n} hồ sơ trùng với dữ liệu đã dùng để huấn luyện: tỉ lệ trùng nhãn '
+                                       'dưới đây không phải đánh giá mô hình.', icon=':material/warning:')
                         st.caption(f'Dự đoán trùng nhãn trong file: nhị phân {int((output.binary_label == (truth != 0)).sum())}/{n}, '
                                    f'5 nhóm {int((output.multiclass_label == truth).sum())}/{n}.')
                     color_of = {**{name: CLASSES[i]['color'] for i, name in enumerate(CLASS_TITLES)},
@@ -680,8 +676,7 @@ def render_batch():
                     st.download_button('Tải CSV kết quả đầy đủ', output.to_csv(index=False).encode('utf-8-sig'),
                                        'hcv_atlas_predictions.csv', 'text/csv', key='batch_download', on_click='ignore',
                                        icon=':material/download:')
-                    st.caption('File tải về giữ nguyên đầu vào và thêm nhãn, xác suất từng lớp (multiclass_probability_0…4 '
-                               'theo thứ tự: hiến máu, nghi ngờ, viêm gan, xơ hóa, xơ gan), cờ thiếu và run_id.')
+                    st.caption('File tải về gồm đầu vào, nhãn, xác suất từng nhóm, cờ ô thiếu và mã mô hình.')
             except (ValueError, TypeError) as exc:
                 st.error(str(exc))
 

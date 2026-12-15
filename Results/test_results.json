@@ -15,7 +15,7 @@
     "Train/test disjoint, all indices accounted for, serialized model metrics match metadata",
     "Streamlit initial render, submit and all preset switches",
     "Streamlit missing-lab submission",
-    "Streamlit real binary/multiclass disagreement warning displayed",
+    "Streamlit real binary/multiclass disagreement tag displayed",
     "Streamlit missing-model error stops inference without crash"
   ],
   "demo_profiles": [

@@ -56,8 +56,8 @@ if [c['source'] for c in CLASSES] != list(CATEGORY_MAP) or [CATEGORY_MAP[c['sour
     raise ValueError('Tên lớp trong giao diện không khớp CATEGORY_MAP của project_core; cần cập nhật ui_kit.CLASSES.')
 
 BINARY = {
-    0: {'title': 'Bình thường', 'detail': 'Lớp 0 · giống nhóm người hiến máu khỏe (0=Blood Donor)', 'color': '#15803D', 'bg': '#DCFCE7'},
-    1: {'title': 'Cần chú ý', 'detail': 'Lớp 1 · gồm bốn nhãn gốc còn lại (0s, 1, 2, 3)', 'color': '#C2410C', 'bg': '#FFEDD5'},
+    0: {'title': 'Bình thường', 'detail': 'Lớp 0 · nhãn gốc 0=Blood Donor', 'color': '#15803D', 'bg': '#DCFCE7'},
+    1: {'title': 'Cần chú ý', 'detail': 'Lớp 1 · nhãn gốc 0s, 1, 2, 3', 'color': '#C2410C', 'bg': '#FFEDD5'},
 }
 
 
@@ -168,8 +168,8 @@ def svm_notice(label, attention_probability, threshold=None):
     if attention_probability is None or threshold is None:
         return None
     if label == 1 and attention_probability < 0.5:
-        return (f'Nhãn "Cần chú ý" khi xác suất ≥ {vn(threshold, 1, True)} (ngưỡng tối ưu F2 trên tập train, để ít bỏ sót '
-                'người bệnh), nên xác suất dưới 50% vẫn có thể là "Cần chú ý".')
+        return (f'Ngưỡng "Cần chú ý" là {vn(threshold, 1, True)} (chọn theo F2 để ít bỏ sót người bệnh), '
+                'nên dưới 50% vẫn có thể là "Cần chú ý".')
     return None
 
 
@@ -193,30 +193,16 @@ def liver_img(size=150, code=None):
     return f'<img class="liver" src="data:image/png;base64,{data}" alt="{alt}" width="{size}">'
 
 
-def triangle_icon():
-    return '<span class="tri" aria-hidden="true"><b>!</b></span>'
-
-
-def check_icon():
-    return '<span class="okmark" aria-hidden="true">✓</span>'
-
-
 def hero_result_html(code, seq, model_name='Random Forest', secondary=False):
     """Thẻ kết quả 5 nhóm của Random Forest. secondary=True khi bất đồng với SVM: thẻ nhạt và nhỏ hơn thẻ SVM (mô hình chính)."""
     info = CLASSES[code]
-    flagged = code != 0
-    badge = (f'<div class="flag">{triangle_icon()}<span>Khác nhóm người hiến máu khỏe</span></div>' if flagged
-             else f'<div class="flag ok">{check_icon()}<span>Giống nhóm người hiến máu khỏe</span></div>')
-    note = (f'Đây là lớp dự đoán của mô hình {html.escape(model_name)} từ 12 chỉ số đã nhập, không phải chẩn đoán '
-            'và không suy ra tình trạng của người nhập.')
-    eyebrow = f'{html.escape(model_name)} · 5 lớp' + (' · mô hình phụ, bất đồng với SVM' if secondary else '')
+    eyebrow = f'{html.escape(model_name)} · 5 lớp · mô hình phụ'
     return (f'<section class="result-card tone-{info["tone"]}{" secondary" if secondary else ""}" data-seq="{seq}" aria-label="Kết quả {html.escape(model_name)}">'
             f'<div class="rc-body"><div class="eyebrow">{eyebrow}</div>'
-            f'{badge}<div class="rc-title">{html.escape(info["title"])}</div>'
+            f'<div class="rc-title">{html.escape(info["title"])}</div>'
             f'<div class="rc-source">Nhãn gốc: {html.escape(info["source"])}</div>'
-            f'<p class="rc-note">{html.escape(note)}</p></div>'
-            f'<div class="rc-art">{liver_img(code=code)}<small>{LIVER_ART[code][1]}</small></div>'
-            f'<div class="rc-foot">{DISCLAIMER_SHORT}</div></section>')
+            '</div>'
+            f'<div class="rc-art">{liver_img(code=code)}<small>Hình minh họa</small></div></section>')
 
 
 def prob_row(label, probability, color, win=False, detail=''):
@@ -243,11 +229,10 @@ def svm_card_html(label, probabilities, seq, model_name='SVM', threshold=None):
     text = svm_notice(label, p1, threshold)
     notice = (f'<div class="notice info"><span class="ico" aria-hidden="true">i</span><div>{html.escape(text)}</div></div>'
               if text else '')
-    sub = 'Hồ sơ khác nhóm người hiến máu khỏe.' if label == 1 else 'Hồ sơ giống nhóm người hiến máu khỏe.'
     return (f'<section class="model-card svm-card" style="--c:{info["color"]};--bg:{info["bg"]}" data-seq="{seq}" aria-label="Kết quả {html.escape(model_name)}">'
             f'<div class="svm-row"><div><div class="eyebrow">{html.escape(model_name)} · Nhị phân · mô hình chính</div>'
             f'<div class="mc-label" style="--c:{info["color"]};--bg:{info["bg"]}">{html.escape(info["title"])}</div>'
-            f'<div class="rc-source">{sub} {html.escape(info["detail"])}</div></div>{ring}</div>{notice}</section>')
+            f'<div class="rc-source">{html.escape(info["detail"])}</div></div>{ring}</div>{notice}</section>')
 
 
 def rf_card_html(label, probabilities, seq, model_name='Random Forest'):
@@ -255,12 +240,11 @@ def rf_card_html(label, probabilities, seq, model_name='Random Forest'):
     if not probabilities:
         body = '<p class="rc-note">Chưa có dữ liệu xác suất cho mô hình này.</p>'
     else:
-        body = ''.join(prob_row(CLASSES[code]['title'], p, CLASSES[code]['color'], win=code == label,
-                                detail=CLASSES[code]['source'])
+        body = ''.join(prob_row(CLASSES[code]['title'], p, CLASSES[code]['color'], win=code == label)
                        for code, p in probabilities)
     return (f'<section class="model-card" data-seq="{seq}" aria-label="Xác suất {html.escape(model_name)}">'
             f'<div class="eyebrow">{html.escape(model_name)} · Xác suất năm lớp</div>{body}'
-            '<p class="rc-note">Xác suất là ước lượng của mô hình trên dữ liệu học tập, không phải nguy cơ bệnh thật.</p>'
+            '<p class="rc-note">Ước lượng của mô hình, không phải nguy cơ bệnh thật.</p>'
             '</section>')
 
 

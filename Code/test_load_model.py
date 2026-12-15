@@ -112,8 +112,10 @@ def main():
     for feature in FEATURES:
         if feature!='Sex':at.session_state['in_custom_'+feature]=str(int(case[feature])) if feature=='Age' else repr(float(case[feature]))
     at.button[0].click().run();assert not at.exception
-    assert any('không thống nhất' in warning.value for warning in at.warning)
-    passed.append('Streamlit real binary/multiclass disagreement warning displayed')
+    # 15/12: bỏ hộp cảnh báo vàng; bất đồng hiện bằng nhãn trên dải tóm tắt kết quả
+    assert at.session_state['last_prediction']['disagreement'] and not any('không thống nhất' in w.value for w in at.warning)
+    assert any('class="summary"' in e.proto.body and 'Hai mô hình bất đồng' in e.proto.body for e in at.get('html'))
+    passed.append('Streamlit real binary/multiclass disagreement tag displayed')
     old_env=os.environ.get('DA06_MODELS_DIR');os.environ['DA06_MODELS_DIR']=str(RUNTIME/'Models/nonexistent_test_directory')
     try:
         bad=AppTest.from_file(str(app_path),default_timeout=30).run();assert not bad.exception and len(bad.error)>0

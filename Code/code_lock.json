@@ -1,6 +1,6 @@
 {
   "purpose": "Phiên bản code chung đã thống nhất của DA06. Không ai sửa riêng; mọi thay đổi do trưởng nhóm thực hiện sau khi cả nhóm đồng ý, rồi chạy check_project.py --full và khóa lại.",
-  "locked_at_utc": "2026-12-15T02:40:41+00:00",
+  "locked_at_utc": "2026-12-15T06:45:29+00:00",
   "files": {
     ".streamlit/config.toml": "3580db1a663a084616b94bdd97097b092ac91106ef858f81520c745d264abbf4",
     "00_Cai_Dat_Moi_Truong.bat": "8913d7e02c2871e200ad22ccd43b49fcd06556358147b7855557d14a699178e0",
@@ -8,9 +8,9 @@
     "1_Chay_Huan_Luyen_Mo_Hinh.bat": "c22dd537779829efc3a409c678919c327708930943050bfa0e678baac98dbfe1",
     "2_Kiem_Thu_Nap_Mo_Hinh.bat": "4ad6c7f382d8ac18a66dd02d20507ac2b9776adea661bcecd5572454453a9194",
     "3_Khoi_Chay_Web_App.bat": "f07d2e5ebb3fc5aa3402305684147b6f650fb8d67b6efce1059a79a7bdabc71c",
-    "App/app.py": "5426e0418308681b46884e7019553dfd96338c28ec424763721460a79f6f1795",
+    "App/app.py": "3b140964cd65197e754d4165221e9d0235a69e0924a777f5ac6035001dee27ee",
     "App/styles.css": "497a23afa45a8d9bf6688cabd8f9cb3e3bced857e2074e9a4f703264950ae439",
-    "App/ui_kit.py": "419dbe1409d65686678711184dd3684bfd93402d61b3e3f932bc2be7ee2e637b",
+    "App/ui_kit.py": "95b954fc3f41ece526f3711d966eed4dde55095011e85c31f6e504350884e3ce",
     "App/workbench.py": "680399e58b3190df8c02ecddae80fba0eed67c1214f6884197e62ad61b24c2d0",
     "Code/algorithm_walkthrough.py": "e64f53dcfbd4f3b92005d8ef32da4e903e33679c0e2f9910c02986410d0367d1",
     "Code/analyze_errors.py": "df52e0ae690332e721480414926d493186c923b747dddc94f240534ecc575fea",
@@ -26,7 +26,7 @@
     "Code/requirements.txt": "49910123219945428e380d298597d93041ee0b7463ac2df5d22025f5ababb62c",
     "Code/study_validation.py": "fa34d8a3c55ec13fc6e99b49bde4b4408b7c921e5707cc1fb63d4b302b05e06e",
     "Code/test_app_workbench.py": "f68b8e20d89ac0458707d1bfc10a155ad3bfac755b96cfb09e94f5bbe1bfb8fb",
-    "Code/test_load_model.py": "b173239417a097c9a5986538dfb0b741345aa9048c28047affb10bf067f068d8",
+    "Code/test_load_model.py": "923dd8c22a90b4221906a294218bba0449f285e64f9987b32936bc14dd0d2683",
     "Code/test_upgrade_contracts.py": "756603fe09740a53ea997f279330b1eadf6f5476a3640c68bf0ad9673c2d2ce7",
     "Code/train_models.py": "c0e8b9d401099bf00d21ea346bf88b7f149842a66f7b6b8e52b2b85ec04fa438",
     "Code/01_Do_an_Hoc_May_DA06_Hepatitis_C.ipynb (source cells)": "c0ea166799cb827e0cf2937bab8f5fc47a1aea726fbcd7b3fc7865565d7b5f48"

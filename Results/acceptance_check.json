@@ -1,5 +1,5 @@
 {
-  "started_at_utc": "2026-12-15T02:41:17.308747+00:00",
+  "started_at_utc": "2026-12-15T06:45:29.538628+00:00",
   "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
   "python_executable": "C:\\Users\\Public\\DA06_venv\\Scripts\\python.exe",
   "technical_folder": "D:\\HUIT\\Năm 3 Kỳ 1\\ML _ Học Máy\\Đồ án CK\\1_Do_an_chinh\\Ky_thuat",
@@ -67,7 +67,7 @@
         }
       },
       "status": "PASS",
-      "elapsed_seconds": 0.02642090000153985
+      "elapsed_seconds": 0.028358600015053526
     },
     {
       "name": "All Python sources parse",
@@ -94,7 +94,7 @@
         "App/workbench.py"
       ],
       "status": "PASS",
-      "elapsed_seconds": 0.06870360000175424
+      "elapsed_seconds": 0.061853199993493035
     },
     {
       "name": "Code matches the locked team version (code_lock.json)",
@@ -103,7 +103,7 @@
         "locked_files": 28
       },
       "status": "PASS",
-      "elapsed_seconds": 0.026855199990677647
+      "elapsed_seconds": 0.025804200005950406
     },
     {
       "name": "Dataset, models, declared splits and prediction tables",
@@ -132,7 +132,7 @@
         "saved_prediction_tables": "verified against the loaded models"
       },
       "status": "PASS",
-      "elapsed_seconds": 2.2125261000037426
+      "elapsed_seconds": 2.17166960000759
     },
     {
       "name": "test_upgrade_contracts.py",
@@ -140,23 +140,23 @@
       "details": {
         "returncode": 0,
         "stdout": "",
-        "stderr": "test_binary_label_equals_calibrated_probability_at_threshold (__main__.UpgradeContracts.test_binary_label_equals_calibrated_probability_at_threshold) ... ok\ntest_boolean_is_not_a_measurement_or_sex_code (__main__.UpgradeContracts.test_boolean_is_not_a_measurement_or_sex_code) ... ok\ntest_complex_values_are_not_silently_truncated (__main__.UpgradeContracts.test_complex_values_are_not_silently_truncated) ... ok\ntest_corrected_ttest_hand_example (__main__.UpgradeContracts.test_corrected_ttest_hand_example) ... ok\ntest_dataset_checksum_mismatch_stops_analysis (__main__.UpgradeContracts.test_dataset_checksum_mismatch_stops_analysis) ... ok\ntest_duplicate_and_fractional_split_indices_rejected (__main__.UpgradeContracts.test_duplicate_and_fractional_split_indices_rejected) ... ok\ntest_fractional_prediction_indices_cannot_be_truncated (__main__.UpgradeContracts.test_fractional_prediction_indices_cannot_be_truncated) ... ok\ntest_huge_finite_value_rejected_before_inference (__main__.UpgradeContracts.test_huge_finite_value_rejected_before_inference) ... ok\ntest_large_outside_observed_value_is_still_allowed (__main__.UpgradeContracts.test_large_outside_observed_value_is_still_allowed) ... ok\ntest_model_comparison_matches_saved_selection (__main__.UpgradeContracts.test_model_comparison_matches_saved_selection) ... ok\ntest_nul_in_csv_is_rejected_without_truncating_cell (__main__.UpgradeContracts.test_nul_in_csv_is_rejected_without_truncating_cell) ... ok\ntest_nullable_lab_values_remain_missing (__main__.UpgradeContracts.test_nullable_lab_values_remain_missing) ... ok\ntest_prediction_rows_cannot_be_substituted_or_duplicated (__main__.UpgradeContracts.test_prediction_rows_cannot_be_substituted_or_duplicated) ... ok\ntest_probability_nan_is_rejected (__main__.UpgradeContracts.test_probability_nan_is_rejected) ... ok\ntest_publish_removes_obsolete_v3_outputs_only (__main__.UpgradeContracts.test_publish_removes_obsolete_v3_outputs_only) ... ok\ntest_saved_probabilities_are_verified (__main__.UpgradeContracts.test_saved_probabilities_are_verified) ... ok\ntest_split_must_match_declared_seed (__main__.UpgradeContracts.test_split_must_match_declared_seed) ... ok\ntest_threshold_tampering_is_rejected (__main__.UpgradeContracts.test_threshold_tampering_is_rejected) ... ok\ntest_training_failure_does_not_publish_partial_outputs (__main__.UpgradeContracts.test_training_failure_does_not_publish_partial_outputs) ... ok\n\n----------------------------------------------------------------------\nRan 19 tests in 1.486s\n\nOK\n",
+        "stderr": "test_binary_label_equals_calibrated_probability_at_threshold (__main__.UpgradeContracts.test_binary_label_equals_calibrated_probability_at_threshold) ... ok\ntest_boolean_is_not_a_measurement_or_sex_code (__main__.UpgradeContracts.test_boolean_is_not_a_measurement_or_sex_code) ... ok\ntest_complex_values_are_not_silently_truncated (__main__.UpgradeContracts.test_complex_values_are_not_silently_truncated) ... ok\ntest_corrected_ttest_hand_example (__main__.UpgradeContracts.test_corrected_ttest_hand_example) ... ok\ntest_dataset_checksum_mismatch_stops_analysis (__main__.UpgradeContracts.test_dataset_checksum_mismatch_stops_analysis) ... ok\ntest_duplicate_and_fractional_split_indices_rejected (__main__.UpgradeContracts.test_duplicate_and_fractional_split_indices_rejected) ... ok\ntest_fractional_prediction_indices_cannot_be_truncated (__main__.UpgradeContracts.test_fractional_prediction_indices_cannot_be_truncated) ... ok\ntest_huge_finite_value_rejected_before_inference (__main__.UpgradeContracts.test_huge_finite_value_rejected_before_inference) ... ok\ntest_large_outside_observed_value_is_still_allowed (__main__.UpgradeContracts.test_large_outside_observed_value_is_still_allowed) ... ok\ntest_model_comparison_matches_saved_selection (__main__.UpgradeContracts.test_model_comparison_matches_saved_selection) ... ok\ntest_nul_in_csv_is_rejected_without_truncating_cell (__main__.UpgradeContracts.test_nul_in_csv_is_rejected_without_truncating_cell) ... ok\ntest_nullable_lab_values_remain_missing (__main__.UpgradeContracts.test_nullable_lab_values_remain_missing) ... ok\ntest_prediction_rows_cannot_be_substituted_or_duplicated (__main__.UpgradeContracts.test_prediction_rows_cannot_be_substituted_or_duplicated) ... ok\ntest_probability_nan_is_rejected (__main__.UpgradeContracts.test_probability_nan_is_rejected) ... ok\ntest_publish_removes_obsolete_v3_outputs_only (__main__.UpgradeContracts.test_publish_removes_obsolete_v3_outputs_only) ... ok\ntest_saved_probabilities_are_verified (__main__.UpgradeContracts.test_saved_probabilities_are_verified) ... ok\ntest_split_must_match_declared_seed (__main__.UpgradeContracts.test_split_must_match_declared_seed) ... ok\ntest_threshold_tampering_is_rejected (__main__.UpgradeContracts.test_threshold_tampering_is_rejected) ... ok\ntest_training_failure_does_not_publish_partial_outputs (__main__.UpgradeContracts.test_training_failure_does_not_publish_partial_outputs) ... ok\n\n----------------------------------------------------------------------\nRan 19 tests in 1.485s\n\nOK\n",
         "test_count": 19
       },
       "status": "PASS",
-      "elapsed_seconds": 3.9102446000033524
+      "elapsed_seconds": 3.7728370999975596
     },
     {
       "name": "test_load_model.py",
       "owner": "Chủ sở hữu module",
       "details": {
         "returncode": 0,
-        "stdout": "PASS Presets, finite probabilities, sum=1, shuffled column order and missing lab values\nPASS Missing/extra columns, invalid Sex, negative/infinite labs, missing Age rejected\nPASS Missing artifact directory rejected\nPASS Modified model rejected by checksum before deserialization\nPASS Python/scikit-learn minor mismatch blocked before deserialization; patch or other-library mismatch warned\nPASS Historical comparison preserved after repeated training metadata updates\nPASS Train/test disjoint, all indices accounted for, serialized model metrics match metadata\nPASS Streamlit initial render, submit and all preset switches\nPASS Streamlit missing-lab submission\nPASS Streamlit real binary/multiclass disagreement warning displayed\nPASS Streamlit missing-model error stops inference without crash\nAll checks passed; saved Results/test_results.json\n",
-        "stderr": "2026-12-15 09:41:28.037 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 09:41:30.052 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 09:41:30.282 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 09:41:30.283 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 09:41:30.283 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 09:41:30.283 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 09:41:30.283 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 09:41:30.283 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 09:41:30.283 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 09:41:30.283 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 09:41:30.283 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 09:41:30.283 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 09:41:30.283 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 09:41:30.283 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 09:41:30.423 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n",
+        "stdout": "PASS Presets, finite probabilities, sum=1, shuffled column order and missing lab values\nPASS Missing/extra columns, invalid Sex, negative/infinite labs, missing Age rejected\nPASS Missing artifact directory rejected\nPASS Modified model rejected by checksum before deserialization\nPASS Python/scikit-learn minor mismatch blocked before deserialization; patch or other-library mismatch warned\nPASS Historical comparison preserved after repeated training metadata updates\nPASS Train/test disjoint, all indices accounted for, serialized model metrics match metadata\nPASS Streamlit initial render, submit and all preset switches\nPASS Streamlit missing-lab submission\nPASS Streamlit real binary/multiclass disagreement tag displayed\nPASS Streamlit missing-model error stops inference without crash\nAll checks passed; saved Results/test_results.json\n",
+        "stderr": "2026-12-15 13:45:39.746 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 13:45:41.678 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 13:45:41.947 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 13:45:41.947 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 13:45:41.947 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 13:45:41.947 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 13:45:41.947 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 13:45:41.947 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 13:45:41.947 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 13:45:41.947 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 13:45:41.947 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 13:45:41.947 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 13:45:41.947 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 13:45:41.947 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 13:45:42.068 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n",
         "test_count": 11
       },
       "status": "PASS",
-      "elapsed_seconds": 7.231362000005902
+      "elapsed_seconds": 6.977727099991171
     },
     {
       "name": "test_app_workbench.py",
@@ -164,11 +164,11 @@
       "details": {
         "returncode": 0,
         "stdout": "PASS Standalone CSV helper imports; UTF-8 BOM and reordered columns preserve feature values\nPASS Batch labels and every probability match single-record inference\nPASS Strict JSON preserves missing values, source inputs, out-of-range flags and model provenance\nPASS Malformed, duplicate, wrong-type, invalid, oversized and 1001-row CSV rejected; 1000 rows accepted\nPASS Original UCI/Kaggle layout accepted: ID dropped, Sex m/f mapped, Category kept apart and never used as a feature\nPASS All missing labs use the fitted pipelines and retain missingness flags\nPASS Missing, partial, unexpected or invalid model checksums rejected\nPASS Six sidebar pages and three model/data sub-tabs render; result and JSON download persist after CV/data exploration changes; one-click samples predict like the form and offer the printable report\nPASS Six algorithm explanations and interactive scatter controls render without refitting models\nPASS Warm model cache detects changed bytes even when file size and modification time are preserved\nPASS Saved result is explicitly separate from unsubmitted inputs; empty lab sent as null; decimal comma read; invalid text blocks prediction\nPASS UI CSV upload, batch inference and downloadable output match core inference\nPASS UI accepts the original data file, predicts all 615 rows and warns that they overlap training data\nPASS Changed or invalid upload never displays stale batch download\nPASS Result from a different artifact fingerprint is invalidated\nPASS UI and regression tests leave saved models byte-for-byte unchanged\nALL 16 UPGRADE CHECKS PASS\n",
-        "stderr": "2026-12-15 09:41:35.236 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 09:41:37.125 The widget with key \"scatter_x\" was created with a default value but also had its value set via the Session State API.\nStack (most recent call last):\n  File \"C:\\Users\\USER\\AppData\\Local\\Python\\pythoncore-3.12-64\\Lib\\threading.py\", line 1032, in _bootstrap\n    self._bootstrap_inner()\n  File \"C:\\Users\\USER\\AppData\\Local\\Python\\pythoncore-3.12-64\\Lib\\threading.py\", line 1075, in _bootstrap_inner\n    self.run()\n  File \"C:\\Users\\USER\\AppData\\Local\\Python\\pythoncore-3.12-64\\Lib\\threading.py\", line 1012, in run\n    self._target(*self._args, **self._kwargs)\n  File \"C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\streamlit\\testing\\v1\\local_script_runner.py\", line 144, in _run_script_thread\n    super()._run_script_thread()\n  File \"C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\streamlit\\runtime\\scriptrunner\\script_runner.py\", line 436, in _run_script_thread\n    self._run_script(request.rerun_data)\n  File \"C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\streamlit\\runtime\\scriptrunner\\script_runner.py\", line 949, in _run_script\n    ) = exec_func_with_error_handling(code_to_exec, ctx)\n  File \"C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\streamlit\\runtime\\scriptrunner\\exec_code.py\", line 136, in exec_func_with_error_handling\n    result = func()\n  File \"C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\streamlit\\runtime\\scriptrunner\\script_runner.py\", line 924, in code_to_exec\n    exec(code, module.__dict__)  # noqa: S102\n  File \"C:\\Users\\USER\\AppData\\Local\\Temp\\DA06_acceptance_xl96nx3r\\Ky_thuat\\App\\app.py\", line 906, in <module>\n    RENDER[st.session_state['nav']]()\n  File \"C:\\Users\\USER\\AppData\\Local\\Temp\\DA06_acceptance_xl96nx3r\\Ky_thuat\\App\\app.py\", line 824, in render_model\n    feature_x = selectors[0].selectbox('Trục ngang', numeric_features,\n  File \"C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\streamlit\\runtime\\metrics_util.py\", line 725, in wrapped_func\n    result = non_optional_func(*args, **kwargs)\n  File \"C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\streamlit\\elements\\widgets\\selectbox.py\", line 636, in selectbox\n    return self._selectbox(\n  File \"C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\streamlit\\elements\\widgets\\selectbox.py\", line 685, in _selectbox\n    check_widget_policies(\n  File \"C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\streamlit\\elements\\lib\\policies.py\", line 146, in check_widget_policies\n    check_session_state_rules(\n  File \"C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\streamlit\\elements\\lib\\policies.py\", line 90, in check_session_state_rules\n    _LOGGER.warning(\n2026-12-15 09:41:38.065 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 09:41:38.598 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 09:41:41.477 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 09:41:42.257 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 09:41:42.386 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 09:41:42.528 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 09:41:44.387 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n",
+        "stderr": "2026-12-15 13:45:46.797 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 13:45:48.486 The widget with key \"scatter_x\" was created with a default value but also had its value set via the Session State API.\nStack (most recent call last):\n  File \"C:\\Users\\USER\\AppData\\Local\\Python\\pythoncore-3.12-64\\Lib\\threading.py\", line 1032, in _bootstrap\n    self._bootstrap_inner()\n  File \"C:\\Users\\USER\\AppData\\Local\\Python\\pythoncore-3.12-64\\Lib\\threading.py\", line 1075, in _bootstrap_inner\n    self.run()\n  File \"C:\\Users\\USER\\AppData\\Local\\Python\\pythoncore-3.12-64\\Lib\\threading.py\", line 1012, in run\n    self._target(*self._args, **self._kwargs)\n  File \"C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\streamlit\\testing\\v1\\local_script_runner.py\", line 144, in _run_script_thread\n    super()._run_script_thread()\n  File \"C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\streamlit\\runtime\\scriptrunner\\script_runner.py\", line 436, in _run_script_thread\n    self._run_script(request.rerun_data)\n  File \"C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\streamlit\\runtime\\scriptrunner\\script_runner.py\", line 949, in _run_script\n    ) = exec_func_with_error_handling(code_to_exec, ctx)\n  File \"C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\streamlit\\runtime\\scriptrunner\\exec_code.py\", line 136, in exec_func_with_error_handling\n    result = func()\n  File \"C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\streamlit\\runtime\\scriptrunner\\script_runner.py\", line 924, in code_to_exec\n    exec(code, module.__dict__)  # noqa: S102\n  File \"C:\\Users\\USER\\AppData\\Local\\Temp\\DA06_acceptance_e64fv7_9\\Ky_thuat\\App\\app.py\", line 901, in <module>\n    RENDER[st.session_state['nav']]()\n  File \"C:\\Users\\USER\\AppData\\Local\\Temp\\DA06_acceptance_e64fv7_9\\Ky_thuat\\App\\app.py\", line 819, in render_model\n    feature_x = selectors[0].selectbox('Trục ngang', numeric_features,\n  File \"C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\streamlit\\runtime\\metrics_util.py\", line 725, in wrapped_func\n    result = non_optional_func(*args, **kwargs)\n  File \"C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\streamlit\\elements\\widgets\\selectbox.py\", line 636, in selectbox\n    return self._selectbox(\n  File \"C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\streamlit\\elements\\widgets\\selectbox.py\", line 685, in _selectbox\n    check_widget_policies(\n  File \"C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\streamlit\\elements\\lib\\policies.py\", line 146, in check_widget_policies\n    check_session_state_rules(\n  File \"C:\\Users\\Public\\DA06_venv\\Lib\\site-packages\\streamlit\\elements\\lib\\policies.py\", line 90, in check_session_state_rules\n    _LOGGER.warning(\n2026-12-15 13:45:49.396 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 13:45:49.890 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 13:45:52.098 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 13:45:52.777 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 13:45:52.901 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 13:45:53.044 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-12-15 13:45:54.313 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n",
         "test_count": 16
       },
       "status": "PASS",
-      "elapsed_seconds": 13.675492099995608
+      "elapsed_seconds": 11.944804300001124
     },
     {
       "name": "analyze_errors.py",
@@ -179,18 +179,18 @@
         "stderr": ""
       },
       "status": "PASS",
-      "elapsed_seconds": 15.975842200001352
+      "elapsed_seconds": 15.106921099999454
     },
     {
       "name": "algorithm_walkthrough.py",
       "owner": "Chủ sở hữu module",
       "details": {
         "returncode": 0,
-        "stdout": "PASS six numerical algorithm walkthroughs; output: C:\\Users\\USER\\AppData\\Local\\Temp\\DA06_acceptance_xl96nx3r\\Ky_thuat\\Results\\algorithm_walkthrough.json\nNo deployed model retraining or test evaluation; original data/models/metadata/split unchanged.\nlogistic_regression label= 1 probability= [0.0016602514866432827, 0.9983397485133567]\ngaussian_naive_bayes label= 1 probability= [2.5302871222247873e-38, 1.0]\nknn label= 1 probability= [0.2, 0.8]\ndecision_tree label= 1 probability= [0.0, 1.0]\nsvm label= 1 probability= [0.03229964481454728, 0.9677003551854527]\nrandom_forest label= 0 probability= [0.29, 0.04, 0.13666666666666666, 0.26666666666666666, 0.26666666666666666]\nSVM margin: 1.009346028620616\nSVM calibrated P(y=1): 0.9677003551854525 | threshold: 0.15139525925367298 | train rows max gap to predict_proba: 0.0\nDecision tree root: {'threshold': 53.04999923706055, 'left_class_counts': [422, 23], 'right_class_counts': [4, 43], 'left_gini': 0.09802802676429734, 'right_gini': 0.1557265731100046, 'weighted_child_gini': 0.10353987976886693, 'gain': 0.12876232130192422, 'feature': 'AST', 'gini_before_split': 0.23230220107079114}\nCompleted in 0.311 seconds.\n",
+        "stdout": "PASS six numerical algorithm walkthroughs; output: C:\\Users\\USER\\AppData\\Local\\Temp\\DA06_acceptance_e64fv7_9\\Ky_thuat\\Results\\algorithm_walkthrough.json\nNo deployed model retraining or test evaluation; original data/models/metadata/split unchanged.\nlogistic_regression label= 1 probability= [0.0016602514866432827, 0.9983397485133567]\ngaussian_naive_bayes label= 1 probability= [2.5302871222247873e-38, 1.0]\nknn label= 1 probability= [0.2, 0.8]\ndecision_tree label= 1 probability= [0.0, 1.0]\nsvm label= 1 probability= [0.03229964481454728, 0.9677003551854527]\nrandom_forest label= 0 probability= [0.29, 0.04, 0.13666666666666666, 0.26666666666666666, 0.26666666666666666]\nSVM margin: 1.009346028620616\nSVM calibrated P(y=1): 0.9677003551854525 | threshold: 0.15139525925367298 | train rows max gap to predict_proba: 0.0\nDecision tree root: {'threshold': 53.04999923706055, 'left_class_counts': [422, 23], 'right_class_counts': [4, 43], 'left_gini': 0.09802802676429734, 'right_gini': 0.1557265731100046, 'weighted_child_gini': 0.10353987976886693, 'gain': 0.12876232130192422, 'feature': 'AST', 'gini_before_split': 0.23230220107079114}\nCompleted in 0.279 seconds.\n",
         "stderr": ""
       },
       "status": "PASS",
-      "elapsed_seconds": 2.888544899993576
+      "elapsed_seconds": 2.540161500015529
     },
     {
       "name": "model_comparison.py",
@@ -201,7 +201,7 @@
         "stderr": ""
       },
       "status": "PASS",
-      "elapsed_seconds": 2.8001261000026716
+      "elapsed_seconds": 2.7212449999933597
     },
     {
       "name": "build_presentation_figures.py",
@@ -212,7 +212,7 @@
         "stderr": ""
       },
       "status": "PASS",
-      "elapsed_seconds": 3.0898469999956433
+      "elapsed_seconds": 2.8718935000069905
     },
     {
       "name": "Notebook Restart and Run All",
@@ -222,11 +222,11 @@
         "code_cells": 33,
         "errors": 0,
         "RUN_TRAINING": false,
-        "cwd": "C:\\Users\\USER\\AppData\\Local\\Temp\\DA06_acceptance_xl96nx3r\\Ky_thuat",
+        "cwd": "C:\\Users\\USER\\AppData\\Local\\Temp\\DA06_acceptance_e64fv7_9\\Ky_thuat",
         "kernel_python": "C:\\Users\\Public\\DA06_venv\\Scripts\\python.exe"
       },
       "status": "PASS",
-      "elapsed_seconds": 58.216382099999464
+      "elapsed_seconds": 56.90474599998561
     }
   ],
   "model_retraining": false,
@@ -320,11 +320,11 @@
     "Code/project_core.py": "f6d87371a795f32751e9521688a9cf60815561ea82a25e730e95b2cb2bde9ce3",
     "Code/study_validation.py": "fa34d8a3c55ec13fc6e99b49bde4b4408b7c921e5707cc1fb63d4b302b05e06e",
     "Code/test_app_workbench.py": "b8395935045edcd5b805688b1e37513d2e7bd7aa39dfb2a23b9f8b05f8c43896",
-    "Code/test_load_model.py": "2e3fe77f411fd1e24bb21a98b5f909ff40518e8c539163815dcbe1f1a5fedfe8",
+    "Code/test_load_model.py": "9d5c05be8d9b772f8520f79719893289003911bc04dfcacf3feb60647254b587",
     "Code/test_upgrade_contracts.py": "d01c8924a7503d05d21f875077d156589eb384cb43eee1f1b90dd98af2e6d305",
     "Code/train_models.py": "c0e8b9d401099bf00d21ea346bf88b7f149842a66f7b6b8e52b2b85ec04fa438",
-    "App/app.py": "604359ca65fadae85262fa0f35c22d58d4ce8e8b885afbd61d5f917adfbc55c2",
-    "App/ui_kit.py": "5b640c79ef4fd4c8135b7619b96417aa56d1156e410725fef2879275fa068069",
+    "App/app.py": "dd7fc09f66710e343682911091a15ade198b357fd125129a1e2c299af94b3e09",
+    "App/ui_kit.py": "b65b52a3c8959feb1d7ada76dddd08bd124877f2d64108ec8ceadf46b040c955",
     "App/workbench.py": "4b2a211c417fbf277fcd7176763d052d26c17237221bc62b32814cfe6077ab12"
   },
   "source_sha256_after": {
@@ -341,14 +341,14 @@
     "Code/project_core.py": "f6d87371a795f32751e9521688a9cf60815561ea82a25e730e95b2cb2bde9ce3",
     "Code/study_validation.py": "fa34d8a3c55ec13fc6e99b49bde4b4408b7c921e5707cc1fb63d4b302b05e06e",
     "Code/test_app_workbench.py": "b8395935045edcd5b805688b1e37513d2e7bd7aa39dfb2a23b9f8b05f8c43896",
-    "Code/test_load_model.py": "2e3fe77f411fd1e24bb21a98b5f909ff40518e8c539163815dcbe1f1a5fedfe8",
+    "Code/test_load_model.py": "9d5c05be8d9b772f8520f79719893289003911bc04dfcacf3feb60647254b587",
     "Code/test_upgrade_contracts.py": "d01c8924a7503d05d21f875077d156589eb384cb43eee1f1b90dd98af2e6d305",
     "Code/train_models.py": "c0e8b9d401099bf00d21ea346bf88b7f149842a66f7b6b8e52b2b85ec04fa438",
-    "App/app.py": "604359ca65fadae85262fa0f35c22d58d4ce8e8b885afbd61d5f917adfbc55c2",
-    "App/ui_kit.py": "5b640c79ef4fd4c8135b7619b96417aa56d1156e410725fef2879275fa068069",
+    "App/app.py": "dd7fc09f66710e343682911091a15ade198b357fd125129a1e2c299af94b3e09",
+    "App/ui_kit.py": "b65b52a3c8959feb1d7ada76dddd08bd124877f2d64108ec8ceadf46b040c955",
     "App/workbench.py": "4b2a211c417fbf277fcd7176763d052d26c17237221bc62b32814cfe6077ab12"
   },
   "status": "PASS",
-  "elapsed_seconds": 110.41730370000005,
-  "finished_at_utc": "2026-12-15T02:43:07.725382+00:00"
+  "elapsed_seconds": 105.2963974000013,
+  "finished_at_utc": "2026-12-15T06:47:14.835396+00:00"
 }
