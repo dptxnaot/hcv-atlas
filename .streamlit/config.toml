@@ -5,8 +5,8 @@ backgroundColor = "#EAF6FC"
 secondaryBackgroundColor = "#FFFFFF"
 textColor = "#102542"
 borderColor = "#C9DCE8"
-# Be Vietnam Pro (giấy phép OFL) nạp từ Google Fonts trong trình duyệt; không có mạng thì tự lùi về phông hệ thống.
-font = "Be Vietnam Pro:https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"
+# Be Vietnam Pro (giấy phép OFL) đóng sẵn trong App/static, phục vụ tại app/static/ nên chạy được khi không có mạng.
+font = "'Be Vietnam Pro', 'Segoe UI', sans-serif"
 baseFontSize = 16
 baseRadius = "12px"
 buttonRadius = "12px"
@@ -14,6 +14,26 @@ headingFontWeights = [750, 700, 650]
 metricValueFontWeight = 700
 showWidgetBorder = true
 chartCategoricalColors = ["#0B6B3A", "#B45309", "#C2410C", "#B3261E", "#7A1035", "#007F79", "#64748B"]
+
+[[theme.fontFaces]]
+family = "Be Vietnam Pro"
+url = "app/static/BeVietnamPro-Regular.ttf"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Be Vietnam Pro"
+url = "app/static/BeVietnamPro-SemiBold.ttf"
+weight = 600
+
+[[theme.fontFaces]]
+family = "Be Vietnam Pro"
+url = "app/static/BeVietnamPro-Bold.ttf"
+weight = 700
+
+[[theme.fontFaces]]
+family = "Be Vietnam Pro"
+url = "app/static/BeVietnamPro-ExtraBold.ttf"
+weight = 800
 
 [theme.sidebar]
 backgroundColor = "#0A4A57"
@@ -25,6 +45,7 @@ borderColor = "#2E7E8A"
 toolbarMode = "minimal"
 
 [server]
+enableStaticServing = true
 maxUploadSize = 2
 headless = true
 

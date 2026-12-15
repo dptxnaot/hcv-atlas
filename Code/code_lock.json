@@ -1,8 +1,8 @@
 {
   "purpose": "Phiên bản code chung đã thống nhất của DA06. Không ai sửa riêng; mọi thay đổi do trưởng nhóm thực hiện sau khi cả nhóm đồng ý, rồi chạy check_project.py --full và khóa lại.",
-  "locked_at_utc": "2026-12-14T15:44:16+00:00",
+  "locked_at_utc": "2026-12-15T02:40:41+00:00",
   "files": {
-    ".streamlit/config.toml": "1ee0e345b750cfe5dd93887caeab1f2b9319d7f580c4c6c4614b2bfc77e91199",
+    ".streamlit/config.toml": "3580db1a663a084616b94bdd97097b092ac91106ef858f81520c745d264abbf4",
     "00_Cai_Dat_Moi_Truong.bat": "8913d7e02c2871e200ad22ccd43b49fcd06556358147b7855557d14a699178e0",
     "0_Kiem_Tra_Va_Nghiem_Thu.bat": "09db59dcd04897eb40e4d7165f11574f7f6d4fc5f2864eb76404d4c757ec1312",
     "1_Chay_Huan_Luyen_Mo_Hinh.bat": "c22dd537779829efc3a409c678919c327708930943050bfa0e678baac98dbfe1",

@@ -1,0 +1,4 @@
+Phông Be Vietnam Pro (4 độ đậm), tải ngày 15/12/2026 từ kho chính thức Google Fonts:
+https://github.com/google/fonts/tree/main/ofl/bevietnampro
+Giấy phép SIL Open Font License 1.1 (OFL.txt). Streamlit phục vụ thư mục này tại app/static/ (server.enableStaticServing),
+nên app hiển thị đúng phông cả khi máy không có mạng.
